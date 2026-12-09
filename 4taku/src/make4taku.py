@@ -61,6 +61,7 @@ for k in ("ex", "prac", "test"):
     qs = [x for q in data.get(k, []) for x in blank_qs(q)]
     if k == "test": qs += [x for x in (whole_q(q) for q in data.get(k, [])) if x]
     sets[k] = qs
+MANIFEST = []
 def explain():
     h = ""
     for i, s in enumerate(cfg["explain"], 1):
@@ -70,11 +71,16 @@ def explain():
         if s.get("examples"): h += '<div class="exbox"><div class="exttl">例文まとめ</div>' + "".join(f'<div class="exr"><button class="say" data-say="{E(en)}">🔊</button><div><div class="en">{E(en)}</div><div class="ja">{E(ja)}</div></div></div>' for en, ja in s["examples"]) + "</div>"
         if s.get("narration"):
             lines = "".join(f'<p class="nl">{re.sub(r"[{][{](.+?)[}][}]", r"<span class=enw>\1</span>", E(t))}</p>' for t in s["narration"])
-            h += f'<div class="narr" data-n=\'{E(json.dumps(s["narration"], ensure_ascii=False))}\'><button class="play">▶ 音声で説明を聞く</button><button class="stop">■ 止める</button><div class="lines">{lines}</div></div>'
+            for li, t in enumerate(s["narration"]):
+                P = [(k % 2 == 1, x.strip()) for k, x in enumerate(re.split(r"[{][{](.+?)[}][}]", t)) if x.strip()]
+                for pi, (en, x) in enumerate(P):
+                    if not en: MANIFEST.append({"key": f'{cfg["id"]}-{i}-{li}-{pi}', "text": x})
+            h += f'<div class="narr" data-sec="{i}" data-n=\'{E(json.dumps(s["narration"], ensure_ascii=False))}\'><button class="play">▶ 音声で説明を聞く</button><button class="stop">■ 止める</button><div class="lines">{lines}</div></div>'
         h += "</div>"
     return h
 css = (pathlib.Path(__file__).parent / "4taku.css").read_text(encoding="utf8")
 js = (pathlib.Path(__file__).parent / "4taku.js").read_text(encoding="utf8")
+credit = f'<p class="credit">音声：VOICEVOX:{E(cfg["voice"])}</p>' if cfg.get("voice") else ""
 nxt = f'<a class="nextu" href="{cfg["next"]}.html">次の単元 {cfg["next"]} →</a>' if cfg.get("next") else ""
 page = f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>爆速英文法 4択｜{E(cfg["id"])} {E(cfg["title"])}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap"><style>{css}</style></head><body>
@@ -82,8 +88,12 @@ page = f'''<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name
 <nav class="tabs"><button data-t="info" class="on">① 説明</button><button data-t="ex">② 例題</button><button data-t="prac">③ 類題</button><button data-t="test">④ テスト</button></nav>
 <main><section id="info" class="pane on">{explain()}<button class="btn" data-go="ex">例題へ進む →</button></section>
 <section id="ex" class="pane"></section><section id="prac" class="pane"></section><section id="test" class="pane"></section>
-<p class="links"><a href="index.html">単元一覧へ</a>{nxt}</p></main>
-<script>const SETS={json.dumps(sets, ensure_ascii=False)};const UID="{cfg["id"]}";</script><script>{js}</script></body></html>'''
+{credit}<p class="links"><a href="index.html">単元一覧へ</a>{nxt}</p></main>
+<script>window.VOICE={'true' if cfg.get("voice") else 'false'};</script><script>const SETS={json.dumps(sets, ensure_ascii=False)};const UID="{cfg["id"]}";</script><script>{js}</script></body></html>'''
 out.mkdir(parents=True, exist_ok=True)
 (out / f'{cfg["id"]}.html').write_text(page, encoding="utf8")
-print(cfg["id"], {k: len(v) for k, v in sets.items()})
+mf = out / "voice_manifest.json"
+allm = json.loads(mf.read_text(encoding="utf8")) if mf.exists() else {}
+allm[cfg["id"]] = MANIFEST
+mf.write_text(json.dumps(allm, ensure_ascii=False, indent=1), encoding="utf8")
+print(cfg["id"], {k: len(v) for k, v in sets.items()}, "voice parts", len(MANIFEST))

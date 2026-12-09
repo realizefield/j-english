@@ -21,13 +21,13 @@ function run(k,order){const box=document.getElementById(k),Q=SETS[k];order=order
 const S=window.speechSynthesis; if(!S) return;
 const FJ=['kyoko','o-ren','oren','nanami','haruka','ayumi','mizuki','female','女性','google 日本語'], FE=['samantha','ava','allison','susan','karen','serena','kate','libby','sonia','jenny','aria','zira','female','google us english','google uk english female'];
 const pick=(lang,keys)=>{const vs=S.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase().startsWith(lang));return vs.find(v=>keys.some(k=>v.name.toLowerCase().includes(k)))||vs[0]||null;};
-let token=0;
+let token=0,cur=null;
 const parts=t=>t.split(/\{\{(.+?)\}\}/).map((x,i)=>({en:i%2===1,t:x.trim()})).filter(p=>p.t);
-function play(box){const N=JSON.parse(box.dataset.n),ls=box.querySelectorAll('.nl');S.cancel();const my=++token;box.classList.add('on');
+function play(box){if(cur)cur.pause();const N=JSON.parse(box.dataset.n),ls=box.querySelectorAll('.nl');S.cancel();const my=++token;box.classList.add('on');
  const vj=pick('ja',FJ),ve=pick('en',FE);let li=0;
  const line=()=>{ls.forEach(l=>l.classList.remove('cur'));if(my!==token||li>=N.length)return;ls[li].classList.add('cur');ls[li].scrollIntoView({block:'nearest',behavior:'smooth'});const P=parts(N[li]);let pi=0;
-  const next=()=>{if(my!==token)return;if(pi>=P.length){li++;return setTimeout(line,350);}const p=P[pi++];const u=new SpeechSynthesisUtterance(p.t);u.lang=p.en?'en-US':'ja-JP';const v=p.en?ve:vj;if(v)u.voice=v;u.rate=p.en?.85:1;u.pitch=1.1;u.onend=next;u.onerror=next;S.speak(u);};next();};
+  const next=()=>{if(my!==token)return;if(pi>=P.length){li++;return setTimeout(line,350);}const idx=pi,p=P[pi++];if(!p.en&&window.VOICE){const a=new Audio(`voice/${UID}-${box.dataset.sec}-${li}-${idx}.mp3`);cur=a;a.onended=next;a.onerror=()=>{window.VOICE=false;tts(p,next);};a.play().catch(()=>{window.VOICE=false;tts(p,next);});return;}tts(p,next);};const tts=(p,next)=>{const u=new SpeechSynthesisUtterance(p.t);u.lang=p.en?'en-US':'ja-JP';const v=p.en?ve:vj;if(v)u.voice=v;u.rate=p.en?.85:1;u.pitch=1.1;u.onend=next;u.onerror=next;S.speak(u);};next();};
  line();}
-document.querySelectorAll('.narr').forEach(b=>{b.querySelector('.play').onclick=()=>play(b);b.querySelector('.stop').onclick=()=>{token++;S.cancel();b.querySelectorAll('.nl').forEach(l=>l.classList.remove('cur'));};});
+document.querySelectorAll('.narr').forEach(b=>{b.querySelector('.play').onclick=()=>play(b);b.querySelector('.stop').onclick=()=>{token++;S.cancel();if(cur)cur.pause();b.querySelectorAll('.nl').forEach(l=>l.classList.remove('cur'));};});
 if(S.onvoiceschanged!==undefined)S.onvoiceschanged=()=>{};S.getVoices();
 })();
