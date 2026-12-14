@@ -1,0 +1,61 @@
+{
+ "title": "be動詞 否定文",
+ "next": "EA04",
+ "explain": [
+  {
+   "h": "「〜ではない」は not",
+   "point": [
+    "be動詞のうしろに **not**",
+    "is not → **isn't**　are not → **aren't**　（am not は短くしない）"
+   ],
+   "examples": [
+    [
+     "I am not tired.",
+     "私は疲れていません。"
+    ],
+    [
+     "He is not a doctor.",
+     "彼は医者ではありません。"
+    ],
+    [
+     "She isn't busy.",
+     "彼女は忙しくありません。"
+    ],
+    [
+     "We aren't busy.",
+     "私たちは忙しくありません。"
+    ]
+   ],
+   "narration": [
+    "今日は、「〜ではありません」という打ち消しの文、否定文を勉強しましょう。",
+    "作り方はとてもかんたんです。be動詞のすぐうしろに {{not}} を置くだけです。",
+    "{{I am a doctor.}} 私は医者です。これを否定文にすると、{{I am not a doctor.}} 私は医者ではありません。",
+    "{{He is not a doctor.}} 彼は医者ではありません。",
+    "{{is not}} は短くして {{isn't}}、{{are not}} は {{aren't}} と言うこともできます。{{She isn't busy.}} 彼女は忙しくありません。",
+    "ただし、{{am not}} は短くしません。{{I'm not}} のように言います。",
+    "では、例題に進みましょう。"
+   ]
+  }
+ ],
+ "groups": [
+  [
+   "am",
+   "are",
+   "is",
+   "be"
+  ],
+  [
+   "not",
+   "no",
+   "don't",
+   "doesn't"
+  ],
+  [
+   "isn't",
+   "aren't",
+   "don't",
+   "doesn't"
+  ]
+ ],
+ "id": "EA03"
+}

@@ -1,0 +1,55 @@
+{
+ "title": "一般動詞 疑問文",
+ "next": "EA08",
+ "explain": [
+  {
+   "h": "「〜しますか？」は Do / Does",
+   "point": [
+    "文のはじめに **Do**（he・she・1人のときは **Does**）",
+    "答えは **Yes, 〜 do.** ／ **No, 〜 don't.**（Does なら does / doesn't）"
+   ],
+   "examples": [
+    [
+     "Do you play soccer?",
+     "あなたはサッカーをしますか。"
+    ],
+    [
+     "Yes, I do.",
+     "はい、します。"
+    ],
+    [
+     "Does she study English?",
+     "彼女は英語を勉強しますか。"
+    ],
+    [
+     "No, she doesn't.",
+     "いいえ、しません。"
+    ]
+   ],
+   "narration": [
+    "今日は、一般動詞の疑問文、「〜しますか？」を勉強しましょう。",
+    "一般動詞の文では、文のいちばん前に {{Do}} を置いて、最後にクエスチョンマークをつけます。{{Do you play soccer?}} あなたはサッカーをしますか。",
+    "答えるときも {{do}} を使います。{{Yes, I do.}} はい、します。{{No, I don't.}} いいえ、しません。",
+    "主語が {{he}} や {{she}} など1人のときは、{{Do}} ではなく {{Does}} を使います。{{Does she study English?}} 彼女は英語を勉強しますか。",
+    "答えは {{Yes, she does.}} または {{No, she doesn't.}} です。",
+    "{{Does}} を使ったら、うしろの動詞に {{s}} はつけません。{{Does she studies}} ではなく、{{Does she study}} です。",
+    "では、例題に進みましょう。"
+   ]
+  }
+ ],
+ "groups": [
+  [
+   "do",
+   "does",
+   "are",
+   "is"
+  ],
+  [
+   "don't",
+   "doesn't",
+   "isn't",
+   "aren't"
+  ]
+ ],
+ "id": "EA07"
+}
