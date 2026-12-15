@@ -169,6 +169,7 @@ main{padding:18px 16px 120px}
 .dp h3{font-size:16px;margin:14px 0 4px;padding-left:8px;border-left:5px solid #ffd43b}.dp p{margin:4px 0;line-height:1.75}.dp .ng{color:#c92a2a;font-weight:700;font-family:inherit}
 .dp .row{margin:6px 0}.dpbox{max-height:80vh;overflow:auto}
 .into{font-size:14px;font-weight:700;color:#5f3dc4;margin-top:4px}.qa{color:#5f3dc4;font-weight:700;margin-left:2px}
+.pdfs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pdfs a{border:2px solid var(--b,#1c4e9a);border-radius:99px;padding:4px 12px;font-weight:700;font-size:14px;text-decoration:none;color:inherit}.pdfs a:first-child{background:#ffd43b;border-color:#ffd43b;color:#14213d}
 footer{color:var(--sub);font-size:13px;text-align:center;margin-top:40px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -452,7 +453,8 @@ function vIndex(){stop();closeSheet();U=null;
   $('#main').innerHTML=`<div class="prog"><div class="big">${done}<small> / 24 単元 完了</small></div><div class="stars" aria-label="完了した単元の星">${st.map((x,i)=>`<span class="${x.done?'on':''}" title="単元${i+1}">${x.done?'★':'☆'}</span>`).join('')}${'<span>☆</span>'.repeat(24-st.length)}</div>
   <div class="zods">${DATA.zodiac.map(([nm],k)=>zgot.includes(k)?`<button class="zb" data-k="${k}" aria-label="${esc(nm)}"><img src="zodiac/z${String(k+1).padStart(2,'0')}.jpg" alt=""></button>`:`<span class="zb lock" title="単元${2*k+1}・${2*k+2}を完了すると もらえます">？</span>`).join('')}</div>
   <div style="color:var(--sub);font-size:15px">覚えた単語 <b style="color:var(--ink)">${L}</b> 語　／　覚えたい単語 <b style="color:var(--ink)">${vocab().length}</b> 語</div>
-  <div style="font-size:14px;color:var(--sub);margin-top:6px">単元は「説明を最後まで聞く・確認で${'4'}問以上正解・実践2問」で 完了 になります。</div></div>`+
+  <div style="font-size:14px;color:var(--sub);margin-top:6px">単元は「説明を最後まで聞く・確認で${'4'}問以上正解・実践2問」で 完了 になります。</div>
+  <div class="pdfs"><a href="pdf/matome.pdf" target="_blank" rel="noopener">📄 文法事項のまとめ（PDF）</a><a href="pdf/practice_part1_u01-06.pdf" target="_blank" rel="noopener">練習テキスト 第1部</a><a href="pdf/practice_part2_u07-11.pdf" target="_blank" rel="noopener">第2部</a><a href="pdf/practice_part3_u12-16.pdf" target="_blank" rel="noopener">第3部</a><a href="pdf/practice_part4_u17-24.pdf" target="_blank" rel="noopener">第4部</a></div></div>`+
   DATA.outline.map(([part,titles])=>{const items=titles.map(tt=>{no++;const u=DATA.units.find(x=>x.no===no);
       if(!u)return `<div class="ucard soon"><span class="no">${no}</span><span class="tt">${esc(tt)}<span class="st">準備中</span></span></div>`;
       const s=ustat(u);const mk=s.done?'完了 ✓':s.n?`${s.n} / 3`:'未';
