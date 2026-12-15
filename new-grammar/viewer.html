@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>プリントを見る｜中学英文法</title>
+<style>
+body{margin:0;background:#e9ecef;font-family:'BIZ UDPGothic','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;color:#14213d}
+.bar{position:sticky;top:0;z-index:5;background:#1c4e9a;color:#fff;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 12px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.bar a,.bar button{background:#fff;color:#1c4e9a;border:none;border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;font-family:inherit}
+.bar a.pr{background:#ffd43b;color:#14213d}
+.bar h1{font-size:16px;margin:0;flex:1;min-width:10em}
+.note{background:#fff3bf;color:#5c3b00;font-size:13px;padding:6px 12px;text-align:center}
+#pages{display:flex;flex-direction:column;align-items:center;gap:12px;padding:14px 6px 40px}
+.pg{background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.25);position:relative;max-width:100%}
+.pg canvas{display:block;width:100%;height:auto}
+.pg .n{position:absolute;right:6px;bottom:4px;font-size:11px;color:#888}
+#msg{text-align:center;padding:30px;font-weight:700}
+body.vo .pg{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media print{body.vo *{display:none!important}body.vo::after{content:"このプリントは 印刷できません";display:block!important;font-size:20pt;text-align:center;padding-top:40mm}}
+</style></head>
+<body>
+<div class="bar"><a href="./" id="back">← もどる</a><h1 id="ttl">プリント</h1><span id="btns"></span></div>
+<div class="note" id="note" hidden></div>
+<div id="pages"><div id="msg">読みこみ中…</div></div>
+<script type="module">
+import * as pdfjsLib from './pdfjs/pdf.min.mjs';
+pdfjsLib.GlobalWorkerOptions.workerSrc = './pdfjs/pdf.worker.min.mjs';
+const FILES = {
+ 'text_part1_u01-06.pdf':'江原予備校テキスト 第1部（単元1〜6）','text_part2_u07-13.pdf':'江原予備校テキスト 第2部（単元7〜13）',
+ 'text_part3_u14-25.pdf':'江原予備校テキスト 第3部（単元14〜25）','text_part4_u26-41.pdf':'江原予備校テキスト 第4部（単元26〜41）',
+ 'text_part5_u42-55.pdf':'江原予備校テキスト 第5部（単元42〜55）','text_answers.pdf':'江原予備校テキスト 解答（別冊）',
+ 'matome.pdf':'文法事項のまとめ','practice_part1_u01-06.pdf':'練習テキスト 第1部','practice_part2_u07-13.pdf':'練習テキスト 第2部',
+ 'practice_part3_u14-25.pdf':'練習テキスト 第3部','practice_part4_u26-41.pdf':'練習テキスト 第4部','practice_part5_u42-55.pdf':'練習テキスト 第5部',
+ 'pronoun_sheet.pdf':'代名詞 書き取りシート'};
+let vo = false; try { vo = localStorage.getItem('jeg2:viewonly') === '1'; } catch (e) {}
+const f = new URLSearchParams(location.search).get('f');
+const $ = id => document.getElementById(id);
+if (!FILES[f]) { $('msg').textContent = 'プリントが 見つかりません。'; throw 0; }
+$('ttl').textContent = FILES[f]; document.title = FILES[f] + '｜中学英文法';
+const url = 'pdf/' + f;
+if (vo) {
+  document.body.classList.add('vo');
+  $('note').hidden = false; $('note').textContent = '👀 このプリントは 見るだけです（印刷・保存は できません）。ノートに 答えを 書いて 練習しよう。';
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && /^[psPS]$/.test(e.key)) { e.preventDefault(); alertMsg(); } });
+  window.addEventListener('beforeprint', () => { $('pages').style.visibility = 'hidden'; });
+  window.addEventListener('afterprint', () => { $('pages').style.visibility = ''; });
+} else {
+  $('btns').innerHTML = `<a class="pr" href="${url}" target="_blank" rel="noopener">🖨 印刷する（PDFを開く）</a> <a href="${url}" download>⬇ 保存</a>`;
+  $('note').hidden = false; $('note').textContent = '🖨 印刷するときは「印刷する」で PDF を開き、プリンターで 印刷してください（A4・両面・白黒でOK）。';
+}
+function alertMsg() { $('note').textContent = '👀 このプリントは 印刷・保存は できません。'; }
+const doc = await pdfjsLib.getDocument(url).promise;
+$('pages').innerHTML = '';
+const holders = [];
+for (let i = 1; i <= doc.numPages; i++) {
+  const d = document.createElement('div'); d.className = 'pg'; d.dataset.n = i;
+  d.style.width = 'min(820px, 100%)'; d.style.aspectRatio = '210/297';
+  d.innerHTML = `<span class="n">${i} / ${doc.numPages}</span>`;
+  $('pages').appendChild(d); holders.push(d);
+}
+const done = new Set();
+async function render(d) {
+  const n = +d.dataset.n; if (done.has(n)) return; done.add(n);
+  const page = await doc.getPage(n);
+  const w = d.clientWidth, base = page.getViewport({ scale: 1 });
+  const scale = w / base.width * Math.min(window.devicePixelRatio || 1, 2.5);
+  const vp = page.getViewport({ scale });
+  const c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height;
+  d.insertBefore(c, d.firstChild); d.style.aspectRatio = '';
+  await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+}
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) render(e.target); }), { rootMargin: '800px 0px' });
+holders.forEach(h => io.observe(h));
+</script>
+</body></html>
