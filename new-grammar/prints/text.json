@@ -1,0 +1,1050 @@
+{
+"1":{
+ "A":[
+  ["「わたしたちは りんごが 好きです。」 We (　) apples.","like"],
+  ["「わたしは ねこを 2ひき 飼っています。」 I (　) two cats.","have"],
+  ["「あなたは 音楽が 好きです。」 You (　) music.","like"],
+  ["「わたしは 毎日 テニスを します。」 I (　) tennis every day.","play"],
+  ["「あなたは 朝ごはんを 食べます。」 You (　) breakfast.","eat"]],
+ "B":[
+  ["わたしは 野球を します。","play / I / baseball",".","I play baseball."],
+  ["あなたは 朝ごはんを 食べます。","you / breakfast / eat",".","You eat breakfast."],
+  ["わたしは 犬を 1ぴき 飼っています。","I / a / have / dog",".","I have a dog."],
+  ["わたしは 赤い 車が 好きです。","cars / I / like / red",".","I like red cars."]],
+ "C":[
+  ["I like tennis.","わたしは テニスが 好きです。"],
+  ["We play soccer.","わたしたちは サッカーを します。"]],
+ "D":[
+  ["あなたは 音楽を 聞きます。","4語","You listen to music."],
+  ["わたしたちは 毎日 英語を 勉強します。","5語","We study English every day."]]},
+"1-2":{
+ "A":[
+  ["「わたしたちは テニスを します。」 (　) play tennis.","We"],
+  ["「彼らは 音楽が 好きです。」 (　) like music.","They"],
+  ["「あなたは 犬が 好きです。」 (　) like dogs.","You"],
+  ["my father（わたしの 父）→ (　)","he"],
+  ["my mother（わたしの 母）→ (　)","she"],
+  ["my pen（わたしの ペン）→ (　)","it"],
+  ["You and I（あなたと わたし）→ (　)","we"],
+  ["Tom and Emma（トムと エマ）→ (　)","they"]],
+ "B":[
+  ["わたしたちは 英語を 勉強します。","English / we / study",".","We study English."],
+  ["彼らは サッカーを します。","play / they / soccer",".","They play soccer."],
+  ["あなたは ねこが 好きです。","cats / you / like",".","You like cats."],
+  ["わたしたちは 昼ごはんを 食べます。","eat / lunch / we",".","We eat lunch."]],
+ "C":[
+  ["They like cats.","彼らは ねこが 好きです。"],
+  ["We play the guitar.","わたしたちは ギターを ひきます。"]],
+ "D":[
+  ["わたしたちは 犬が 好きです。","3語","We like dogs."],
+  ["彼らは 毎日 野球を します。","5語","They play baseball every day."]]},
+"2":{
+ "A":[
+  ["「わたしは 先生です。」 I (　) a teacher.","am"],
+  ["「あなたは 背が高いです。」 You (　) tall.","are"],
+  ["「彼女は 看護師です。」 She (　) a nurse.","is"],
+  ["「この本は おもしろいです。」 This book (　) interesting.","is"],
+  ["「わたしたちは 学生です。」 We (　) students.","are"],
+  ["「彼らは いそがしいです。」 They (　) busy.","are"],
+  ["「ケンは 親切です。」 Ken (　) kind.","is"],
+  ["「ケンと エマは 友だちです。」 Ken and Emma (　) friends.","are"]],
+ "B":[
+  ["あなたは 学生です。","a / you / student / are",".","You are a student."],
+  ["この ねこは とても 小さいです。","small / cat / very / this / is",".","This cat is very small."],
+  ["わたしたちは 13さいです。","thirteen / we / old / are / years",".","We are thirteen years old."],
+  ["彼らは とても 親切です。","kind / they / very / are",".","They are very kind."]],
+ "C":[
+  ["You are my friend.","あなたは わたしの 友だちです。"],
+  ["They are teachers.","彼らは 先生です。"]],
+ "D":[
+  ["エマは 13さいです。","5語","Emma is thirteen years old."],
+  ["わたしたちは 兄弟です。（brothers を 使って）","3語","We are brothers."]]},
+"2-2":{
+ "A":[
+  ["「わたしの 父は 台所に います。」 My father is (　) the kitchen.","in"],
+  ["「わたしは 駅に います。」 I am (　) the station.","at"],
+  ["「彼らは 京都に います。」 They (　) in Kyoto.","are"],
+  ["「ケンは 大阪出身です。」 Ken is (　) Osaka.","from"],
+  ["「わたしの かばんは 車の 中に あります。」 My bag (　) in the car.","is"],
+  ["「わたしたちは 学校に います。」 We are (　) school.","at"]],
+ "B":[
+  ["彼は 学校に います。","he / at / school / is",".","He is at school."],
+  ["トムは アメリカ出身です。","America / from / Tom / is",".","Tom is from America."],
+  ["わたしたちは 公園に います。","park / in / we / the / are",".","We are in the park."],
+  ["彼らは 日本出身です。","Japan / are / they / from",".","They are from Japan."]],
+ "C":[
+  ["I am in Tokyo.","わたしは 東京に います。"],
+  ["She is at home.","彼女は 家に います。"]],
+ "D":[
+  ["わたしの 母は 台所に います。","6語","My mother is in the kitchen."],
+  ["わたしたちは 家に います。","4語","We are at home."]]},
+"3":{
+ "A":[
+  ["「彼女は 台所に いません。」 She (　) in the kitchen.","isn't"],
+  ["「これは わたしの 本では ありません。」 This (　) my book.","isn't"],
+  ["「あなたは 大阪出身ですか。」 (　) you from Osaka?","Are"],
+  ["「彼は 13さいでは ありません。」 He (　) thirteen years old.","isn't"],
+  ["「あなたの お兄さんは 先生ですか。」 (　) your brother a teacher?","Is"],
+  ["「わたしたちは 学生では ありません。」 We (　) students.","aren't"],
+  ["「彼らは いそがしいですか。」 (　) they busy?","Are"],
+  ["Are they at home? — No, they (　).","aren't"]],
+ "B":[
+  ["わたしは 先生では ありません。","am / I / a / not / teacher",".","I am not a teacher."],
+  ["彼は 家に いません。","not / is / home / at / he",".","He is not at home."],
+  ["あなたは 13さいですか。","thirteen / years / old / you / are","?","Are you thirteen years old?"],
+  ["エマは オーストラリア出身ですか。","Australia / is / from / Emma","?","Is Emma from Australia?"],
+  ["わたしたちは いそがしく ありません。","not / we / busy / are",".","We are not busy."],
+  ["彼らは 先生ですか。","teachers / are / they","?","Are they teachers?"]],
+ "C":[
+  ["She is not a student.","彼女は 学生では ありません。"],
+  ["Are you hungry?","あなたは おなかが すいていますか。"]],
+ "D":[
+  ["この ねこは 小さく ありません。","5語","This cat is not small."],
+  ["あなたの お母さんは 台所に いますか。","6語","Is your mother in the kitchen?"]]},
+"4":{
+ "A":[
+  ["「あなたは 自転車を 持っています。」 You (　) a bike.","have"],
+  ["「わたしは 英語を 勉強します。」 I (　) English.","study"],
+  ["「わたしは 先生です。」 I (　) a teacher.","am"],
+  ["「わたしは 兄が 1人 います。」 I (　) a brother.","have"],
+  ["「わたしたちは 公園へ 行きます。」 We (　) to the park.","go"]],
+ "B":[
+  ["わたしは 毎日 テニスを します。","tennis / play / day / I / every",".","I play tennis every day."],
+  ["わたしたちは 学校へ 行きます。","to / we / go / school",".","We go to school."],
+  ["あなたは ペンを 持っています。","a / have / pen / you",".","You have a pen."],
+  ["わたしは 音楽が 好きです。","music / like / I",".","I like music."]],
+ "C":[
+  ["I like English.","わたしは 英語が 好きです。"],
+  ["I play tennis every Sunday.","わたしは 毎週日曜日に テニスを します。"]],
+ "D":[
+  ["わたしは 毎朝 牛乳を 飲みます。","5語","I drink milk every morning."],
+  ["あなたは 毎日 英語を 勉強します。","5語","You study English every day."]]},
+"5":{
+ "A":[
+  ["「わたしは つかれていません。」 I (　) tired.","am not"],
+  ["「わたしたちは 車を 持っていません。」 We (　) have a car.","don't"],
+  ["「あなたは 毎日 走りますか。」 (　) you run every day?","Do"],
+  ["「わたしは いそがしく ありません。」 I (　) busy.","am not"],
+  ["「わたしたちは テレビを 見ません。」 We (　) watch TV.","don't"],
+  ["「彼らは 英語を 勉強しません。」 They (　) study English.","don't"],
+  ["「あなたは いそがしいですか。」 (　) you busy?","Are"],
+  ["「彼らは サッカーを しますか。」 (　) they play soccer?","Do"]],
+ "B":[
+  ["わたしは 牛乳を 飲みません。","I / drink / don't / milk",".","I don't drink milk."],
+  ["あなたは ギターを ひきますか。","the / play / do / guitar / you","?","Do you play the guitar?"],
+  ["わたしたちは 犬を 飼っていません。","a / don't / dog / we / have",".","We don't have a dog."],
+  ["あなたは 毎朝 朝ごはんを 食べますか。","do / morning / eat / breakfast / you / every","?","Do you eat breakfast every morning?"],
+  ["彼らは テニスを しません。","play / they / tennis / don't",".","They don't play tennis."],
+  ["あなたは 音楽が 好きですか。","music / you / do / like","?","Do you like music?"]],
+ "C":[
+  ["Do you go to school by bus?","あなたは バスで 学校へ 行きますか。"],
+  ["Do you like sushi?","あなたは おすしが 好きですか。"]],
+ "D":[
+  ["わたしは 日曜日に 学校へ 行きません。","7語","I don't go to school on Sunday."],
+  ["あなたは 英語が 好きですか。","4語","Do you like English?"]]},
+"6":{
+ "A":[
+  ["「彼は 野球を します。」 He (　) baseball.","plays"],
+  ["「エマは 毎日 英語を 勉強します。」 Emma (　) English every day.","studies"],
+  ["「わたしの 兄は 毎日 学校へ 行きます。」 My brother (　) to school every day.","goes"],
+  ["「わたしは テニスを します。」 I (　) tennis.","play"],
+  ["「わたしの 父は 車を 持っています。」 My father (　) a car.","has"]],
+ "B":[
+  ["彼女は ギターを ひきます。","guitar / she / plays / the",".","She plays the guitar."],
+  ["わたしの 母は 車を 持っています。","car / my / has / mother / a",".","My mother has a car."],
+  ["ケンは 毎朝 学校へ 行きます。","to / morning / school / Ken / goes / every",".","Ken goes to school every morning."],
+  ["トムは 魚を 食べません。","Tom / eat / doesn't / fish",".","Tom doesn't eat fish."]],
+ "C":[
+  ["Does she play tennis every day?","彼女は 毎日 テニスを しますか。"],
+  ["Does he like music?","彼は 音楽が 好きですか。"]],
+ "D":[
+  ["エマは 日本が 好きですか。","4語","Does Emma like Japan?"],
+  ["彼は 毎日 英語を 勉強します。","5語","He studies English every day."]]},
+"7":{
+ "A":[
+  ["「わたしは きのう 英語を 勉強しました。」 I (　) English yesterday.","studied"],
+  ["「わたしたちは 昨夜 テレビを 見ました。」 We (　) TV last night.","watched"],
+  ["「エマは きのう 犬を 見ました。」 Emma (　) a dog yesterday.","saw"],
+  ["「わたしは 朝ごはんに パンを 食べました。」 I (　) bread for breakfast.","ate"],
+  ["「わたしは その本が 好きでした。」 I (　) the book.","liked"]],
+ "B":[
+  ["わたしは きのう テニスを しました。","yesterday / tennis / played / I",".","I played tennis yesterday."],
+  ["彼女は 先週 大阪へ 行きました。","week / Osaka / went / she / last / to",".","She went to Osaka last week."],
+  ["わたしたちは 昨夜 映画を 見ました。","night / a / movie / watched / last / we",".","We watched a movie last night."],
+  ["ケンは 昼ごはんに カレーを 食べました。","for / ate / lunch / Ken / curry",".","Ken ate curry for lunch."]],
+ "C":[
+  ["I ate curry for lunch.","わたしは 昼ごはんに カレーを 食べました。"],
+  ["I went to Kyoto last Sunday.","わたしは この前の 日曜日に 京都へ 行きました。"]],
+ "D":[
+  ["わたしは きのう 英語を 勉強しました。","4語","I studied English yesterday."],
+  ["エマは 公園で 犬を 見ました。","7語","Emma saw a dog in the park."]]},
+"8":{
+ "A":[
+  ["「彼らは 公園へ 行きませんでした。」 They (　) go to the park.","didn't"],
+  ["「ケンは その本を 読みましたか。」 (　) Ken read the book?","Did"],
+  ["「エマは きのう 来ませんでした。」 Emma didn't (　) yesterday.","come"],
+  ["「あなたは 朝ごはんを 食べましたか。」 Did you (　) breakfast?","eat"],
+  ["「エマは 朝ごはんを 食べませんでした。」 Emma (　) eat breakfast.","didn't"],
+  ["「わたしたちは テレビを 見ませんでした。」 We didn't (　) TV.","watch"],
+  ["「彼らは サッカーを しましたか。」 (　) they play soccer?","Did"],
+  ["Did Emma study? — No, she (　).","didn't"]],
+ "B":[
+  ["わたしは きのう テニスを しませんでした。","I / didn't / yesterday / tennis / play",".","I didn't play tennis yesterday."],
+  ["あなたは その映画を 見ましたか。","did / see / you / the / movie","?","Did you see the movie?"],
+  ["彼は 昨夜 勉強しませんでした。","he / night / study / last / didn't",".","He didn't study last night."],
+  ["エマは パーティーに 来ましたか。","come / Emma / the / did / party / to","?","Did Emma come to the party?"],
+  ["彼らは 公園へ 行きませんでした。","go / the / they / park / didn't / to",".","They didn't go to the park."],
+  ["ケンは きのう サッカーを しましたか。","soccer / did / yesterday / Ken / play","?","Did Ken play soccer yesterday?"]],
+ "C":[
+  ["Did Ken come to the party?","ケンは パーティーに 来ましたか。"],
+  ["Did you watch TV?","あなたは テレビを 見ましたか。"]],
+ "D":[
+  ["わたしたちは 朝ごはんを 食べませんでした。","4語","We didn't eat breakfast."],
+  ["あなたは 宿題を しましたか。","5語","Did you do your homework?"]]},
+"9":{
+ "A":[
+  ["「彼は きのう 病気でした。」 He (　) sick yesterday.","was"],
+  ["「わたしたちは 先週 東京に いました。」 We (　) in Tokyo last week.","were"],
+  ["「わたしは 疲れていませんでした。」 I (　) tired.","wasn't"],
+  ["「その 試合は おもしろかったです。」 The game (　) exciting.","was"],
+  ["「エマは 昨夜 家に いましたか。」 (　) Emma at home last night?","Was"]],
+ "B":[
+  ["わたしは きのう いそがしかったです。","yesterday / I / busy / was",".","I was busy yesterday."],
+  ["わたしたちは 先週 京都に いました。","Kyoto / week / in / were / last / we",".","We were in Kyoto last week."],
+  ["その 映画は おもしろく ありませんでした。","movie / the / interesting / was / not",".","The movie was not interesting."],
+  ["あなたは 昨夜 家に いましたか。","you / night / were / at / last / home","?","Were you at home last night?"]],
+ "C":[
+  ["You were not at school yesterday.","あなたは きのう 学校に いませんでした。"],
+  ["I was in Osaka with my family.","わたしは 家族と 大阪に いました。"]],
+ "D":[
+  ["ケンは きのう 学校に いませんでした。","6語","Ken was not at school yesterday."],
+  ["天気は よかったですか。","4語","Was the weather good?"]]},
+"10":{
+ "A":[
+  ["「彼らは 今 歌って います。」 They (　) now.","are singing"],
+  ["「彼は 今 泳いで いません。」 He (　) swimming now.","isn't"],
+  ["「わたしは 今 テレビを 見て います。」 I (　) watching TV now.","am"],
+  ["「ケンは 今 走って います。」 Ken is (　) now.","running"],
+  ["「あなたは 今 何を して いますか。」 What (　) you doing now?","are"]],
+ "B":[
+  ["わたしは 今 英語を 勉強しています。","studying / I / now / English / am",".","I am studying English now."],
+  ["ケンは 公園で 走っています。","in / Ken / park / running / is / the",".","Ken is running in the park."],
+  ["彼らは サッカーを して いません。","they / soccer / playing / aren't",".","They aren't playing soccer."],
+  ["彼女は 眠って いますか。","she / is / sleeping","?","Is she sleeping?"]],
+ "C":[
+  ["He is reading a book now.","彼は 今 本を 読んで います。"],
+  ["Are you listening to music?","あなたは 音楽を 聞いて いますか。"]],
+ "D":[
+  ["あなたは 何を していますか。","4語","What are you doing?"],
+  ["わたしの 母は 今 料理を しています。","5語","My mother is cooking now."]]},
+"11":{
+ "A":[
+  ["「ケンは そのとき 走っていた。」 Ken (　) then.","was running"],
+  ["「わたしは そのとき 本を 読んでいた。」 I (　) a book then.","was reading"],
+  ["「彼らは 歌っていた。」 They (　) singing.","were"],
+  ["「あなたは そのとき 何を して いましたか。」 What (　) you doing then?","were"],
+  ["「彼女は そのとき ねて いませんでした。」 She (　) sleeping then.","wasn't"]],
+ "B":[
+  ["わたしは そのとき テレビを 見ていた。","I / watching / then / was / TV",".","I was watching TV then."],
+  ["わたしたちは 3時に サッカーを していた。","at / three / we / soccer / playing / were",".","We were playing soccer at three."],
+  ["彼女は 眠って いなかった。","she / sleeping / wasn't",".","She wasn't sleeping."],
+  ["あなたは そのとき 何を していたの？","doing / were / then / you / what","?","What were you doing then?"]],
+ "C":[
+  ["I was sleeping then.","わたしは そのとき ねて いました。"],
+  ["They were running in the park.","彼らは 公園で 走って いました。"]],
+ "D":[
+  ["わたしが 起きた とき、雨が 降っていた。","7語","When I got up, it was raining."],
+  ["あなたが 電話して きた とき、わたしは おふろに 入っていた。","8語","When you called, I was taking a bath."]]},
+"12":{
+ "A":[
+  ["「わたしは 来年 16さいに なります。」 I (　) sixteen next year.","will be"],
+  ["「あしたは 雨でしょう。」 It (　) rainy tomorrow.","will be"],
+  ["「わたしは あした 彼に 電話します。」 I (　) call him tomorrow.","will"],
+  ["「彼は 遅れないでしょう。」 He (　) be late.","won't"],
+  ["「あなたは あした ひまですか。」 (　) you be free tomorrow?","Will"]],
+ "B":[
+  ["あしたは 晴れるでしょう。","be / sunny / it / will / tomorrow",".","It will be sunny tomorrow."],
+  ["あとで 電話するね。","you / call / later / I'll",".","I'll call you later."],
+  ["彼女は 来月 15さいに なります。","fifteen / month / she / be / will / next",".","She will be fifteen next month."],
+  ["彼は 遅れないでしょう。","be / late / won't / he",".","He won't be late."]],
+ "C":[
+  ["I will be busy tomorrow.","わたしは あした いそがしいでしょう。"],
+  ["Will he come to the party?","彼は パーティーに 来るでしょうか。"]],
+ "D":[
+  ["あしたは ひまですか。","5語","Will you be free tomorrow?"],
+  ["（重い 荷物を 見て）手伝うよ。","3語","I'll help you."]]},
+"13":{
+ "A":[
+  ["「彼らは 野球を する 予定です。」 They (　) play baseball.","are going to"],
+  ["「わたしは あした 買い物に 行く 予定です。」 I (　) go shopping tomorrow.","am going to"],
+  ["「あなたは 今夜 勉強する 予定ですか。」 (　) you going to study tonight?","Are"],
+  ["「彼は あした テニスを する 予定です。」 He is (　) to play tennis tomorrow.","going"],
+  ["「わたしたちは 今夜 出かける 予定は ありません。」 We (　) going to go out tonight.","aren't"]],
+ "B":[
+  ["わたしは 来週 京都を 訪れる 予定です。","I'm / going / week / next / to / visit / Kyoto",".","I'm going to visit Kyoto next week."],
+  ["彼は あした テニスを する 予定です。","to / tennis / is / he / play / tomorrow / going",".","He is going to play tennis tomorrow."],
+  ["わたしたちは 今夜 出かける つもりは ありません。","out / going / go / we / tonight / aren't / to",".","We aren't going to go out tonight."],
+  ["今夜 勉強する つもりですか。","are / study / you / tonight / going / to","?","Are you going to study tonight?"]],
+ "C":[
+  ["I am going to buy a new bag.","わたしは 新しい かばんを 買う 予定です。"],
+  ["Is she going to visit Tokyo?","彼女は 東京を 訪れる 予定ですか。"]],
+ "D":[
+  ["今週末は 何を する 予定ですか。","8語","What are you going to do this weekend?"],
+  ["わたしは 夏休みに 沖縄へ 行く 予定です。","8語","I'm going to go to Okinawa this summer."]]},
+"14":{
+ "A":[
+  ["「彼女は 中国語を 話せます。」 She (　) Chinese.","can speak"],
+  ["「ケンは ギターが ひけますか。」 (　) Ken play the guitar?","Can"],
+  ["「わたしたちは ここで 星を 見ることが できる。」 We can (　) stars here.","see"],
+  ["「わたしは ピアノが ひけます。」 I (　) the piano.","can play"],
+  ["「彼女は 速く 走れる。」 She is able (　) fast.","to run"]],
+ "B":[
+  ["わたしは 速く 泳げます。","swim / can / fast / I",".","I can swim fast."],
+  ["彼女は ピアノが ひけます。","the / can / play / she / piano",".","She can play the piano."],
+  ["彼は 英語が 話せません。","speak / can't / he / English",".","He can't speak English."],
+  ["あなたは 料理が できますか。","you / cook / can","?","Can you cook?"]],
+ "C":[
+  ["Can you swim?","あなたは 泳げますか。"],
+  ["I can teach you.","わたしは あなたに 教えることが できます。"]],
+ "D":[
+  ["ドアを 開けて くれる？","5語","Can you open the door?"],
+  ["この ペンを 使っても いい？","5語","Can I use this pen?"]]},
+"15":{
+ "A":[
+  ["「あなたは ここで 走っては いけません。」 You (　) run here.","must not"],
+  ["「彼女は 今夜 勉強しなければ ならない。」 She (　) study tonight.","has to"],
+  ["「わたしは きのう 病院へ 行かなければ ならなかった。」 I (　) go to the hospital yesterday.","had to"],
+  ["「あなたは 宿題を しなければ なりません。」 You (　) do your homework.","must"],
+  ["「彼は 早く 起きなければ ならない。」 He (　) get up early.","has to"]],
+ "B":[
+  ["あなたは 手を 洗わなければ なりません。","must / hands / you / your / wash",".","You must wash your hands."],
+  ["彼女は 今夜 勉強しなければ なりません。","she / to / tonight / has / study",".","She has to study tonight."],
+  ["ここで 電話を 使っては いけません。","your / not / you / phone / must / use / here",".","You must not use your phone here."],
+  ["あしたは 来なくても いいです。","tomorrow / have / don't / come / you / to",".","You don't have to come tomorrow."]],
+ "C":[
+  ["I have to clean my room.","わたしは 部屋を そうじしなければ ならない。"],
+  ["You must not swim here.","ここで 泳いでは いけません。"]],
+ "D":[
+  ["わたしは 学校まで 歩かなければ ならなかった。","6語","I had to walk to school."],
+  ["わたしは 行かなければ なりませんか。","5語","Do I have to go?"]]},
+"16":{
+ "A":[
+  ["「あなたは もっと 野菜を 食べたほうが いいです。」 You (　) eat more vegetables.","should"],
+  ["「彼は 病気かもしれない。」 He (　) be sick.","may"],
+  ["「わたしが 皿を 洗いましょうか。」 (　) I wash the dishes?","Shall"],
+  ["「早く ねたほうが いいですよ。」 You (　) go to bed early.","should"],
+  ["「夜おそく 食べないほうが いい。」 You (　) eat late at night.","shouldn't"]],
+ "B":[
+  ["入っても いいですか。","in / I / come / may","?","May I come in?"],
+  ["彼は 今 いそがしいかもしれない。","busy / he / be / may / now",".","He may be busy now."],
+  ["医者に みて もらったほうが いいですよ。","a / doctor / see / should / you",".","You should see a doctor."],
+  ["手伝って くれますか。","you / will / help / me","?","Will you help me?"]],
+ "C":[
+  ["Shall I carry your bag?","あなたの かばんを 運びましょうか。"],
+  ["Will you tell our teacher?","わたしたちの 先生に 言って くれますか。"]],
+ "D":[
+  ["窓を 開けましょうか。","5語","Shall I open the window?"],
+  ["おどりませんか。","3語","Shall we dance?"]]},
+"17":{
+ "A":[
+  ["「あれは 何ですか。」 (　) is that?","What"],
+  ["「あなたは 何時に 学校へ 行きますか。」 What time (　) you go to school?","do"],
+  ["「彼は 何を 食べますか。」 What (　) he eat?","does"],
+  ["「あなたは 何の スポーツを しますか。」 (　) do you play?","What sport"],
+  ["「あなたは 何色が 好きですか。」 What (　) do you like?","color"]],
+ "B":[
+  ["あなたは 何が 好きですか。","what / do / like / you","?","What do you like?"],
+  ["これは 何ですか。","this / what / is","?","What is this?"],
+  ["あなたは 何時に 起きますか。","what / up / you / get / time / do","?","What time do you get up?"],
+  ["あなたは 何色が 好きですか。","what / color / like / you / do","?","What color do you like?"]],
+ "C":[
+  ["What sport do you like?","あなたは 何の スポーツが 好きですか。"],
+  ["What does she have in her hand?","彼女は 手に 何を 持って いますか。"]],
+ "D":[
+  ["きょうは 何曜日ですか。","5語","What day is it today?"],
+  ["きょうは 何月何日ですか。","4語","What's the date today?"]]},
+"18":{
+ "A":[
+  ["「あの 女性は だれですか。」 (　) is that woman?","Who"],
+  ["「だれが この 写真を とりましたか。」 Who (　) this picture?","took"],
+  ["「だれが 英語を 教えていますか。」 Who (　) English?","teaches"],
+  ["「だれが 夕食を 作りますか。」 Who (　) dinner?","cooks"],
+  ["「これは だれの かばんですか。」 (　) bag is this?","Whose"]],
+ "B":[
+  ["あの 男の子は だれですか。","boy / that / who / is","?","Who is that boy?"],
+  ["これは だれの かばんですか。","is / bag / this / whose","?","Whose bag is this?"],
+  ["この ペンは だれのものですか。","this / whose / is / pen","?","Whose is this pen?"],
+  ["だれが ピアノを ひきますか。","plays / the / piano / who","?","Who plays the piano?"]],
+ "C":[
+  ["Who is your English teacher?","あなたの 英語の 先生は だれですか。"],
+  ["Whose notebook is this?","これは だれの ノートですか。"]],
+ "D":[
+  ["だれが この ケーキを 作りましたか。","4語","Who made this cake?"],
+  ["それは わたしのものです。","2語","It's mine."]]},
+"19":{
+ "A":[
+  ["「なぜ あなたは 英語が 好きなのですか。」 (　) do you like English?","Why"],
+  ["「駅は どこですか。」 (　) is the station?","Where"],
+  ["「彼は どこで 働いていますか。」 Where (　) he work?","does"],
+  ["「あなたは いつ 勉強しますか。」 (　) do you study?","When"],
+  ["「あなたの 誕生日は いつですか。」 (　) is your birthday?","When"]],
+ "B":[
+  ["あなたは どこに 住んでいますか。","you / do / live / where","?","Where do you live?"],
+  ["駅は どこですか。","where / the / station / is","?","Where is the station?"],
+  ["あなたの 誕生日は いつですか。","birthday / when / is / your","?","When is your birthday?"],
+  ["あなたは いつ テニスを しますか。","you / do / when / play / tennis","?","When do you play tennis?"]],
+ "C":[
+  ["Where is my bag?","わたしの かばんは どこですか。"],
+  ["When do you do your homework?","あなたは いつ 宿題を しますか。"]],
+ "D":[
+  ["なぜ あなたは 英語が 好きなのですか。","5語","Why do you like English?"],
+  ["楽しいからです。","3語","Because it's fun."]]},
+"20":{
+ "A":[
+  ["「あなたは どうやって 駅へ 行きますか。」 (　) do you go to the station?","How"],
+  ["「あなたの 妹は 何歳ですか。」 How (　) is your sister?","old"],
+  ["「ここから 駅まで どのくらい ありますか。」 (　) far is it from here to the station?","How"],
+  ["「あなたは 本を 何冊 持って いますか。」 How (　) books do you have?","many"],
+  ["「今日の 東京の 天気は どうですか。」 (　) is the weather in Tokyo today?","How"]],
+ "B":[
+  ["あなたは どうやって 学校へ 行きますか。","you / to / go / school / do / how","?","How do you go to school?"],
+  ["あなたは 本を 何冊 持っていますか。","you / many / have / do / books / how","?","How many books do you have?"],
+  ["あなたの お兄さんは 何歳ですか。","is / how / old / brother / your","?","How old is your brother?"],
+  ["きょうの 東京の 天気は どうですか。","the / in / Tokyo / is / weather / today / how","?","How is the weather in Tokyo today?"]],
+ "C":[
+  ["How old are you?","あなたは 何歳ですか。"],
+  ["How many cats do you have?","あなたは ねこを 何びき 飼って いますか。"]],
+ "D":[
+  ["ここから 駅まで どのくらい ありますか。","9語","How far is it from here to the station?"],
+  ["駅まで どのくらい かかりますか。","8語","How long does it take to the station?"]]},
+"21":{
+ "A":[
+  ["「急ぎなさい、さもないと 遅れるよ。」 Hurry up, (　) you'll be late.","or"],
+  ["「気をつけて。」 (　) careful.","Be"],
+  ["「窓を 開けなさい。」 (　) the window.","Open"],
+  ["「ここで 走っては いけません。」 (　) run here.","Don't"],
+  ["「公園へ 行きましょう。」 (　) go to the park.","Let's"]],
+ "B":[
+  ["窓を 開けなさい。","window / open / the",".","Open the window."],
+  ["静かに しなさい。","quiet / be",".","Be quiet."],
+  ["ここで 走らないで。","here / don't / run",".","Don't run here."],
+  ["どうぞ 座って ください。","down / sit / please",".","Please sit down."]],
+ "C":[
+  ["Wash your hands.","手を 洗いなさい。"],
+  ["Let's play tennis.","テニスを しましょう。"]],
+ "D":[
+  ["公園へ 行きましょう。","5語","Let's go to the park."],
+  ["ここで 電話を 使わないで ください。","6語","Please don't use your phone here."]]},
+"22":{
+ "A":[
+  ["「なんて いい 天気でしょう。」 (　) nice weather!","What"],
+  ["「なんて すてきな かばんでしょう。」 What (　) nice bag!","a"],
+  ["「なんて 美しいのでしょう。」 (　) beautiful!","How"],
+  ["「彼は なんて 速く 走るのでしょう。」 How (　) he runs!","fast"],
+  ["「なんて 美しい 花でしょう。」 (　) beautiful flowers!","What"]],
+ "B":[
+  ["なんて 美しいんでしょう。","beautiful / how","!","How beautiful!"],
+  ["彼は なんて 速く 走るんでしょう。","he / how / runs / fast","!","How fast he runs!"],
+  ["なんて すてきな かばんでしょう。","nice / a / bag / what","!","What a nice bag!"],
+  ["彼女は なんて やさしい 女の子なんでしょう。","she / a / what / girl / is / kind","!","What a kind girl she is!"]],
+ "C":[
+  ["What a big dog!","なんて 大きな 犬でしょう。"],
+  ["How kind she is!","彼女は なんて 親切なのでしょう。"]],
+ "D":[
+  ["なんて きれいな 花でしょう。","3語","What beautiful flowers!"],
+  ["この 部屋は なんて 広いんでしょう。","5語","How large this room is!"]]},
+"23":{
+ "A":[
+  ["「わたしは 箱を 2つ 持っています。」 I have two (　).","boxes"],
+  ["「男の人たちが 3人 います。」 There are three (　).","men"],
+  ["「これは わたしたちの 学校です。」 This is (　) school.","our"],
+  ["「彼らを 知っていますか。」 Do you know (　)?","them"],
+  ["「その ペンは あなたの ものです。」 The pen is (　).","yours"]],
+ "B":[
+  ["わたしには 兄弟が 2人 います。","two / I / brothers / have",".","I have two brothers."],
+  ["わたしを 手伝って ください。","help / me / please",".","Please help me."],
+  ["この ペンは わたしの ものです。","pen / mine / this / is",".","This pen is mine."],
+  ["わたしは 彼を よく 知っています。","well / I / him / know",".","I know him well."]],
+ "C":[
+  ["These are my books.","これらは わたしの 本です。"],
+  ["This bag is hers.","この かばんは 彼女のものです。"]],
+ "D":[
+  ["あの かばんは 彼女の ものです。","4語","That bag is hers."],
+  ["わたしたちの 先生は 親切です。","4語","Our teacher is kind."]]},
+"24":{
+ "A":[
+  ["「わたしは 10時に 寝る。」 I go to bed (　) ten.","at"],
+  ["「かぎは テーブルの 上に ある。」 The key is (　) the table.","on"],
+  ["「犬は いすの 下に いる。」 The dog is (　) the chair.","under"],
+  ["「わたしの 家は 公園の 近くに ある。」 My house is (　) the park.","near"],
+  ["「駅で 会おう。」 Let's meet (　) the station.","at"]],
+ "B":[
+  ["わたしの かばんは 机の 上に あります。","is / on / bag / desk / my / the",".","My bag is on the desk."],
+  ["ボールは 車の 下に あります。","is / under / ball / the / the / car",".","The ball is under the car."],
+  ["駅で 会いましょう。","the / meet / station / at / I'll / you",".","I'll meet you at the station."],
+  ["学校は 8時半に 始まります。","eight / school / starts / at / thirty",".","School starts at eight thirty."]],
+ "C":[
+  ["I get up at seven.","わたしは 7時に 起きます。"],
+  ["My bag is under the desk.","わたしの かばんは 机の 下に あります。"]],
+ "D":[
+  ["わたしの 誕生日は 5月です。","5語","My birthday is in May."],
+  ["わたしたちは 土曜日に サッカーを します。","5語","We play soccer on Saturdays."]]},
+"25":{
+ "A":[
+  ["「きのう ここに 古い 家が ありました。」 There (　) an old house here yesterday.","was"],
+  ["「机の 上に ペンが 3本 あります。」 There (　) three pens on the desk.","are"],
+  ["「ここに 古い 寺が あった。」 There (　) an old temple here.","was"],
+  ["「テーブルの 下に ねこが います。」 There (　) a cat under the table.","is"],
+  ["「この 近くに 銀行は ありますか。」 (　) there a bank near here?","Is"]],
+ "B":[
+  ["テーブルの 下に ねこが います。","under / the / a / there / is / table / cat",".","There is a cat under the table."],
+  ["わたしの 町には 公園が 2つ あります。","two / are / there / in / town / my / parks",".","There are two parks in my town."],
+  ["この 近くに 駅は ありません。","isn't / here / station / a / there / near",".","There isn't a station near here."],
+  ["この 近くに 銀行は ありますか。","a / is / there / bank / here / near","?","Is there a bank near here?"]],
+ "C":[
+  ["There is a book on the desk.","机の 上に 本が 1冊 あります。"],
+  ["There are many students in the room.","部屋に たくさんの 生徒が います。"]],
+ "D":[
+  ["あなたの 家族は 何人ですか。","8語","How many people are there in your family?"],
+  ["わたしの かばんは 机の 上に あります。","6語","My bag is on the desk."]]},
+"26":{
+ "A":[
+  ["「わたしは 歌手に なりたい。」 I want (　) a singer.","to be"],
+  ["「彼女は 料理するのが 好きです。」 She likes (　).","to cook"],
+  ["「雨が 降り始めた。」 It started (　).","to rain"],
+  ["「彼は ドアを 開けようとした。」 He (　) to open the door.","tried"],
+  ["「わたしの 夢は 先生に なることです。」 My dream is (　) a teacher.","to be"]],
+ "B":[
+  ["わたしは 先生に なりたいです。","a / teacher / to / be / I / want",".","I want to be a teacher."],
+  ["彼女は 絵を かくのが 好きです。","likes / to / pictures / she / draw",".","She likes to draw pictures."],
+  ["わたしは その本を 読もうとしました。","I / book / tried / read / the / to",".","I tried to read the book."],
+  ["雨が 降り始めました。","it / to / started / rain",".","It started to rain."]],
+ "C":[
+  ["I like to read books.","わたしは 本を 読むことが 好きです。"],
+  ["My dream is to travel around the world.","わたしの 夢は 世界中を 旅することです。"]],
+ "D":[
+  ["わたしの 夢は 医者に なることです。","7語","My dream is to be a doctor."],
+  ["彼は サッカーを したいです。","5語","He wants to play soccer."]]},
+"27":{
+ "A":[
+  ["「わたしは 英語を 勉強するために 早く 起きた。」 I got up early (　) English.","to study"],
+  ["「あなたに 会えて うれしい。」 I'm glad (　) you.","to see"],
+  ["「その 知らせを 聞いて おどろいた。」 I was surprised (　) the news.","to hear"],
+  ["「写真を とるために カメラを 買った。」 I bought a camera (　) pictures.","to take"],
+  ["「わたしたちは メールを 送るために コンピューターを 使います。」 We use computers (　) send emails.","to"]],
+ "B":[
+  ["わたしは 勉強するために 早く 起きました。","early / study / to / I / up / got",".","I got up early to study."],
+  ["彼は 祖母に 会うために 京都へ 行きました。","he / to / Kyoto / went / his / to / see / grandmother",".","He went to Kyoto to see his grandmother."],
+  ["わたしは テニスを するために 公園へ 行きました。","to / park / went / play / the / I / to / tennis",".","I went to the park to play tennis."],
+  ["あなたに 会えて うれしいです。","I'm / to / meet / you / happy",".","I'm happy to meet you."]],
+ "C":[
+  ["She went to the library to study.","彼女は 勉強するために 図書館へ 行った。"],
+  ["I was happy to see my friends.","わたしは 友だちに 会えて うれしかった。"]],
+ "D":[
+  ["彼女は 雪を 見て おどろきました。","7語","She was surprised to see the snow."],
+  ["わたしは その 知らせを 聞いて 悲しかった。","7語","I was sad to hear the news."]]},
+"28":{
+ "A":[
+  ["「わたしには 読む本が たくさん ある。」 I have many books (　).","to read"],
+  ["「テレビを 見る 時間が ない。」 I have no time (　) TV.","to watch"],
+  ["「するべき ことが たくさん ある。」 I have a lot of things (　).","to do"],
+  ["「京都には 訪れるべき 場所が たくさん ある。」 Kyoto has many (　).","places to visit"],
+  ["「何か 飲む ものが ほしい。」 I want something (　) drink.","to"]],
+ "B":[
+  ["わたしには するべき 宿題が たくさん あります。","do / to / have / a / I / homework / lot / of",".","I have a lot of homework to do."],
+  ["何か 食べるものは ありますか。","anything / you / eat / to / have / do","?","Do you have anything to eat?"],
+  ["学校へ 行く 時間です。","to / time / to / go / it's / school",".","It's time to go to school."],
+  ["何か 飲むものが ほしいです。","drink / to / something / want / I",".","I want something to drink."]],
+ "C":[
+  ["I have a lot of work to do.","わたしには するべき 仕事が たくさん ある。"],
+  ["I need a pen to write with.","わたしは 書くための ペンが 必要です。"]],
+ "D":[
+  ["京都には 訪れるべき 場所が たくさん あります。","6語","Kyoto has many places to visit."],
+  ["彼には テレビを 見る 時間が ありません。","7語","He has no time to watch TV."]]},
+"29":{
+ "A":[
+  ["「わたしは 料理の しかたを 知っている。」 I know (　) to cook.","how"],
+  ["「何を 食べれば いいか わからない。」 I don't know (　) eat.","what to"],
+  ["「彼は わたしに 泳ぎ方を 教えた。」 He taught me (　).","how to swim"],
+  ["「彼女は 何を 買うべきか 決めた。」 She decided (　) buy.","what to"],
+  ["「わたしは この 機械の 使い方を 知らない。」 I don't know (　) to use this machine.","how"]],
+ "B":[
+  ["わたしは 泳ぎ方を 知っています。","to / I / know / how / swim",".","I know how to swim."],
+  ["わたしは 何を したら よいか わかりません。","to / know / don't / I / what / do",".","I don't know what to do."],
+  ["駅への 行き方を 教えて ください。","please / how / the / to / station / get / tell / to / me",".","Please tell me how to get to the station."],
+  ["わたしは どこへ 行くべきか 決められません。","decide / can't / to / I / go / where",".","I can't decide where to go."]],
+ "C":[
+  ["I know how to make a cake.","わたしは ケーキの 作り方を 知って いる。"],
+  ["I don't know what to say.","何と 言えば いいか わからない。"]],
+ "D":[
+  ["いつ 始めれば よいか 教えて。","5語","Tell me when to start."],
+  ["彼は わたしに コンピューターの 使い方を 教えて くれた。","8語","He taught me how to use the computer."]]},
+"30":{
+ "A":[
+  ["「本を 読むことは 大切です。」 It is important (　) books.","to read"],
+  ["「わたしたちにとって 水を 飲むことは 大切だ。」 It is important for (　) to drink water.","us"],
+  ["「英語を 話すことは 楽しい。」 (　) is fun to speak English.","It"],
+  ["「わたしにとって 泳ぐことは かんたんです。」 It is easy (　) me to swim.","for"],
+  ["「あなたにとって 英語を 話すことは むずかしいですか。」 Is (　) difficult for you to speak English?","it"]],
+ "B":[
+  ["わたしにとって 泳ぐことは かんたんです。","for / swim / is / it / to / easy / me",".","It is easy for me to swim."],
+  ["本を 読むことは 大切です。","is / it / important / read / books / to",".","It is important to read books."],
+  ["彼にとって 早く 起きるのは 大変でした。","hard / him / to / up / it / was / for / get / early",".","It was hard for him to get up early."],
+  ["わたしたちにとって サッカーを するのは 楽しい。","for / us / fun / soccer / play / to / is / it",".","It is fun for us to play soccer."]],
+ "C":[
+  ["It is hard for me to get up early.","わたしにとって 早く 起きることは むずかしい。"],
+  ["It is fun to play games.","ゲームを することは 楽しい。"]],
+ "D":[
+  ["あなたにとって 英語を 話すのは むずかしいですか。","8語","Is it difficult for you to speak English?"],
+  ["毎日 運動することは 大切です。","7語","It is important to exercise every day."]]},
+"31":{
+ "A":[
+  ["「わたしは 寒すぎて 外に 出られない。」 I am (　) cold to go out.","too"],
+  ["「彼女は 1人で 旅行できる 年れいだ。」 She is (　) to travel alone.","old enough"],
+  ["「この 本は むずかしすぎて わたしには 読めない。」 This book is (　) difficult for me to read.","too"],
+  ["「彼は その 箱を 運べるほど 強い。」 He is strong (　) to carry the box.","enough"],
+  ["「わたしは とても いそがしかったので 昼食を 食べられなかった。」 I was (　) busy that I couldn't eat lunch.","so"]],
+ "B":[
+  ["わたしは つかれすぎて 歩けない。","walk / tired / too / am / I / to",".","I am too tired to walk."],
+  ["この お茶は 熱すぎて 飲めない。","too / hot / tea / this / to / is / drink",".","This tea is too hot to drink."],
+  ["この 箱は 重すぎて わたしには 運べない。","heavy / too / to / carry / box / for / this / me / is",".","This box is too heavy for me to carry."],
+  ["わたしは とても いそがしかったので 昼食を 食べられなかった。","lunch / eat / I / that / was / I / busy / couldn't / so",".","I was so busy that I couldn't eat lunch."]],
+ "C":[
+  ["This bag is too heavy to carry.","この かばんは 重すぎて 運べない。"],
+  ["He is old enough to drive a car.","彼は 車を 運転できる 年れいです。"]],
+ "D":[
+  ["彼女は 運転できる 年れいです。","6語","She is old enough to drive."],
+  ["この 箱は とても 重いので わたしは それを 運べない。","10語","This box is so heavy that I can't carry it."]]},
+"32":{
+ "A":[
+  ["「わたしは 彼女に 歌って ほしい。」 I want (　) to sing.","her"],
+  ["「父は わたしに 勉強するように 言った。」 My father (　) me to study.","told"],
+  ["「わたしは 母に 起こして くれるように たのんだ。」 I (　) my mother to wake me up.","asked"],
+  ["「ケンに 電話するように 言って。」 Tell Ken (　) me.","to call"],
+  ["「先生は わたしに 本を 読むように 言った。」 The teacher (　) me to read the book.","told"]],
+ "B":[
+  ["わたしは あなたに パーティーに 来てほしい。","the / want / you / to / I / to / come / party",".","I want you to come to the party."],
+  ["母は わたしに 部屋を そうじするように 言った。","room / my / clean / my / told / mother / me / to",".","My mother told me to clean my room."],
+  ["わたしは ケンに 手伝って くれるように たのんだ。","help / Ken / I / asked / to / me",".","I asked Ken to help me."],
+  ["先生は わたしたちに 静かに するように 言った。","to / us / told / teacher / the / quiet / be",".","The teacher told us to be quiet."]],
+ "C":[
+  ["I want you to help me.","わたしは あなたに 手伝って ほしい。"],
+  ["My teacher told me to study hard.","先生は わたしに 一生けんめい 勉強するように 言った。"]],
+ "D":[
+  ["あなたに これを 読んで いただきたい。","6語","I'd like you to read this."],
+  ["わたしは 彼に 来てほしい。","5語","I want him to come."]]},
+"33":{
+ "A":[
+  ["「先生は わたしたちを 早く 帰らせて くれた。」 The teacher (　) us go home early.","let"],
+  ["「わたしは 姉が 料理するのを 手伝った。」 I helped my sister (　).","cook"],
+  ["「わたしに やらせて。」 (　) me try.","Let"],
+  ["「父は わたしに 部屋を そうじさせた。」 My father (　) me clean my room.","made"],
+  ["「わたしは 彼が 箱を 運ぶのを 手伝った。」 I helped him (　) the box.","carry"]],
+ "B":[
+  ["わたしに やらせて。","me / let / try",".","Let me try."],
+  ["自己紹介を させて ください。","me / myself / let / introduce",".","Let me introduce myself."],
+  ["母は わたしを コンサートに 行かせて くれた。","my / mother / let / concert / to / the / go / me",".","My mother let me go to the concert."],
+  ["わたしは 彼が 箱を 運ぶのを 手伝った。","carry / helped / I / box / him / the",".","I helped him carry the box."]],
+ "C":[
+  ["She let me use her pen.","彼女は わたしに ペンを 使わせて くれた。"],
+  ["Let me help you, Mom.","お母さん、手伝わせて。"]],
+ "D":[
+  ["先生は わたしたちに その 本を 読ませた。","7語","The teacher made us read the book."],
+  ["父は わたしに 部屋を そうじさせた。","7語","My father made me clean my room."]]},
+"34":{
+ "A":[
+  ["「泳ぐことは よい 運動です。」 (　) is good exercise.","Swimming"],
+  ["「手伝ってくれて ありがとう。」 Thank you for (　) me.","helping"],
+  ["「彼女は 歌うのが 得意です。」 She is good at (　).","singing"],
+  ["「本を 読むことは おもしろい。」 Reading books (　) interesting.","is"],
+  ["「わたしは 音楽を 聞くのが 好きです。」 I like (　) to music.","listening"]],
+ "B":[
+  ["わたしは 映画を 見るのが 好きです。","like / I / watching / movies",".","I like watching movies."],
+  ["本を 読むことは おもしろい。","books / reading / interesting / is",".","Reading books is interesting."],
+  ["わたしの 趣味は 写真を とることです。","taking / pictures / is / hobby / my",".","My hobby is taking pictures."],
+  ["彼女は 料理が 得意です。","good / cooking / she / at / is",".","She is good at cooking."]],
+ "C":[
+  ["I enjoyed playing soccer.","わたしは サッカーを して 楽しんだ。"],
+  ["Swimming is fun.","泳ぐことは 楽しい。"]],
+ "D":[
+  ["手伝ってくれて ありがとう。","5語","Thank you for helping me."],
+  ["テニスを することは 楽しい。","4語","Playing tennis is fun."]]},
+"35":{
+ "A":[
+  ["「彼は 宿題を 終えた。」 He finished (　) his homework.","doing"],
+  ["「わたしたちは 歌って 楽しんだ。」 We enjoyed (　).","singing"],
+  ["「また 会えると いいな。」 I hope (　) you again.","to see"],
+  ["「彼女は 先生に なることに 決めた。」 She decided (　) a teacher.","to be"],
+  ["「話すのを やめてください。」 Please stop (　).","talking"]],
+ "B":[
+  ["わたしたちは 歌を 歌って 楽しみました。","songs / enjoyed / we / singing",".","We enjoyed singing songs."],
+  ["彼は 手紙を 書き終えました。","he / the / finished / writing / letter",".","He finished writing the letter."],
+  ["話すのを やめてください。","talking / please / stop",".","Please stop talking."],
+  ["わたしは 留学することに 決めました。","to / study / decided / abroad / I",".","I decided to study abroad."]],
+ "C":[
+  ["She began crying.","彼女は 泣き始めました。"],
+  ["Did you enjoy dancing at the party?","あなたは パーティーで おどるのを 楽しみましたか。"]],
+ "D":[
+  ["また あなたに 会えると いいな。","6語","I hope to see you again."],
+  ["雨が やみました。","3語","It stopped raining."]]},
+"36":{
+ "A":[
+  ["「この 箱は あの 箱より 重い。」 This box is (　) than that one.","heavier"],
+  ["「わたしは ケンより 速く 走る。」 I run (　) than Ken.","faster"],
+  ["「きょうは きのうより 暑い。」 Today is (　) than yesterday.","hotter"],
+  ["「英語は 数学より かんたんだ。」 English is (　) than math.","easier"],
+  ["「この 問題は あの 問題より むずかしい。」 This question is (　) difficult than that one.","more"]],
+ "B":[
+  ["わたしの かばんは あなたのより 大きい。","bigger / my / than / yours / is / bag",".","My bag is bigger than yours."],
+  ["この 問題は あの 問題より むずかしい。","one / question / this / difficult / that / more / than / is",".","This question is more difficult than that one."],
+  ["トムは ケンより 速く 走ります。","than / runs / Tom / faster / Ken",".","Tom runs faster than Ken."],
+  ["きょうは きのうより 暑い。","yesterday / than / hotter / today / is",".","Today is hotter than yesterday."]],
+ "C":[
+  ["Your idea is better than mine.","あなたの 考えは わたしのより よい。"],
+  ["Which is bigger, your dog or my cat?","あなたの 犬と わたしの ねこでは、どちらが 大きいですか。"]],
+ "D":[
+  ["ケンは トムより 背が 高い。","5語","Ken is taller than Tom."],
+  ["この 本は あの 本より おもしろい。","8語","This book is more interesting than that one."]]},
+"37":{
+ "A":[
+  ["「彼は クラスで いちばん 速く 走る。」 He runs the fastest (　) his class.","in"],
+  ["「これは 5つの中で いちばん 古い。」 This is the oldest (　) the five.","of"],
+  ["「わたしは すべての 教科の中で 英語が いちばん 好き。」 I like English the (　) of all subjects.","best"],
+  ["「これは 3つの中で いちばん 小さい。」 This is the smallest (　) the three.","of"],
+  ["「彼は クラスで いちばん 背が 高い。」 He is the tallest (　) his class.","in"]],
+ "B":[
+  ["富士山は 日本で いちばん 高い 山です。","Japan / mt. / the / in / highest / is / mountain / Fuji",".","Mt. Fuji is the highest mountain in Japan."],
+  ["これは 3つの中で いちばん 古い。","is / this / three / the / oldest / of / the",".","This is the oldest of the three."],
+  ["彼女は 日本で いちばん 有名な 歌手です。","most / famous / she / Japan / the / in / singer / is",".","She is the most famous singer in Japan."],
+  ["わたしは すべての 季節の中で 夏が いちばん 好きです。","summer / the / best / like / all / of / seasons / I",".","I like summer the best of all seasons."]],
+ "C":[
+  ["Ken runs the fastest in our class.","ケンは わたしたちの クラスで いちばん 速く 走ります。"],
+  ["Who is the tallest in your class?","あなたの クラスで いちばん 背が 高いのは だれ？"]],
+ "D":[
+  ["ケンは クラスで いちばん 背が 高い。","7語","Ken is the tallest in his class."],
+  ["この 本は すべての中で いちばん おもしろい。","8語","This book is the most interesting of all."]]},
+"38":{
+ "A":[
+  ["「わたしは あなたと 同じくらいの 年です。」 I am as (　) as you.","old"],
+  ["「この 箱は あの 箱ほど 重くない。」 This box is (　) as heavy as that one.","not"],
+  ["「春と 秋、どちらが 好き？」 (　) do you like better, spring or fall?","Which"],
+  ["「彼女は 兄と 同じくらい 速く 泳げる。」 She can swim as (　) as her brother.","fast"],
+  ["「この かばんは あの かばんの 2倍の 大きさ。」 This bag is (　) as big as that one.","twice"]],
+ "B":[
+  ["トムは ケンと 同じ 年です。","Tom / Ken / as / old / as / is",".","Tom is as old as Ken."],
+  ["わたしの かばんは あなたのほど 重くない。","is / as / heavy / bag / my / as / not / yours",".","My bag is not as heavy as yours."],
+  ["春と 秋では どちらが 好きですか。","like / fall / better, / spring / or / do / you / which","?","Which do you like better, spring or fall?"],
+  ["わたしは 野球より サッカーが 好きです。","like / soccer / I / better / baseball / than",".","I like soccer better than baseball."]],
+ "C":[
+  ["Which do you like better, dogs or cats?","あなたは 犬と ねこでは、どちらが 好きですか。"],
+  ["I like cats better than dogs.","わたしは 犬より ねこが 好き。"]],
+ "D":[
+  ["アヤは エマと 同じくらいの 背の 高さです。","6語","Aya is as tall as Emma."],
+  ["わたしは ねこより 犬が 好きです。","6語","I like dogs better than cats."]]},
+"39":{
+ "A":[
+  ["「わたしが 起きた とき、雪が 降って いた。」 (　) I got up, it was snowing.","When"],
+  ["「もし ひまなら、手伝って。」 (　) you are free, please help me.","If"],
+  ["「家に 帰った とき、母は 料理して いた。」 (　) I came home, my mother was cooking.","When"],
+  ["「つかれて いたので、早く 寝た。」 I went to bed early (　) I was tired.","because"],
+  ["「わたしは つかれて いたので、早く 寝た。」 I was tired, (　) I went to bed early.","so"]],
+ "B":[
+  ["子どもの とき、わたしは 大阪に 住んでいた。","I / lived / a / child, / was / Osaka / when / in / I",".","When I was a child, I lived in Osaka."],
+  ["そこに 着いたら 電話して。","there / call / when / get / me / you",".","Call me when you get there."],
+  ["もし ひまなら、買い物に 行こう。","are / if / shopping / you / go / free, / let's",".","If you are free, let's go shopping."],
+  ["あした 晴れたら、テニスを します。","will / play / is / tomorrow, / sunny / if / it / tennis / we",".","If it is sunny tomorrow, we will play tennis."]],
+ "C":[
+  ["When I came home, it was raining.","わたしが 家に 帰ったとき、雨が 降って いた。"],
+  ["If it is sunny, I'll go to the beach.","もし 晴れたら、わたしは 海に 行きます。"]],
+ "D":[
+  ["彼は やさしいので、わたしは 彼が 好きです。","7語","I like him because he is kind."],
+  ["具合が わるかったので 家に いた。","7語","I stayed home because I was sick."]]},
+"40":{
+ "A":[
+  ["「彼は つかれて いると 言った。」 He (　) that he was tired.","said"],
+  ["「あなたが 合格して うれしい。」 I'm (　) that you passed.","glad"],
+  ["「遅れて ごめんなさい。」 I'm (　) that I'm late.","sorry"],
+  ["「彼が 勝つと いいな。」 I (　) he will win.","hope"],
+  ["「あなたに 会えて うれしい。」 I'm (　) that I met you.","glad"]],
+ "B":[
+  ["わたしは 英語は 楽しいと 思う。","English / think / I / fun / is / that",".","I think that English is fun."],
+  ["わたしは 彼が 音楽を 好きなのを 知っている。","music / he / know / I / likes",".","I know he likes music."],
+  ["あした 晴れると いいな。","be / it / hope / sunny / I / will / tomorrow",".","I hope it will be sunny tomorrow."],
+  ["あなたが 来て くれて うれしい。","came / you / I'm / that / glad",".","I'm glad that you came."]],
+ "C":[
+  ["I think that he is kind.","わたしは 彼は 親切だと 思う。"],
+  ["I'm sure that you can do it.","わたしは、きっと あなたは それが できると 思います。"]],
+ "D":[
+  ["きっと あなたは テストに 合格すると 思う。","8語","I'm sure that you will pass the test."],
+  ["遅れて ごめんなさい。","5語","I'm sorry that I'm late."]]},
+"41":{
+ "A":[
+  ["「この 歌は 多くの 人に 歌われています。」 This song (　) by many people.","is sung"],
+  ["「その 寺は 100年前に 建てられた。」 The temple (　) 100 years ago.","was built"],
+  ["「この 車は 日本製では ありません。」 This car (　) made in Japan.","isn't"],
+  ["「この 本は 子どもたちに 読まれていますか。」 (　) this book read by children?","Is"],
+  ["「その 手紙は トムによって 書かれた。」 The letter was written (　) Tom.","by"]],
+ "B":[
+  ["この 部屋は ケンに 使われます。","used / Ken / by / this / is / room",".","This room is used by Ken."],
+  ["英語は 多くの 国で 話されています。","countries / in / many / spoken / English / is",".","English is spoken in many countries."],
+  ["この お寺は 1600年に 建てられました。","temple / 1600 / built / in / this / was",".","This temple was built in 1600."],
+  ["その 手紙は アヤによって 書かれました。","was / by / the / letter / written / Aya",".","The letter was written by Aya."]],
+ "C":[
+  ["Is English spoken in Australia?","オーストラリアでは 英語が 話されていますか。"],
+  ["It was made in Kyoto.","それは 京都で 作られました。"]],
+ "D":[
+  ["この 車は 日本で 作られて いません。","6語","This car isn't made in Japan."],
+  ["彼は みんなに 愛されています。","5語","He is loved by everyone."]]},
+"42":{
+ "A":[
+  ["「わたしは 2015年から ここに 住んでいる。」 I have lived here (　) 2015.","since"],
+  ["「彼は 3年間 日本に いる。」 He has been in Japan (　) three years.","for"],
+  ["「わたしたちは 長い間 友だちです。」 We (　) friends for a long time.","have been"],
+  ["「どのくらい 日本に いるのですか。」 (　) have you been in Japan?","How long"],
+  ["「けさから ずっと 雨だ。」 It has been rainy (　) this morning.","since"]],
+ "B":[
+  ["わたしは 10年間 東京に 住んでいます。","have / Tokyo / years / in / ten / lived / for / I",".","I have lived in Tokyo for ten years."],
+  ["彼は 先週から ずっと 体調が 悪い。","he / sick / has / been / week / since / last",".","He has been sick since last week."],
+  ["わたしたちは 長い間 知り合いです。","have / each / for / time / long / known / we / other / a",".","We have known each other for a long time."],
+  ["あなたは どのくらい 英語を 勉強していますか。","English / studied / how / you / long / have","?","How long have you studied English?"]],
+ "C":[
+  ["How long have you lived in this town?","あなたは どのくらい この 町に 住んでいますか。"],
+  ["I have lived here for three months.","わたしは ここに 3か月 住んでいます。"]],
+ "D":[
+  ["けさから ずっと 雨です。","7語","It has been rainy since this morning."],
+  ["彼女は きのうから ずっと いそがしい。","6語","She has been busy since yesterday."]]},
+"43":{
+ "A":[
+  ["「ちょうど 宿題を 終えたところだ。」 I have (　) finished my homework.","just"],
+  ["「もう 昼食を 食べましたか。」 Have you eaten lunch (　)?","yet"],
+  ["「わたしは まだ その 本を 読んでいない。」 I haven't read the book (　).","yet"],
+  ["「電車は もう 出発した。」 The train has (　) left.","already"],
+  ["「彼は もう 家を 出ました。」 He has (　) left home.","already"]],
+ "B":[
+  ["電車が ちょうど 着いたところです。","just / arrived / the / train / has",".","The train has just arrived."],
+  ["わたしは もう 昼食を 食べました。","have / eaten / lunch / I / already",".","I have already eaten lunch."],
+  ["もう 宿題を しましたか。","yet / done / you / have / your / homework","?","Have you done your homework yet?"],
+  ["彼女は まだ その 手紙を 読んでいません。","read / yet / letter / she / the / hasn't",".","She hasn't read the letter yet."]],
+ "C":[
+  ["She has already gone home.","彼女は もう 家に 帰って しまった。"],
+  ["Yes, I have just finished it.","はい、わたしは ちょうど それを 終えたところです。"]],
+ "D":[
+  ["わたしは かぎを なくしてしまいました。","5語","I have lost my key."],
+  ["わたしは ちょうど 宿題を 終えたところです。","6語","I have just finished my homework."]]},
+"44":{
+ "A":[
+  ["「彼は 京都に 2回 行ったことがある。」 He (　) been to Kyoto twice.","has"],
+  ["「わたしは 一度も 海外に 行ったことがない。」 I have (　) been abroad.","never"],
+  ["「今までに パンダを 見たことが ありますか。」 Have you (　) seen a panda?","ever"],
+  ["「何回 そこへ 行ったことが ありますか。」 (　) have you been there?","How many times"],
+  ["「彼女は 一度も 雪を 見たことが ない。」 She has (　) seen snow.","never"]],
+ "B":[
+  ["わたしは この 本を 2回 読んだことが あります。","this / book / have / read / twice / I",".","I have read this book twice."],
+  ["彼女は 一度も 納豆を 食べたことが ありません。","natto / she / never / eaten / has",".","She has never eaten natto."],
+  ["京都に 行ったことが ありますか。","have / Kyoto / you / to / been / ever","?","Have you ever been to Kyoto?"],
+  ["わたしは 彼に 1回 会ったことが あります。","him / once / seen / I / have",".","I have seen him once."]],
+ "C":[
+  ["How many times have you climbed Mt. Fuji?","富士山に 何回 登ったことが ありますか。"],
+  ["Have you ever been to Japan before?","あなたは 前に 日本に 来たことが ありますか。"]],
+ "D":[
+  ["わたしは 京都を 3回 訪れたことが あります。","6語","I have visited Kyoto three times."],
+  ["わたしは 一度も 雪を 見たことが ありません。","5語","I have never seen snow."]]},
+"45":{
+ "A":[
+  ["「彼らは 2時間 ずっと 話している。」 They (　) for two hours.","have been talking"],
+  ["「きのうから ずっと 雨が 降っている。」 It has been raining (　) yesterday.","since"],
+  ["「けさから ずっと 雪が 降っている。」 It has been snowing (　) this morning.","since"],
+  ["「わたしは 2時間 ずっと 勉強して いる。」 I have been (　) for two hours.","studying"],
+  ["「彼女は 10時から ずっと 待って いる。」 She (　) been waiting since ten.","has"]],
+ "B":[
+  ["わたしは 2時間 ずっと 勉強しています。","for / been / hours / two / have / studying / I",".","I have been studying for two hours."],
+  ["彼女は 10時から ずっと 待っています。","ten / been / waiting / has / since / she",".","She has been waiting since ten."],
+  ["けさから ずっと 雨が 降っています。","raining / has / it / since / this / morning / been",".","It has been raining since this morning."],
+  ["彼らは 1時間 ずっと サッカーを しています。","they / have / been / for / an / soccer / hour / playing",".","They have been playing soccer for an hour."]],
+ "C":[
+  ["He has been running for an hour.","彼は 1時間 ずっと 走って いる。"],
+  ["How long have you been reading that book?","あなたは その 本を どのくらい 読んでいますか。"]],
+ "D":[
+  ["あなたは どのくらい 英語を 学んで いますか。","7語","How long have you been learning English?"],
+  ["わたしは 3時間 ずっと 宿題を している。","9語","I have been doing my homework for three hours."]]},
+"46":{
+ "A":[
+  ["「あそこで 歌っている 女の子は エマです。」 The girl (　) there is Emma.","singing"],
+  ["「あそこで 泳いでいる 男の子は ケンです。」 The boy (　) there is Ken.","swimming"],
+  ["「ねむって いる ねこを 見て。」 Look at the (　) cat.","sleeping"],
+  ["「ドアの そばに 立って いる 男性は わたしの 父です。」 The man (　) by the door is my father.","standing"],
+  ["「ピアノを ひいて いる 女の子を 知って いますか。」 Do you know the girl (　) the piano?","playing"]],
+ "B":[
+  ["あそこで 走っている 男の子は ケンです。","is / Ken / boy / the / there / running",".","The boy running there is Ken."],
+  ["ねている ねこを 見て。","sleeping / at / cat / look / the",".","Look at the sleeping cat."],
+  ["ピアノを ひいている 女の子を 知っていますか。","girl / know / playing / do / piano / the / the / you","?","Do you know the girl playing the piano?"],
+  ["ドアの そばに 立っている 男の人は わたしの 父です。","standing / is / father / door / man / the / the / my / by",".","The man standing by the door is my father."]],
+ "C":[
+  ["Who is the boy reading a book?","本を 読んで いる 男の子は だれですか。"],
+  ["And who is the girl sitting on the bench?","そして、ベンチに すわっている 女の子は だれですか。"]],
+ "D":[
+  ["わたしは 川で 泳いでいる 犬を 見ました。","8語","I saw a dog swimming in the river."],
+  ["ステージで おどっている 女の子を 見て。","8語","Look at the girl dancing on the stage."]]},
+"47":{
+ "A":[
+  ["「わたしは 日本で 作られた 車を 持って いる。」 I have a car (　) in Japan.","made"],
+  ["「これは 父が とった 写真です。」 This is a picture (　) by my father.","taken"],
+  ["「われた ガラスに さわらないで。」 Don't touch the (　) glass.","broken"],
+  ["「わたしは 英語で 書かれた 本を 読んだ。」 I read a book (　) in English.","written"],
+  ["「ブラジルで 話されて いる 言語は ポルトガル語です。」 The language (　) in Brazil is Portuguese.","spoken"]],
+ "B":[
+  ["わたしは 日本で 作られた 車を 持っています。","made / car / Japan / have / a / in / I",".","I have a car made in Japan."],
+  ["これは 父が とった 写真です。","taken / this / father / my / picture / a / by / is",".","This is a picture taken by my father."],
+  ["割れた ガラスに さわらないで。","don't / broken / the / glass / touch",".","Don't touch the broken glass."],
+  ["わたしは 英語で 書かれた 本を 読みました。","in / book / read / written / I / English / a",".","I read a book written in English."]],
+ "C":[
+  ["This is a letter written by Ken.","これは ケンが 書いた 手紙です。"],
+  ["I like songs sung by Aya.","わたしは アヤが 歌う 歌が 好きです。"]],
+ "D":[
+  ["ブラジルで 話されている 言語は ポルトガル語です。","7語","The language spoken in Brazil is Portuguese."],
+  ["これは 母が 作った ケーキです。","8語","This is a cake made by my mother."]]},
+"48":{
+ "A":[
+  ["「わたしには 医者の おじが いる。」 I have an uncle (　) is a doctor.","who"],
+  ["「ケンと 話している 男の人は 先生です。」 The man (　) talking with Ken is a teacher.","who is"],
+  ["「人気の ある 歌手」 a singer (　) popular","who is"],
+  ["「わたしには 3か国語を 話せる 友だちが いる。」 I have a friend (　) can speak three languages.","who"],
+  ["「ピアノを ひいて いる 女の子は わたしの 妹です。」 The girl (　) is playing the piano is my sister.","who"]],
+ "B":[
+  ["わたしには 京都に 住んでいる 友だちが います。","Kyoto / have / I / friend / a / lives / who / in",".","I have a friend who lives in Kyoto."],
+  ["わたしは フランス語を 話せる 女の子を 知っています。","I / who / a / speak / know / can / girl / French",".","I know a girl who can speak French."],
+  ["ケンと 話している 男の人は わたしたちの 先生です。","is / man / who / the / is / teacher / with / Ken / talking / our",".","The man who is talking with Ken is our teacher."],
+  ["彼は 日本で 人気の ある 歌手です。","is / singer / popular / who / in / he / a / is / Japan",".","He is a singer who is popular in Japan."]],
+ "C":[
+  ["Who is the boy who is playing the guitar?","ギターを ひいている 男の子は だれですか。"],
+  ["He is my cousin who lives in Osaka.","彼は 大阪に 住んでいる わたしの いとこです。"]],
+ "D":[
+  ["わたしは 音楽が 好きな 友だちが ほしい。","7語","I want a friend who likes music."],
+  ["歌っている 女の子は わたしの 姉です。","8語","The girl who is singing is my sister."]]},
+"49":{
+ "A":[
+  ["「これは 駅へ 行く バスです。」 This is the bus (　) goes to the station.","which"],
+  ["「足の 長い 鳥」 a bird (　) long legs","which has"],
+  ["「わたしを 楽しい 気分に する 映画」 movies (　) me happy","which make"],
+  ["「机の 上に ある 本は わたしのです。」 The book (　) on the desk is mine.","which is"],
+  ["「耳の 長い 犬」 a dog (　) long ears","which has"]],
+ "B":[
+  ["これは 駅へ 行く バスです。","bus / to / is / a / this / goes / which / station / the",".","This is a bus which goes to the station."],
+  ["わたしは 青い 目の ねこを 飼っています。","that / have / I / a / has / cat / blue / eyes",".","I have a cat that has blue eyes."],
+  ["机の 上に ある 本は わたしのです。","mine / desk / is / on / is / the / which / the / book",".","The book which is on the desk is mine."],
+  ["京都は お寺の 多い 都市です。","Kyoto / city / is / many / temples / a / has / that",".","Kyoto is a city that has many temples."]],
+ "C":[
+  ["This is a book which has many pictures.","これは 絵が たくさん ある 本です。"],
+  ["I live in a house that has a big garden.","わたしは 大きな 庭の ある 家に 住んで いる。"]],
+ "D":[
+  ["わたしは 楽しい 気分に してくれる 映画が 好きです。","7語","I like movies which make me happy."],
+  ["わたしは 耳の 長い 犬を 飼っています。","8語","I have a dog which has long ears."]]},
+"50":{
+ "A":[
+  ["「これは 父が くれた 時計です。」 This is the watch (　) my father gave me.","that"],
+  ["「彼が 言った こと」 everything (　) he said","that"],
+  ["「わたしが きのう 買った 本」 the book I (　) yesterday","bought"],
+  ["「母が 作った ケーキは おいしかった。」 The cake my mother (　) was delicious.","made"],
+  ["「これは あなたが なくした かばんですか。」 Is this the bag (　) you lost?","that"]],
+ "B":[
+  ["これは わたしが きのう 買った 本です。","this / the / is / bought / I / book / yesterday",".","This is the book I bought yesterday."],
+  ["母が 作った ケーキは とても おいしかった。","the / mother / made / cake / delicious / my / was",".","The cake my mother made was delicious."],
+  ["これは あなたが なくした かばんですか。","lost / is / bag / you / this / the / that","?","Is this the bag that you lost?"],
+  ["わたしが 好きな 歌手は アヤです。","is / the / like / I / Aya / singer",".","The singer I like is Aya."]],
+ "C":[
+  ["This is the picture I took in Kyoto.","これは わたしが 京都で とった 写真です。"],
+  ["The book you gave me was interesting.","あなたが くれた 本は おもしろかった。"]],
+ "D":[
+  ["彼が 言った ことは すべて 本当だった。","6語","Everything that he said was true."],
+  ["わたしが きのう 会った 女の子は 親切だった。","7語","The girl I met yesterday was kind."]]},
+"51":{
+ "A":[
+  ["「先生は わたしたちに 数学を 教えて いる。」 The teacher teaches (　) math.","us"],
+  ["「わたしに 道を 教えて ください。」 Please (　) me the way.","tell"],
+  ["「あなたに いい 知らせを 話しましょう。」 I'll tell (　) good news.","you"],
+  ["「写真を 見せて ください。」 Please (　) your pictures.","show me"],
+  ["「父は わたしに 時計を 買って くれた。」 My father bought a watch (　) me.","for"]],
+ "B":[
+  ["わたしは 彼女に 花を あげた。","I / flowers / gave / her",".","I gave her flowers."],
+  ["わたしに ノートを 見せて ください。","show / me / notebook / your / please",".","Please show me your notebook."],
+  ["佐藤先生は わたしたちに 英語を 教えて います。","teaches / Sato / English / us / ms.",".","Ms. Sato teaches us English."],
+  ["父は わたしに 自転車を 買って くれた。","me / bike / bought / a / father / my",".","My father bought me a bike."]],
+ "C":[
+  ["My mother made me a cake.","母は わたしに ケーキを 作って くれた。"],
+  ["Can you show me the card?","わたしに その カードを 見せて くれますか。"]],
+ "D":[
+  ["わたしは ケンに 手紙を 送った。","6語","I sent a letter to Ken."],
+  ["わたしは 彼女に 花を あげた。（to を 使って）","5語","I gave flowers to her."]]},
+"52":{
+ "A":[
+  ["「あなたは ねむそうに 見える。」 You (　) sleepy.","look"],
+  ["「その 赤ちゃんを 何と 名づけたの？」 What did you (　) the baby?","name"],
+  ["「彼女は 歌手に なった。」 She (　) a singer.","became"],
+  ["「彼は 先生に なった。」 He (　) a teacher.","became"],
+  ["「わたしたちは 彼を ケンと 呼びます。」 We (　) him Ken.","call"]],
+ "B":[
+  ["あなたは つかれて いるように 見える。","look / tired / you",".","You look tired."],
+  ["彼は 先生に なった。","a / became / teacher / he",".","He became a teacher."],
+  ["わたしたちは 彼を ケンと 呼ぶ。","him / call / Ken / we",".","We call him Ken."],
+  ["この 歌は わたしを 幸せに する。","happy / song / this / me / makes",".","This song makes me happy."]],
+ "C":[
+  ["She looks happy.","彼女は うれしそうに 見える。"],
+  ["His words made me happy.","彼の 言葉は わたしを うれしく させた。"]],
+ "D":[
+  ["その 映画は わたしたちを 悲しく させた。","5語","The movie made us sad."],
+  ["わたしを アヤと 呼んで ください。","4語","Please call me Aya."]]},
+"53":{
+ "A":[
+  ["「彼女が 何を 買ったか 教えて。」 Tell me what she (　).","bought"],
+  ["「わたしは 彼女が どこに 住んで いるか 知って いる。」 I know (　) she lives.","where"],
+  ["「これが 何か わからない。」 I don't know what this (　).","is"],
+  ["「今 何時か 知って いますか。」 Do you know what time it (　)?","is"],
+  ["「だれが 窓を わったか 知って いる。」 I know (　) broke the window.","who"]],
+ "B":[
+  ["わたしは 彼女が どこに 住んでいるか 知っています。","know / she / lives / I / where",".","I know where she lives."],
+  ["わたしは これが 何か わかりません。","I / this / know / what / don't / is",".","I don't know what this is."],
+  ["今 何時か 知っていますか。","know / what / do / is / time / it / you","?","Do you know what time it is?"],
+  ["いつ ここに 来たか 教えて。","tell / here / came / when / me / you",".","Tell me when you came here."]],
+ "C":[
+  ["I don't know where he lives.","彼が どこに 住んで いるか わからない。"],
+  ["Do you know who that boy is?","あの 男の子が だれか 知って いますか。"]],
+ "D":[
+  ["わたしは だれが 窓を わったか 知っています。","6語","I know who broke the window."],
+  ["駅が どこか 知っていますか。","7語","Do you know where the station is?"]]},
+"54":{
+ "A":[
+  ["「兄が いたら いいのに。」 I wish I (　) a brother.","had"],
+  ["「わたしが あなただったら いいのに。」 I wish I (　) you.","were"],
+  ["「歌が 上手だったら いいのに。」 I wish I (　) sing well.","could"],
+  ["「お金が たくさん あったら いいのに。」 I wish I (　) a lot of money.","had"],
+  ["「わたしが 先生だったら いいのに。」 I wish I (　) a teacher.","were"]],
+ "B":[
+  ["車を 持っていたら いいのに。","had / wish / I / I / car / a",".","I wish I had a car."],
+  ["鳥だったら いいのに。","bird / a / wish / were / I / I",".","I wish I were a bird."],
+  ["英語が 上手に 話せたら いいのに。","speak / I / English / well / wish / I / could",".","I wish I could speak English well."],
+  ["彼が ここに いたら いいのに。","he / were / here / I / wish",".","I wish he were here."]],
+ "C":[
+  ["I wish I had more time.","もっと 時間が あれば いいのに。"],
+  ["I wish I were a genius!","天才だったら いいのに！"]],
+ "D":[
+  ["海の 近くに 住んでいたら いいのに。","7語","I wish I lived near the sea."],
+  ["ピアノが ひけたら いいのに。","7語","I wish I could play the piano."]]},
+"55":{
+ "A":[
+  ["「もし ひまなら、映画に 行くのに。」 If I (　) free, I would go to the movies.","were"],
+  ["「もし 鳥なら、飛んで いけるのに。」 If I (　) a bird, I could fly.","were"],
+  ["「もし 時間が あれば、手伝うのに。」 If I had time, I (　) you.","would help"],
+  ["「もし わたしが あなたなら、本当の ことを 言うのに。」 If I (　) you, I would tell the truth.","were"],
+  ["「もし 彼の 番号を 知って いれば、電話するのに。」 If I (　) his number, I would call him.","knew"]],
+ "B":[
+  ["もし 時間が あれば、あなたと 行くのに。","go / I / time, / if / had / would / I / you / with",".","If I had time, I would go with you."],
+  ["もし わたしが あなたなら、本当の ことを 言うのに。","tell / the / I / were / would / I / if / you, / truth",".","If I were you, I would tell the truth."],
+  ["もし お金持ちなら、家を 買えるのに。","a / buy / were / house / rich, / I / could / I / if",".","If I were rich, I could buy a house."],
+  ["もし 彼の 番号を 知っていたら、電話するのに。","number, / knew / I / him / would / I / his / if / call",".","If I knew his number, I would call him."]],
+ "C":[
+  ["If I were a bird, I would fly to you.","もし わたしが 鳥なら、あなたの ところへ 飛んで いくのに。"],
+  ["If I were you, I would say sorry first.","わたしが あなたなら、先に あやまるな。"]],
+ "D":[
+  ["もし 100万円 あったら、何を しますか。","10語","What would you do if you had a million yen?"],
+  ["もし わたしが あなたなら、医者に 行くのに。","9語","If I were you, I would see a doctor."]]}
+}

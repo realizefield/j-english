@@ -30,7 +30,7 @@ const FILES = {
  'matome.pdf':'文法事項のまとめ','practice_part1_u01-06.pdf':'練習テキスト 第1部','practice_part2_u07-13.pdf':'練習テキスト 第2部',
  'practice_part3_u14-25.pdf':'練習テキスト 第3部','practice_part4_u26-41.pdf':'練習テキスト 第4部','practice_part5_u42-55.pdf':'練習テキスト 第5部',
  'pronoun_sheet.pdf':'代名詞 書き取りシート'};
-let vo = false; try { vo = localStorage.getItem('jeg2:viewonly') === '1'; } catch (e) {}
+const vo = false; // 2026-12-28 先生の決定：高認の生徒も印刷できる
 const f = new URLSearchParams(location.search).get('f');
 const $ = id => document.getElementById(id);
 if (!FILES[f]) { $('msg').textContent = 'プリントが 見つかりません。'; throw 0; }
