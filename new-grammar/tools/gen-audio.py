@@ -11,9 +11,10 @@ P=root+'/index.html';K=os.environ.get('KOKORO','/home/user/tts')
 src=open(P,encoding='utf8').read();m=re.search(r'^const DATA=(\{.*\});?$',src,re.M);D=json.loads(m[1])
 # 日本語の文の中の英語の読み
 YOMI={"I'm":'アイム',"don't":'ドント',"didn't":'ディドゥント',"aren't":'アーント',"isn't":'イズント','am':'アム','are':'アー','is':'イズ','be':'ビー','not':'ノット','I':'アイ','you':'ユー','You':'ユー','he':'ヒー','she':'シー','it':'イット','we':'ウィー','We':'ウィー','they':'ゼイ','They':'ゼイ','in':'イン','at':'アット','from':'フロム','home':'ホーム','here':'ヒア','Are':'アー','Is':'イズ','Do':'ドゥー','Did':'ディド','did':'ディド','No':'ノー','Were':'ワー','play':'プレイ','come':'カム','go':'ゴー','eat':'イート','watch':'ウォッチ','drink':'ドリンク','study':'スタディ','like':'ライク','student':'スチューデント','s':'エス','busy':'ビジー','Ken':'ケン','Emma':'エマ','and':'アンド','I の':'アイの'}
-EXTRA={'does':'ダズ','es':'イーエス','ed':'イーディー','ing':'アイエヌジー','ie':'アイイー','sh':'エスエイチ','ch':'シーエイチ','gh':'ジーエイチ','x':'エックス','o':'オー','a':'エー','i':'アイ','u':'ユー','e':'イー','y':'ワイ','d':'ディー','t':'ティー','do':'ドゥー','have':'ハブ','has':'ハズ','stop':'ストップ','look':'ルック','help':'ヘルプ','visit':'ヴィジット','read':'リード','sing':'シング','listen':'リッスン','see':'シー','goed':'ゴード','went':'ウェント','yesterday':'イエスタデイ','cuts':'カッツ','was':'ワズ','were':'ワー','teacher':'ティーチャー'}
-JA=[('の語','のご'),('三単現','さんたんげん'),('過去形','かこけい'),('進行形','しんこうけい'),('母音字','ぼいんじ'),('子音字','しいんじ'),('そのまま ','そのまま、'),('オート という','オート、と いう'),('ゴード とは','ゴード、とは'),('・','、'),('形 ','形、'),('動詞 ','動詞、'),('→',''),('中なので','なかなので'),('彼ら','かれら'),('何か','なにか'),('何」','なに」'),('「何','「なに')]
+EXTRA={'take':'テイク','last':'ラスト','an':'アン','is':'イズ','book':'ブック','she':'シー','have':'ハブ','I':'アイ','or':'オア','bought':'ボート','know':'ノウ','The':'ザ','speaks':'スピークス','yesterday':'イエスタデイ','to':'トゥー','how':'ハウ','what':'ワット','which':'ウィッチ','when':'ウェン','where':'ウェア','who':'フー','that':'ザット','has':'ハズ','make':'メイク','made':'メイド','by':'バイ','can':'キャン','will':'ウィル','could':'クド','would':'ウッド','might':'マイト','should':'シュッド','this':'ディス','cake':'ケイク','windows':'ウィンドウズ','wish':'ウィッシュ','if':'イフ','had':'ハド','for':'フォー','since':'シンス','just':'ジャスト','already':'オールレディ','yet':'イェット','ever':'エバー','never':'ネバー','before':'ビフォー','been':'ビーン','gone':'ゴーン','ago':'アゴー','a':'ア','cook':'クック','bus':'バス','something':'サムシング','start':'スタート','want':'ウォント','say':'セイ','girl':'ガール','shop':'ショップ','lives':'リブズ','next':'ネクスト','door':'ドア','the':'ザ','man':'マン','doctor':'ドクター','does':'ダズ','es':'イーエス','ed':'イーディー','ing':'アイエヌジー','ie':'アイイー','sh':'エスエイチ','ch':'シーエイチ','gh':'ジーエイチ','x':'エックス','o':'オー','a':'エー','i':'アイ','u':'ユー','e':'イー','y':'ワイ','d':'ディー','t':'ティー','do':'ドゥー','have':'ハブ','has':'ハズ','stop':'ストップ','look':'ルック','help':'ヘルプ','visit':'ヴィジット','read':'リード','sing':'シング','listen':'リッスン','see':'シー','goed':'ゴード','went':'ウェント','yesterday':'イエスタデイ','cuts':'カッツ','was':'ワズ','were':'ワー','teacher':'ティーチャー'}
+JA=[('の語','のご'),('三単現','さんたんげん'),('過去形','カコケイ'),('何のため','なんのため'),('人か ものか','ひとか、ものか'),('1組','ひとくみ'),('同じ 型','おなじカタ'),('進行形','しんこうけい'),('母音字','ぼいんじ'),('子音字','しいんじ'),('そのまま ','そのまま、'),('オート という','オート、と いう'),('ゴード とは','ゴード、とは'),('・','、'),('形 ','形、'),('動詞 ','動詞、'),('→',''),('中なので','なかなので'),('彼ら','かれら'),('何か','なにか'),('何」','なに」'),('「何','「なに')]
 def yomi(t):
+    t=re.sub(r'\ba (?=[a-z])','ア ',t)
     t=re.sub(r"[A-Za-z][A-Za-z']*",lambda x:YOMI.get(x[0]) or YOMI.get(x[0].lower()) or EXTRA.get(x[0].lower()) or sys.exit('読みがない: '+x[0]+' / '+t),t)
     for a,b in JA:t=t.replace(a,b)
     return re.sub(r'(?<=[ぁ-んァ-ヶ一-龠]) +(?=[ぁ-んァ-ヶ一-龠「])','',t)
@@ -26,7 +27,7 @@ def _walk(x):
 # 英語の 読みが 2つ ある 動詞（発音記号で 指定）
 PH=[(r'\blive\b','lˈɪv'),(r'\buse\b','jˈuːz'),(r'\bclose\b','klˈoʊz'),(r'(?<=read, )read\b','ɹˈɛd')]
 def phon(t):
-    if not any(re.search(a,t) for a,_ in PH) or not re.fullmatch(r"[a-z]+(, [a-z]+)*\.( [a-z]+, [a-z]+\.)*",t):return None
+    if not any(re.search(a,t) for a,_ in PH) or not re.fullmatch(r"[a-z]+(, [a-z]+)*\.( [a-z]+(, [a-z]+)+\.)*",t):return None
     out=t
     for a,b in PH:out=re.sub(a,'<'+b+'>',out)
     return ''.join(x[1:-1] if x[0]=='<' else x if re.fullmatch(r'[., ]+',x) else ko.tokenizer.phonemize(x,'en-us').strip() for x in re.findall(r'<[^>]+>|[., ]+|[a-z]+',out))
@@ -61,7 +62,7 @@ for u in D['units']:
         for r in h.get('rows',[]):
             for w in r['w']:b,n,t=w['f'];how_need('en',f'{b}, {b[:len(b)-n]+t}.',w,'c')
         for g in h.get('groups',[]):
-            for w in g['w']:how_need('en',f'{w[0]}, {w[1]}.',w,4)
+            for w in g['w']:how_need('en',f'{w[0]}, {w[1]}, {w[5]}.' if len(w)>5 else f'{w[0]}, {w[1]}.',w,4)
 if len(sys.argv)>2:   # 単元を しぼる
     keep={id(o) for u in D['units'] if u['lb']==sys.argv[2] for o in _walk(u)};jobs=[j for j in jobs if id(j[2]) in keep]
 uniq=list(dict.fromkeys((v,t) for v,t,_,_ in jobs));print(len(jobs),'か所',len(uniq),'文')
