@@ -193,10 +193,10 @@ main{padding:18px 16px 120px}
 .more{margin-top:10px}.more summary{cursor:pointer;font-weight:700;color:var(--main)}.pdfs span{font-size:14px;align-self:center}
 /* つけ方レッスン */
 .fms{display:grid;gap:10px;justify-content:center;font-family:system-ui,sans-serif;font-size:clamp(20px,5.4vw,30px);font-weight:700}
-.fms>div{display:grid;grid-template-columns:minmax(4.2em,auto) 1.4em minmax(5.4em,auto);align-items:center;border-radius:10px;padding:2px 10px;transition:background .2s}
+.fms>div{display:grid;grid-template-columns:3.5em 1.2em 5.1em minmax(0,6.5em);align-items:center;border-radius:10px;padding:2px 10px;transition:background .2s}
 .fms>div.lit{background:#ffd43b66}.fms span:first-child{text-align:right}.fms .ar{text-align:center;color:var(--sub);font-weight:400}
 .fms s,.hw s{text-decoration-thickness:3px;text-decoration-color:var(--ng);color:var(--sub)}.fms em,.hw em{font-style:normal;color:var(--ng)}
-.fms.ngs span:first-child{color:var(--sub);text-decoration:line-through;text-decoration-color:var(--ng);text-decoration-thickness:3px}.fms.ngs span:last-child{color:var(--ok)}
+.fms.ngs span:first-child{color:var(--sub);text-decoration:line-through;text-decoration-color:var(--ng);text-decoration-thickness:3px}.fms.ngs .gd{color:var(--ok)}.fms .wm{font:400 clamp(13px,3.5vw,16px)/1.35 'BIZ UDPGothic','Meiryo',sans-serif;color:var(--sub);padding-left:.5em;word-break:auto-phrase}.fms.ngs>div{grid-template-columns:4.1em 1.2em 4.6em minmax(0,6em)}.snd span small{display:block;font:400 13px/1.3 'BIZ UDPGothic','Meiryo',sans-serif;color:var(--sub)}
 .vow{display:flex;gap:8px;justify-content:center;font-family:system-ui,sans-serif;font-size:30px;font-weight:700}.vow b{width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;background:var(--a);color:#fff}
 .snd{display:grid;gap:8px}.snd>div{display:grid;grid-template-columns:4.2em 1fr;gap:10px;align-items:center}.snd>div>b{background:var(--n);color:#fff;border-radius:10px;text-align:center;padding:6px 2px}
 .snd span{font-family:system-ui,sans-serif;font-size:clamp(16px,4.4vw,21px);font-weight:700;margin-right:.7em;display:inline-block;border-radius:6px;padding:0 4px}.snd span.lit{background:#ffd43b88}
@@ -257,6 +257,9 @@ const ICON={
 /* f=[もとの形, けす文字数, つける字] */
 const fmk=f=>f[0].slice(0,f[0].length-f[1])+f[2];
 const fmh=f=>`${esc(f[0].slice(0,f[0].length-f[1]))}<em>${esc(f[2])}</em>`;
+/* つけ方レッスンの 単語の意味（もとの形・変えた形の どちらからでも 引ける） */
+let WM=null;function wmean(w){if(!WM){WM={};DATA.units.forEach(u=>(u.how||[]).forEach(h=>howWords(h).forEach(x=>{WM[x.b]??=x.jp;WM[x.a]??=x.jp})))}return WM[w]||WM[w.replace(/s$/,'')]||''}
+const mj=w=>`<span class="wm">${esc(wmean(w))}</span>`;
 function popHTML(p){let h='';
   if(p.big)h+=`<div class="big">${esc(p.big)}</div>`;
   if(p.rows)h+=p.rows.map(r=>`<div class="${p.bad?'bad':''}">${blocks(r)}</div>`).join('');
@@ -264,11 +267,11 @@ function popHTML(p){let h='';
   if(p.table)h+='<div class="tbl">'+p.table.map(r=>`<div><span>${esc(r[0])}</span><span>→</span><b data-say="${esc(r[1])}">${esc(r[1])}</b></div>`).join('')+'</div>';
   if(p.kinds)h+='<div class="three">'+[['何','var(--n)','a student<br>my friend'],['どんな','var(--a)','cute<br>13 years old'],['どこ','var(--p)','in Tokyo<br>at school']].map(k=>`<div style="background:${k[1]}"><h3>${k[0]}</h3><p>${k[2]}</p></div>`).join('')+'</div>';
   if(p.prep)h+='<div class="three">'+[['in','中','in Tokyo<br>in the kitchen'],['at','地点','at school<br>at home'],['from','出身','from<br>Australia']].map(k=>`<div style="background:var(--p)" data-say="${k[0]}">${ICON[k[0]]}<h3>${k[0]}＝${k[1]}</h3><p>${k[2]}</p></div>`).join('')+'</div>';
-  if(p.forms)h+='<div class="fms">'+p.forms.map(f=>`<div data-say="${esc(fmk(f))}"><span>${words(f[0])}</span><span class="ar">→</span><span>${fmh(f)}</span></div>`).join('')+'</div>';
-  if(p.irr)h+='<div class="fms">'+p.irr.map(f=>`<div data-say="${esc(f[1])}"><span>${esc(f[0])}</span><span class="ar">→</span><span style="color:var(--ng)">${esc(f[1])}</span></div>`).join('')+'</div>';
-  if(p.ngs)h+='<div class="fms ngs">'+p.ngs.map(f=>`<div><span>${esc(f[0])}</span><span class="ar">→</span><span>${esc(f[1])}</span></div>`).join('')+'</div>';
+  if(p.forms)h+='<div class="fms">'+p.forms.map(f=>`<div data-say="${esc(fmk(f))}"><span>${words(f[0])}</span><span class="ar">→</span><span>${fmh(f)}</span>${mj(f[0])}</div>`).join('')+'</div>';
+  if(p.irr)h+='<div class="fms">'+p.irr.map(f=>`<div data-say="${esc(f[1])}"><span>${esc(f[0])}</span><span class="ar">→</span><span style="color:var(--ng)">${esc(f[1])}</span>${mj(f[0])}</div>`).join('')+'</div>';
+  if(p.ngs)h+='<div class="fms ngs">'+p.ngs.map(f=>`<div><span>${esc(f[0])}</span><span class="ar">→</span><span class="gd">${esc(f[1])}</span>${mj(f[1])}</div>`).join('')+'</div>';
   if(p.vowel)h+='<div class="vow">'+[...'aiueo'].map(c=>`<b>${c}</b>`).join('')+'</div>';
-  if(p.sound)h+='<div class="snd">'+p.sound.map(r=>`<div><b>${esc(r[0])}</b><div>${r.slice(1).map(w=>`<span data-say="${esc(w)}">${esc(w)}</span>`).join('')}</div></div>`).join('')+'</div>';
+  if(p.sound)h+='<div class="snd">'+p.sound.map(r=>`<div><b>${esc(r[0])}</b><div>${r.slice(1).map(w=>`<span data-say="${esc(w)}">${esc(w)}<small>${esc(wmean(w))}</small></span>`).join('')}</div></div>`).join('')+'</div>';
   if(p.steps)h+='<ol class="stp">'+p.steps.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>';
   if(p.jp)h+=`<div class="jp">${esc(p.jp)}</div>`;
   if(p.cap)h+=`<div class="cap">${esc(p.cap)}</div>`;
