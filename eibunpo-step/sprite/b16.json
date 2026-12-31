@@ -1,0 +1,427 @@
+[
+[
+"ja|to ＋ もとの 形の、3つ目の 使い方です。今度は、名詞を 説明します。「読む ための 本」「する べき 宿題」のような 言い方です。",
+9.91,
+0.0
+],
+[
+"ja|日本語では「読む ための」が 先ですが、英語では 名詞の a book が 先です。後ろから 説明を つけます。",
+7.53,
+10.51
+],
+[
+"en|a book to read.",
+1.13,
+18.64
+],
+[
+"ja|I have a book. と 文を 作ってから、どんな 本かを、to read で 足します。",
+5.21,
+20.37
+],
+[
+"en|I have a book to read.",
+1.4,
+26.18
+],
+[
+"ja|日本語では「ための」「べき」など、いろいろな 言い方に なりますが、英語の 形は 同じです。",
+7.22,
+28.17
+],
+[
+"en|homework to do, time to talk with friends, time to go to bed, places to see.",
+4.67,
+35.99
+],
+[
+"ja|something to drink は「何か 飲む ための もの」、つまり「飲み物」です。to eat に すると「食べ物」に なります。",
+9.0,
+41.27
+],
+[
+"en|I want something to drink.",
+1.58,
+50.87
+],
+[
+"ja|nothing なら「する ことが 何も ない」。疑問や 否定の 文では anything を 使います。",
+5.67,
+53.05
+],
+[
+"en|I have nothing to do today.",
+1.77,
+59.32
+],
+[
+"ja|様子の ことばを 入れるときは、something の すぐ 後ろです。cold something とは 言いません。",
+5.89,
+61.69
+],
+[
+"en|something cold to drink.",
+1.62,
+68.19
+],
+[
+"ja|3つの 使い方を くらべます。to の すぐ 前に 名詞が あって、それを 説明して いれば「〜する ための」です。",
+7.5,
+70.41
+],
+[
+"en|I want to read. I came to read. a book to read.",
+3.24,
+78.51
+],
+[
+"en|She has a lot of work to do.",
+1.72,
+82.35
+],
+[
+"en|It's time to leave.",
+1.32,
+84.67
+],
+[
+"en|I had a chance to speak English.",
+1.9,
+86.59
+],
+[
+"en|Would you like something to drink?",
+1.67,
+89.09
+],
+[
+"en|There isn't anything to eat at home.",
+1.98,
+91.36
+],
+[
+"en|Kyoto has many places to visit.",
+2.38,
+93.94
+],
+[
+"ja|homework の 後ろに to do です。",
+2.14,
+96.91
+],
+[
+"ja|「宿題を しなければ ならない」に なります。",
+2.73,
+99.65
+],
+[
+"ja|順番が ちがいます。",
+1.36,
+102.98
+],
+[
+"en|I have homework to do.",
+1.52,
+104.94
+],
+[
+"ja|「それを 使って 書く ための ペン」です。",
+2.53,
+107.07
+],
+[
+"ja|to の 後ろは もとの 形です。",
+1.87,
+110.2
+],
+[
+"ja|to が ぬけています。",
+1.2,
+112.67
+],
+[
+"en|I need a pen to write with.",
+1.68,
+114.47
+],
+[
+"ja|「行く 時間」は time to go です。",
+2.39,
+116.75
+],
+[
+"ja|to ＋ もとの 形に します。",
+1.67,
+119.73
+],
+[
+"en|It's time to go to school.",
+1.58,
+122.0
+],
+[
+"ja|のどが かわいて いるので 飲み物です。",
+2.16,
+124.18
+],
+[
+"ja|食べ物では ありません。",
+1.45,
+126.94
+],
+[
+"ja|something ＋ 様子 ＋ to 〜 です。",
+1.85,
+128.99
+],
+[
+"ja|hot は something の 後ろです。",
+1.99,
+131.44
+],
+[
+"ja|hot は to の 前です。",
+1.47,
+134.03
+],
+[
+"en|something hot to drink",
+1.51,
+136.1
+],
+[
+"ja|ひまだった ので「何も ない」です。",
+2.67,
+138.21
+],
+[
+"ja|not が ないので 使えません。",
+1.8,
+141.48
+],
+[
+"ja|「する ことが あった」に なります。",
+2.07,
+143.88
+],
+[
+"en|I had nothing to do.",
+1.5,
+146.55
+],
+[
+"ja|time を 説明して います。",
+1.65,
+148.66
+],
+[
+"ja|「眠る ことを」望んで います。",
+2.06,
+150.91
+],
+[
+"ja|「眠る ために」帰りました。",
+2.08,
+153.57
+],
+[
+"en|I have no time to sleep.",
+1.67,
+156.25
+],
+[
+"ja|名詞が 先です。",
+1.16,
+158.52
+],
+[
+"ja|to see は places の 後ろです。",
+2.03,
+160.28
+],
+[
+"en|There are many places to see in Nara.",
+2.18,
+162.91
+],
+[
+"ja|「さんぽさせる ために」です。",
+1.99,
+165.69
+],
+[
+"ja|もとの 形に します。",
+1.36,
+168.28
+],
+[
+"en|He went to the park to walk his dog.",
+2.04,
+170.25
+],
+[
+"ja|「する べき こと」です。",
+1.61,
+172.89
+],
+[
+"ja|to ＋ もとの 形です。",
+1.45,
+175.09
+],
+[
+"en|Do you have anything to do today?",
+1.87,
+177.14
+],
+[
+"ja|「いっしょに 話す」なので with が 必要です。",
+2.89,
+179.61
+],
+[
+"ja|talk with friends の with が 残ります。",
+2.31,
+183.11
+],
+[
+"en|My uncle has a lot of friends to talk with.",
+2.63,
+186.02
+],
+[
+"ja|「着いた 最初の 女の子」です。",
+2.28,
+189.25
+],
+[
+"en|She was the first girl to reach the top.",
+2.26,
+192.13
+],
+[
+"en|I want a book to read on the train.",
+1.9,
+194.99
+],
+[
+"ja|a book の 後ろに to read を 置きます。",
+2.36,
+197.48
+],
+[
+"en|Do you have anything to eat?",
+1.68,
+200.44
+],
+[
+"ja|たずねる 文なので anything です。",
+2.06,
+202.72
+],
+[
+"en|We don't have time to talk.",
+1.68,
+205.38
+],
+[
+"ja|time の 後ろに to talk です。",
+1.87,
+207.66
+],
+[
+"en|He gave me something cold to drink.",
+2.07,
+210.13
+],
+[
+"ja|something の すぐ 後ろに cold を 置きます。",
+2.68,
+212.8
+],
+[
+"en|It's time to go to bed.",
+1.43,
+216.08
+],
+[
+"ja|it's time で 始めます。",
+1.6,
+218.11
+],
+[
+"en|Tokyo has many places to visit.",
+2.3,
+220.32
+],
+[
+"ja|places の 後ろに to visit です。",
+2.21,
+223.22
+],
+[
+"ja|nothing の 後ろに to do です。",
+1.97,
+226.03
+],
+[
+"en|I want something to eat.",
+1.57,
+228.6
+],
+[
+"en|I want something cold to drink.",
+1.91,
+230.77
+],
+[
+"en|It's time to have lunch.",
+1.43,
+233.28
+],
+[
+"en|I have a lot of books to read.",
+1.71,
+235.31
+],
+[
+"en|She doesn't have time to watch TV.",
+2.14,
+237.62
+],
+[
+"en|I have nothing to do.",
+1.5,
+240.36
+],
+[
+"en|It's time to get up.",
+1.32,
+242.46
+],
+[
+"en|You look tired. Do you want something to drink?",
+2.71,
+244.38
+],
+[
+"en|Thanks. I want something cold.",
+1.93,
+247.7
+],
+[
+"en|Here you are. Why don't you go home and sleep?",
+2.54,
+250.22
+],
+[
+"en|I have a lot of homework to do.",
+1.82,
+253.36
+],
+[
+"en|I have nothing to do now. I'll help you.",
+2.51,
+255.79
+]
+]

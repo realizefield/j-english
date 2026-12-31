@@ -1,0 +1,482 @@
+[
+[
+"ja|前置詞は、名詞の 前に 置いて、時や 場所や 方法を 表します。日本語の「に」「で」「から」に あたります。",
+9.38,
+0.0
+],
+[
+"ja|まずは 復習です。時刻の ような 一点は at、1日は on、月や 年のような 長い 時間は in です。",
+7.64,
+9.98
+],
+[
+"en|at seven, on Sunday, in May, in summer.",
+2.63,
+18.22
+],
+[
+"ja|for の 後ろは two weeks のような 長さ。during の 後ろは the summer vacation のような 名前です。until は「まで ずっと」、by は「までに 終える」。ここが 大事です。",
+11.38,
+21.46
+],
+[
+"en|for two weeks, during the summer vacation, until six, by six.",
+4.16,
+33.44
+],
+[
+"ja|on は「上」と おぼえがちですが、くっついて いれば on です。だから、かべの 絵も on the wall です。",
+7.38,
+38.2
+],
+[
+"en|in, on, under, by, in front of, behind, between, among.",
+3.75,
+46.18
+],
+[
+"ja|「〜で」は 2つ あります。町や 国のような 広い 場所は in、駅や バス停のような 一点は at です。",
+7.0,
+50.53
+],
+[
+"en|in Tokyo, at the station.",
+1.83,
+58.13
+],
+[
+"ja|動く 方向を 表す ものも あります。go to は「行って 着く」、leave for は「〜へ 向かって 出発する」です。",
+7.72,
+60.55
+],
+[
+"en|to, for, into, out of, through, along.",
+2.01,
+68.87
+],
+[
+"ja|同じ「〜で」でも、バスなら by、ペンなら with、英語なら in です。",
+6.14,
+71.48
+],
+[
+"en|by bus, with a pen, in English, about Japan, like a bird, without water.",
+4.96,
+78.22
+],
+[
+"ja|前置詞は、動詞や 様子の ことばと セットで おぼえるのが 近道です。",
+4.43,
+83.77
+],
+[
+"en|look for, wait for, listen to, be interested in, be good at, be famous for, take care of.",
+5.91,
+88.8
+],
+[
+"en|The shop is open from ten to eight.",
+2.19,
+95.31
+],
+[
+"en|Come home by six. I'll wait until six.",
+2.82,
+98.1
+],
+[
+"en|My house is between the bank and the park.",
+2.56,
+101.52
+],
+[
+"en|There is a clock on the wall.",
+1.63,
+104.68
+],
+[
+"en|I cut the apple with a knife.",
+1.74,
+106.91
+],
+[
+"en|Are you interested in Japanese history?",
+2.49,
+109.25
+],
+[
+"ja|日づけの 前は on です。",
+1.48,
+112.34
+],
+[
+"ja|in は 月だけの ときです。",
+1.6,
+114.42
+],
+[
+"ja|at は 時刻です。",
+1.38,
+116.61
+],
+[
+"en|My birthday is on August 10.",
+1.92,
+118.59
+],
+[
+"ja|「3日間」の 長さなので for です。",
+2.39,
+121.11
+],
+[
+"ja|during の 後ろは 期間の 名前です。",
+2.41,
+124.1
+],
+[
+"ja|「3日まで」では ありません。",
+2.07,
+127.11
+],
+[
+"en|I stayed in Kyoto for three days.",
+2.14,
+129.78
+],
+[
+"ja|しめ切りは by です。",
+1.28,
+132.52
+],
+[
+"ja|until は「まで ずっと」です。",
+2.51,
+134.4
+],
+[
+"ja|「金曜日に」に なります。",
+1.86,
+137.51
+],
+[
+"en|Finish your report by Friday.",
+1.98,
+139.97
+],
+[
+"ja|かべに くっついて いるので on です。",
+1.94,
+142.55
+],
+[
+"ja|「かべの 中」に なります。",
+1.79,
+145.1
+],
+[
+"ja|at では「かべの ところ」に なります。",
+2.85,
+147.49
+],
+[
+"en|Look at the picture on the wall.",
+1.64,
+150.94
+],
+[
+"ja|2つの 間なので between です。",
+2.16,
+153.18
+],
+[
+"ja|among は 3つ以上の ときです。",
+2.01,
+155.95
+],
+[
+"ja|「間」では ありません。",
+1.83,
+158.56
+],
+[
+"en|The post office is between the school and the station.",
+3.03,
+160.99
+],
+[
+"ja|道具は with です。",
+1.16,
+164.62
+],
+[
+"ja|by は 乗り物などの 手段です。",
+1.89,
+166.38
+],
+[
+"ja|in は 言語や インクの 色の ときです。",
+2.3,
+168.87
+],
+[
+"en|Please write your name with a black pen.",
+2.14,
+171.78
+],
+[
+"ja|言語は in です。",
+1.09,
+174.52
+],
+[
+"ja|道具では ありません。",
+1.32,
+176.21
+],
+[
+"ja|乗り物では ありません。",
+1.46,
+178.12
+],
+[
+"en|Say it in English.",
+1.2,
+180.18
+],
+[
+"ja|look for は「さがす」です。",
+2.3,
+181.98
+],
+[
+"ja|「見て いる」に なります。",
+1.66,
+184.88
+],
+[
+"ja|look to とは 言いません。",
+1.54,
+187.13
+],
+[
+"en|I am looking for my key.",
+1.58,
+189.28
+],
+[
+"ja|famous for で「〜で 有名」です。",
+2.82,
+191.46
+],
+[
+"ja|in の 後ろは 場所です。",
+1.44,
+194.88
+],
+[
+"ja|of は 使いません。",
+1.22,
+196.92
+],
+[
+"en|My town is famous for its beautiful sea.",
+2.46,
+198.74
+],
+[
+"ja|leave for は「〜へ 向かう」です。",
+2.35,
+201.79
+],
+[
+"ja|leave の 後ろは for です。",
+1.54,
+204.74
+],
+[
+"ja|「ロンドンで」では ありません。",
+2.1,
+206.89
+],
+[
+"en|He left for London yesterday.",
+1.81,
+209.59
+],
+[
+"ja|「冬休み」は 期間の 名前です。",
+2.4,
+212.0
+],
+[
+"ja|for の 後ろは 長さです。",
+1.59,
+214.99
+],
+[
+"ja|while の 後ろは 文です。",
+1.69,
+217.18
+],
+[
+"en|I read many books during the winter vacation.",
+2.77,
+219.47
+],
+[
+"ja|take care of で「世話を する」です。",
+2.91,
+222.84
+],
+[
+"ja|for では ありません。",
+1.2,
+226.35
+],
+[
+"ja|to では ありません。",
+1.17,
+228.15
+],
+[
+"en|My sister takes care of our dog.",
+1.98,
+229.93
+],
+[
+"en|We wash our hands before dinner.",
+1.91,
+232.51
+],
+[
+"ja|before dinner は 最後です。",
+1.46,
+235.02
+],
+[
+"en|He studied until nine.",
+1.71,
+237.08
+],
+[
+"ja|「まで ずっと」は until です。",
+2.08,
+239.39
+],
+[
+"en|There is a boy behind the tree.",
+1.84,
+242.07
+],
+[
+"ja|「〜の 後ろに」は behind です。",
+2.16,
+244.51
+],
+[
+"en|I went to the park with Emi by bike.",
+2.16,
+247.27
+],
+[
+"ja|「公園へ」、「エミと」、「自転車で」の 順です。",
+3.75,
+250.03
+],
+[
+"en|She is interested in music.",
+1.81,
+254.38
+],
+[
+"ja|interested の 後ろは in です。",
+1.95,
+256.79
+],
+[
+"en|I was waiting for my friend in front of the station.",
+2.93,
+259.34
+],
+[
+"ja|waiting for、「駅の 前で」の 順です。",
+3.09,
+262.87
+],
+[
+"en|I must return this book by Friday.",
+2.18,
+266.56
+],
+[
+"en|I was born in February.",
+1.68,
+269.34
+],
+[
+"en|I study from seven to nine.",
+1.87,
+271.62
+],
+[
+"en|There is a cat under the chair.",
+1.68,
+274.08
+],
+[
+"en|I go to school by bus.",
+1.57,
+276.36
+],
+[
+"en|The park is between the bank and the station.",
+2.53,
+278.53
+],
+[
+"en|I studied for three hours.",
+1.78,
+281.66
+],
+[
+"en|He is good at tennis.",
+1.37,
+284.04
+],
+[
+"en|I'm looking for my camera.",
+1.56,
+286.01
+],
+[
+"en|I will wait for my mother at the station.",
+2.19,
+288.17
+],
+[
+"en|Let's meet in front of the station on Saturday.",
+2.66,
+290.96
+],
+[
+"en|OK. What time?",
+1.4,
+294.23
+],
+[
+"en|At ten. The concert is from eleven to one.",
+2.98,
+296.23
+],
+[
+"en|Then let's have lunch after the concert.",
+2.35,
+299.81
+],
+[
+"en|Good idea. I have to go home by five.",
+2.63,
+302.75
+]
+]

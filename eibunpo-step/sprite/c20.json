@@ -1,0 +1,462 @@
+[
+[
+"ja|a や s、many や much。小さな ことばですが、入試の えらぶ 問題で よく 出ます。ここで 整理しましょう。",
+7.51,
+0.0
+],
+[
+"ja|news は s が ありますが 数えない 名詞です。information も 数えません。1つと 言いたい ときは a piece of を 使います。",
+8.08,
+8.11
+],
+[
+"en|water, bread, money, homework, news, information. a piece of information.",
+5.14,
+16.79
+],
+[
+"ja|fish や Japanese は、2つ以上でも 形が かわりません。people は、もともと 2人以上の 形です。",
+7.35,
+22.53
+],
+[
+"en|children, men, women, feet, teeth, lives, leaves, fish, Japanese, people.",
+5.06,
+30.48
+],
+[
+"ja|まず 後ろの 名詞が 数えられるかを 見ます。次に、ある気持ちなら a を つけ、ない 気持ちなら a を 取ります。",
+7.0,
+36.14
+],
+[
+"en|many books, much water. a few books, a little water.",
+3.15,
+43.74
+],
+[
+"ja|driver という 名詞を 説明するなら careful。drives という 動作を 説明するなら carefully です。",
+6.25,
+47.49
+],
+[
+"en|He is a careful driver. He drives carefully.",
+3.0,
+54.34
+],
+[
+"ja|look は 動詞ですが、彼女 ＝ 幸せ という 関係なので、形容詞の happy です。ly の 形に しません。",
+8.46,
+57.94
+],
+[
+"en|She looks happy.",
+1.2,
+66.99
+],
+[
+"ja|回数を 表す 副詞です。置く 場所は、not と 同じ ところ と 考えましょう。hardly は「ほとんど 〜ない」で、hard とは べつの ことばです。",
+9.86,
+68.79
+],
+[
+"en|always, usually, often, sometimes, hardly, never.",
+3.39,
+79.26
+],
+[
+"en|I have good news for you.",
+1.46,
+83.25
+],
+[
+"en|She gave me two pieces of paper.",
+2.05,
+85.31
+],
+[
+"en|There were only a few people in the room.",
+2.04,
+87.96
+],
+[
+"en|We have little time.",
+1.36,
+90.6
+],
+[
+"en|The boy answered the question easily.",
+2.21,
+92.56
+],
+[
+"en|My brother is sometimes late.",
+1.81,
+95.37
+],
+[
+"ja|homework は 数えません。",
+1.77,
+97.78
+],
+[
+"ja|s は つけません。",
+1.18,
+100.16
+],
+[
+"ja|a は つけません。",
+1.03,
+101.93
+],
+[
+"en|I have a lot of homework today.",
+1.82,
+103.56
+],
+[
+"ja|are なので 2人以上の 形です。",
+2.13,
+105.99
+],
+[
+"ja|are に 合いません。",
+1.09,
+108.72
+],
+[
+"ja|この 形は ありません。",
+1.46,
+110.41
+],
+[
+"en|The children in the park are playing with a ball.",
+2.54,
+112.46
+],
+[
+"ja|数えないので a piece of を 使います。",
+2.44,
+115.6
+],
+[
+"en|I have a piece of good information.",
+1.98,
+118.64
+],
+[
+"ja|ほとんど ないので 買う 必要が あります。",
+2.35,
+121.22
+],
+[
+"ja|few は 数える ものです。",
+1.6,
+124.17
+],
+[
+"ja|a few は 数える ものです。",
+1.76,
+126.37
+],
+[
+"en|There is little milk in the bottle.",
+1.85,
+128.73
+],
+[
+"ja|「少し いる」ので 1人では ありません。",
+2.51,
+131.18
+],
+[
+"ja|「ほとんど いない」に なります。",
+1.94,
+134.29
+],
+[
+"ja|a little は 量に 使います。",
+1.7,
+136.83
+],
+[
+"en|He has a few friends, so he is not alone.",
+2.63,
+139.13
+],
+[
+"ja|money は 数えないので much です。",
+1.97,
+142.36
+],
+[
+"ja|many は 数える ものです。",
+1.6,
+144.93
+],
+[
+"ja|How few とは 言いません。",
+1.61,
+147.13
+],
+[
+"en|How much money do you have?",
+1.55,
+149.33
+],
+[
+"ja|動作の 説明なので ly の 形です。",
+2.65,
+151.48
+],
+[
+"ja|quiet は 名詞の 説明です。",
+2.15,
+154.73
+],
+[
+"ja|くらべる 相手が ありません。",
+1.62,
+157.48
+],
+[
+"en|Please speak quietly.",
+1.46,
+159.7
+],
+[
+"ja|スープ ＝ いい。形容詞です。",
+3.73,
+161.76
+],
+[
+"ja|smell の 後ろは 形容詞です。",
+1.94,
+166.09
+],
+[
+"en|This soup smells good.",
+1.45,
+168.63
+],
+[
+"ja|be動詞の 後ろです。",
+1.4,
+170.67
+],
+[
+"ja|at が 2つに なります。",
+1.66,
+172.68
+],
+[
+"ja|be動詞が ぬけています。",
+1.54,
+174.94
+],
+[
+"en|My father is usually at home on Sundays.",
+2.64,
+177.08
+],
+[
+"ja|「ほとんど 歩けなかった」です。",
+2.16,
+180.32
+],
+[
+"ja|「一生けんめい」に なります。",
+2.02,
+183.07
+],
+[
+"ja|くらべて いません。",
+1.07,
+185.69
+],
+[
+"en|I was so tired that I could hardly walk.",
+2.56,
+187.37
+],
+[
+"ja|2つの うちの 残りは the other です。",
+2.08,
+190.53
+],
+[
+"ja|another は 3つ以上の ときです。",
+1.94,
+193.22
+],
+[
+"ja|the が 必要です。",
+1.17,
+195.76
+],
+[
+"en|One is black and the other is white.",
+2.16,
+197.53
+],
+[
+"ja|most of the の 後ろは 複数です。",
+2.2,
+200.28
+],
+[
+"ja|are なので 複数です。",
+1.46,
+203.08
+],
+[
+"ja|the は もう あります。",
+1.15,
+205.14
+],
+[
+"en|Most of the houses in this town are old.",
+2.41,
+206.89
+],
+[
+"en|I drank two glasses of milk yesterday.",
+2.41,
+209.9
+],
+[
+"ja|two glasses of の 後ろに milk です。",
+2.22,
+212.91
+],
+[
+"en|The news is very important.",
+1.86,
+215.73
+],
+[
+"ja|news は 1つあつかいなので is です。",
+2.31,
+218.19
+],
+[
+"en|She always leaves home early.",
+1.71,
+221.1
+],
+[
+"ja|always は leaves の 前です。",
+2.11,
+223.41
+],
+[
+"en|We have a few questions.",
+1.49,
+226.12
+],
+[
+"ja|questions は 数えるので a few です。",
+2.48,
+228.21
+],
+[
+"en|He played the guitar well.",
+1.61,
+231.29
+],
+[
+"ja|well は 最後です。",
+1.14,
+233.5
+],
+[
+"en|Her voice sounded sad.",
+1.49,
+235.24
+],
+[
+"ja|sounded の 後ろは 形容詞です。",
+2.18,
+237.33
+],
+[
+"en|There are few shops in this town.",
+1.83,
+240.11
+],
+[
+"ja|a を つけないと「ほとんど ない」です。",
+2.71,
+242.54
+],
+[
+"en|There are a lot of leaves in the garden.",
+2.03,
+245.85
+],
+[
+"en|There is a little water.",
+1.36,
+248.48
+],
+[
+"en|He has few friends.",
+1.28,
+250.44
+],
+[
+"en|She opened the box carefully.",
+1.75,
+252.32
+],
+[
+"en|I have a little money.",
+1.3,
+254.66
+],
+[
+"en|He never eats breakfast.",
+1.63,
+256.57
+],
+[
+"en|She looks tired.",
+1.18,
+258.79
+],
+[
+"en|Please give me a piece of paper.",
+2.0,
+260.57
+],
+[
+"en|There were few people in this room.",
+1.78,
+263.17
+],
+[
+"en|We have little rice. Can you go to the store?",
+2.64,
+265.54
+],
+[
+"en|Sure. Do we need anything else?",
+1.8,
+268.78
+],
+[
+"en|A few eggs and a bottle of milk, please.",
+2.51,
+271.18
+],
+[
+"en|OK. I usually go by bike, so I'll be back quickly.",
+3.51,
+274.29
+],
+[
+"en|Thank you. Ride carefully!",
+1.77,
+278.4
+]
+]

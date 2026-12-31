@@ -1,0 +1,462 @@
+[
+[
+"ja|「カナダに 住んで いる 友だち」。これを 英語で 言う もう 1つの 方法が、関係代名詞です。むずかしい 名前ですが、することは 2つの 文を つなぐだけです。",
+10.13,
+0.0
+],
+[
+"ja|She は a friend の ことですね。この She を、つなぐ ことばに かえて、1つの 文に します。",
+5.99,
+10.73
+],
+[
+"en|I have a friend. She lives in Canada.",
+2.57,
+17.32
+],
+[
+"ja|She を who に かえて、friend の すぐ 後ろに つなげました。who から 後ろが、a friend の 説明です。この who は「だれ」という 意味では ありません。",
+10.04,
+20.49
+],
+[
+"en|I have a friend who lives in Canada.",
+2.05,
+31.13
+],
+[
+"ja|人を 説明する なら who、ものや 動物なら which です。that は どちらにも 使えます。迷ったら that でも だいじょうぶです。",
+8.2,
+33.78
+],
+[
+"en|a boy who runs fast. a bus which goes to Nara.",
+3.53,
+42.58
+],
+[
+"ja|バスは ものなので which。that goes to the airport と 言っても 同じです。",
+4.9,
+46.71
+],
+[
+"en|This is the bus which goes to the airport.",
+2.53,
+52.21
+],
+[
+"ja|who の 後ろの 動詞は、説明される 名詞に 合わせます。1人なら speaks、2人以上なら speak です。",
+7.2,
+55.34
+],
+[
+"en|a girl who speaks French. two girls who speak French.",
+3.19,
+63.14
+],
+[
+"ja|「だれが」に 説明が つくと、動詞が 2つ 見えます。came は 説明の 中、is が 文の 本当の 動詞です。",
+7.67,
+66.93
+],
+[
+"en|The man who came yesterday is my uncle.",
+2.54,
+75.21
+],
+[
+"ja|who is を 取れば、分詞の 形と 同じです。どちらで 言っても かまいません。",
+4.89,
+78.34
+],
+[
+"en|the boy who is playing tennis. the boy playing tennis.",
+3.45,
+83.83
+],
+[
+"en|I know a boy who can speak three languages.",
+2.61,
+87.88
+],
+[
+"en|She lives in a house which has a big garden.",
+2.69,
+91.09
+],
+[
+"en|He is a singer that is loved by many people.",
+2.92,
+94.38
+],
+[
+"en|The woman who is standing there is our teacher.",
+2.51,
+97.9
+],
+[
+"en|The book which was written by him is interesting.",
+2.8,
+101.01
+],
+[
+"en|I have some friends who like soccer.",
+2.0,
+104.41
+],
+[
+"ja|おじは 人なので who です。",
+1.64,
+107.01
+],
+[
+"ja|which は ものの ときです。",
+1.53,
+109.25
+],
+[
+"ja|he では 文が つながりません。",
+1.8,
+111.38
+],
+[
+"en|I have an uncle who lives in Osaka.",
+2.3,
+113.78
+],
+[
+"ja|電車は ものなので which です。",
+1.89,
+116.68
+],
+[
+"ja|who は 人の ときです。",
+1.37,
+119.17
+],
+[
+"ja|it では 文が つながりません。",
+1.93,
+121.14
+],
+[
+"en|This is a train which goes to Tokyo.",
+2.49,
+123.68
+],
+[
+"ja|人にも 使える that です。",
+1.68,
+126.77
+],
+[
+"ja|what は 説明に 使えません。",
+2.0,
+129.05
+],
+[
+"en|Do you know the boy that broke the window?",
+2.15,
+131.65
+],
+[
+"ja|犬は 1ぴきなので runs です。",
+2.29,
+134.39
+],
+[
+"ja|1ぴきなので s が 必要です。",
+2.07,
+137.28
+],
+[
+"ja|which の 後ろは 動詞の 形に します。",
+2.41,
+139.95
+],
+[
+"en|I have a dog which runs fast.",
+1.91,
+142.96
+],
+[
+"ja|girls は 2人以上なので are です。",
+2.26,
+145.47
+],
+[
+"ja|2人以上です。",
+1.06,
+148.33
+],
+[
+"ja|be は もとの 形です。",
+1.47,
+149.99
+],
+[
+"en|The girls who are singing are my friends.",
+2.27,
+152.06
+],
+[
+"ja|文の 本当の 動詞です。",
+1.66,
+154.93
+],
+[
+"ja|who は もう あります。",
+1.25,
+157.19
+],
+[
+"ja|1人なので is です。",
+1.31,
+159.04
+],
+[
+"en|The man who lives next door is a doctor.",
+2.25,
+160.95
+],
+[
+"ja|1人なので speaks です。",
+1.65,
+163.8
+],
+[
+"ja|つなぐ ことばが ありません。",
+1.54,
+166.05
+],
+[
+"ja|1人なので s が 必要です。",
+1.92,
+168.19
+],
+[
+"en|I am looking for a person who speaks English.",
+2.54,
+170.71
+],
+[
+"ja|絵は「かかれた」ものです。",
+2.14,
+173.85
+],
+[
+"ja|「絵が かいた」に なります。",
+1.76,
+176.59
+],
+[
+"ja|絵は ものなので which です。",
+1.63,
+178.95
+],
+[
+"en|This is the picture which was painted by Picasso.",
+3.24,
+181.18
+],
+[
+"ja|who is を 取った 形です。",
+1.63,
+185.02
+],
+[
+"ja|これは 文に なって います。",
+1.53,
+187.25
+],
+[
+"ja|名詞が 先です。",
+1.16,
+189.38
+],
+[
+"en|the boy reading a book",
+1.42,
+191.14
+],
+[
+"ja|person は 1人なので helps です。",
+2.16,
+193.16
+],
+[
+"ja|s が 必要です。",
+1.26,
+195.91
+],
+[
+"ja|動詞の 形に します。",
+1.46,
+197.77
+],
+[
+"en|A nurse is a person who helps sick people.",
+2.58,
+199.83
+],
+[
+"ja|anyone は 1人あつかいです。",
+1.88,
+203.01
+],
+[
+"en|Anyone who wants to join us is welcome.",
+2.73,
+205.49
+],
+[
+"ja|「もの と 人」の 両方なので that です。",
+2.6,
+208.83
+],
+[
+"ja|人も 入って います。",
+1.32,
+212.02
+],
+[
+"ja|ものも 入って います。",
+1.33,
+213.94
+],
+[
+"en|The bus and the people that were on it were OK.",
+2.85,
+215.87
+],
+[
+"en|I have a sister who is a nurse.",
+1.97,
+219.32
+],
+[
+"ja|a sister の 後ろに who です。",
+1.75,
+221.9
+],
+[
+"en|This is the bus which goes to the station.",
+2.51,
+224.24
+],
+[
+"ja|the bus の 後ろに which です。",
+1.71,
+227.35
+],
+[
+"en|The boy who is playing the guitar is Ken.",
+2.37,
+229.66
+],
+[
+"ja|「ひいて いる 男の子」が「だれが」です。",
+3.3,
+232.63
+],
+[
+"en|I like dogs which have long ears.",
+2.08,
+236.53
+],
+[
+"ja|dogs は 2ひき以上なので have です。",
+2.7,
+239.21
+],
+[
+"en|The shop which opened yesterday is very popular.",
+3.26,
+242.51
+],
+[
+"ja|「昨日 開いた 店」から 始めます。",
+2.55,
+246.37
+],
+[
+"en|He is a doctor who helped many people.",
+2.39,
+249.53
+],
+[
+"ja|a doctor の 後ろに who です。",
+1.68,
+252.52
+],
+[
+"en|Do you know the person who is singing this song?",
+2.29,
+254.8
+],
+[
+"ja|the person の 後ろに who です。",
+1.85,
+257.68
+],
+[
+"en|I have a friend who can speak English.",
+2.18,
+260.14
+],
+[
+"en|This is the plane which goes to Hokkaido.",
+2.52,
+262.91
+],
+[
+"en|The woman who is standing over there is my mother.",
+2.74,
+266.03
+],
+[
+"en|I have a sister who lives in Tokyo.",
+2.32,
+269.37
+],
+[
+"en|The person who wrote this book is famous.",
+2.32,
+272.29
+],
+[
+"en|He is a singer who is famous in Japan.",
+2.58,
+275.21
+],
+[
+"en|I want a house which has a garden.",
+2.17,
+278.39
+],
+[
+"en|Do you know the girl who is talking with Mr. Mori?",
+3.31,
+281.15
+],
+[
+"en|Yes. She's Lisa, a student who came from France.",
+3.43,
+285.06
+],
+[
+"en|I'm looking for someone who can speak French.",
+2.37,
+289.1
+],
+[
+"en|Why?",
+0.67,
+292.07
+],
+[
+"en|I got a letter which was written in French!",
+2.38,
+293.35
+]
+]

@@ -1,0 +1,472 @@
+[
+[
+"ja|疑問文は、会話と リスニングの 中心です。疑問詞を 聞き取れれば、答えも 決まります。まずは 全部を 並べて みましょう。",
+8.35,
+0.0
+],
+[
+"ja|What や Which は、後ろに 名詞を つけて「何の」「どの」と 聞けます。What kind of は「どんな 種類の」です。",
+8.57,
+8.95
+],
+[
+"en|What time? What kind of music? Whose bag? Which bus?",
+3.33,
+18.12
+],
+[
+"ja|How の 仲間です。答えを 見れば、どれを 使うか 分かります。For two hours. なら How long、Twice a week. なら How often です。",
+9.58,
+22.04
+],
+[
+"en|How many, how much, how old, how long, how often, how far, how tall.",
+4.84,
+32.23
+],
+[
+"ja|「だれが」「何が」を 聞く ときは、疑問詞が「だれが」の 場所に 入るだけなので、do や did を 使いません。",
+7.36,
+37.67
+],
+[
+"en|Who made this cake? What makes you happy?",
+2.37,
+45.63
+],
+[
+"ja|上は「だれに」、下は「だれが」。did が あれば「だれに・だれを」です。",
+5.98,
+48.6
+],
+[
+"en|Who did you meet? Who met you?",
+1.83,
+55.18
+],
+[
+"ja|「〜ですよね」は、文の 最後に つけ足します。どの 助動詞や be動詞が 使われて いるかを 見て、反対に します。went なら did、have ＋ 過去分詞なら have です。",
+11.06,
+57.61
+],
+[
+"en|It is hot, isn't it? You play tennis, don't you? He went home, didn't he? She can't swim, can she?",
+6.22,
+69.28
+],
+[
+"ja|日本語では「うん、好きじゃ ない」。英語では、好きで なければ No です。聞かれ方に まどわされず、事実だけで 答えます。",
+9.46,
+76.1
+],
+[
+"en|Don't you like cats? No, I don't.",
+2.18,
+86.16
+],
+[
+"en|What kind of music do you like?",
+1.65,
+88.94
+],
+[
+"en|Whose umbrella is this?",
+1.58,
+91.19
+],
+[
+"en|Which bus goes to the station?",
+1.83,
+93.37
+],
+[
+"en|How far is it from here to your house?",
+2.13,
+95.8
+],
+[
+"en|Ken has finished it, hasn't he?",
+1.84,
+98.54
+],
+[
+"en|Aren't you tired?",
+1.1,
+100.98
+],
+[
+"ja|曜日を 答えて います。",
+1.49,
+102.68
+],
+[
+"ja|時刻では ありません。",
+1.34,
+104.77
+],
+[
+"ja|日づけでは ありません。",
+1.34,
+106.71
+],
+[
+"en|What day is it today?",
+1.46,
+108.65
+],
+[
+"ja|「だれの」は Whose です。",
+1.71,
+110.71
+],
+[
+"ja|Who は「だれ」です。",
+1.87,
+113.01
+],
+[
+"ja|持ち主を 答えて います。",
+1.67,
+115.48
+],
+[
+"en|Whose bike is this?",
+1.37,
+117.75
+],
+[
+"ja|かかる 時間なので long です。",
+1.91,
+119.72
+],
+[
+"ja|far は きょりです。",
+1.09,
+122.23
+],
+[
+"ja|many は 数です。",
+1.15,
+123.91
+],
+[
+"en|How long does it take to get there?",
+1.97,
+125.66
+],
+[
+"ja|To で 目的を 答えて います。",
+1.89,
+128.23
+],
+[
+"ja|時を 答えて いません。",
+1.45,
+130.72
+],
+[
+"ja|方法では ありません。",
+1.43,
+132.77
+],
+[
+"en|Why do you go to the library?",
+1.74,
+134.79
+],
+[
+"ja|「だれが」なので すぐ 過去形です。",
+2.18,
+137.14
+],
+[
+"ja|「だれが」のとき did は 使いません。",
+2.23,
+139.92
+],
+[
+"ja|答えが did なので 過去です。",
+1.69,
+142.74
+],
+[
+"en|Who wrote this letter?",
+1.35,
+145.04
+],
+[
+"ja|「何が ありますか」です。",
+1.83,
+146.98
+],
+[
+"ja|What の 後ろに そのまま is です。",
+2.02,
+149.41
+],
+[
+"ja|「する」の 文では ありません。",
+1.99,
+152.04
+],
+[
+"en|What is in the box?",
+1.32,
+154.62
+],
+[
+"ja|works の 文なので doesn't です。",
+2.06,
+156.55
+],
+[
+"ja|be動詞の 文では ありません。",
+1.88,
+159.21
+],
+[
+"ja|父は 1人なので doesn't です。",
+1.98,
+161.69
+],
+[
+"en|Your father works at a bank, doesn't he?",
+2.15,
+164.27
+],
+[
+"ja|前が 否定なので did you です。",
+1.95,
+167.02
+],
+[
+"ja|前が 否定なので not は つけません。",
+2.29,
+169.56
+],
+[
+"ja|didn't の 文なので did です。",
+1.8,
+172.46
+],
+[
+"en|You didn't go to school yesterday, did you?",
+2.31,
+174.85
+],
+[
+"ja|食べて いなければ No です。",
+1.53,
+177.76
+],
+[
+"ja|Yes と haven't は いっしょに 使いません。",
+2.36,
+179.89
+],
+[
+"ja|「いいえ、食べました」に なります。",
+2.55,
+182.85
+],
+[
+"en|No, I haven't.",
+1.14,
+186.0
+],
+[
+"ja|回数を 答えて います。",
+1.59,
+187.74
+],
+[
+"ja|長さでは ありません。",
+1.35,
+189.93
+],
+[
+"ja|量では ありません。",
+1.21,
+191.88
+],
+[
+"en|How often do you have piano lessons?",
+2.19,
+193.69
+],
+[
+"ja|Let's には shall we を つけます。",
+1.93,
+196.48
+],
+[
+"ja|Let's の ときは shall we です。",
+1.78,
+199.01
+],
+[
+"ja|will you は 命令文の ときです。",
+2.07,
+201.39
+],
+[
+"en|Let's go home, shall we?",
+1.47,
+204.06
+],
+[
+"ja|「どんな 種類の」は What kind of です。",
+2.79,
+206.14
+],
+[
+"ja|of に つながりません。",
+1.35,
+209.52
+],
+[
+"ja|How では ありません。",
+1.23,
+211.48
+],
+[
+"en|What kind of music do you listen to?",
+1.95,
+213.3
+],
+[
+"en|What kind of books do you like?",
+1.54,
+215.86
+],
+[
+"ja|what kind of の 後ろに books です。",
+2.36,
+218.0
+],
+[
+"en|Who teaches you English?",
+1.52,
+220.96
+],
+[
+"ja|「だれが」なので すぐ teaches です。",
+2.23,
+223.08
+],
+[
+"en|How many students are there in your school?",
+2.03,
+225.91
+],
+[
+"ja|how many students を 前に 置きます。",
+2.44,
+228.54
+],
+[
+"en|She can sing well, can't she?",
+1.77,
+231.58
+],
+[
+"ja|最後に can't she を つけます。",
+1.95,
+233.95
+],
+[
+"en|Which bus goes to the airport?",
+1.88,
+236.51
+],
+[
+"ja|which bus の 後ろに すぐ goes です。",
+2.16,
+238.99
+],
+[
+"en|Who was this picture taken by?",
+1.93,
+241.75
+],
+[
+"ja|最後に by が 残ります。",
+1.63,
+244.28
+],
+[
+"en|How many hours did you sleep yesterday?",
+2.34,
+246.51
+],
+[
+"ja|how many hours を 前に 置きます。",
+2.23,
+249.45
+],
+[
+"en|Whose dictionary is this?",
+1.63,
+252.28
+],
+[
+"en|How often do you play tennis?",
+1.79,
+254.51
+],
+[
+"en|Who opened the window?",
+1.43,
+256.9
+],
+[
+"en|You are tired, aren't you?",
+1.56,
+258.93
+],
+[
+"en|What made you so sad?",
+1.37,
+261.08
+],
+[
+"en|How far is it from your house to the station?",
+2.5,
+263.05
+],
+[
+"en|He came yesterday, didn't he?",
+1.85,
+266.15
+],
+[
+"en|Who did you have lunch with?",
+1.48,
+268.59
+],
+[
+"en|What kind of food do you like, Mr. Smith?",
+2.64,
+270.67
+],
+[
+"en|I like Japanese food. I eat it almost every day.",
+3.51,
+273.91
+],
+[
+"en|Who cooks for you?",
+1.14,
+278.02
+],
+[
+"en|I do. It isn't difficult, is it?",
+2.16,
+279.77
+],
+[
+"en|No, it isn't. How long have you lived here?",
+2.72,
+282.52
+]
+]

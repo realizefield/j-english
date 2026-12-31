@@ -1,0 +1,472 @@
+[
+[
+"ja|くらべ方は 3つだけです。「〜より」「いちばん」「同じくらい」。形を 1つの 表に まとめます。",
+6.76,
+0.0
+],
+[
+"ja|長い ことばだけ、more と most を 使います。as と as の 間は、いつも もとの 形です。",
+5.99,
+7.36
+],
+[
+"en|taller than, more popular than. the tallest, the most popular. as tall as, as popular as.",
+6.23,
+13.95
+],
+[
+"ja|「いちばん」の 後ろの「〜の 中で」は、グループなら in、数や all なら of です。",
+6.16,
+20.78
+],
+[
+"en|in my class, of the three.",
+1.75,
+27.54
+],
+[
+"ja|less は「より 少ない」。more の 反対です。",
+3.05,
+29.88
+],
+[
+"en|better, best. more, most. worse, worst. less, least.",
+3.45,
+33.53
+],
+[
+"ja|「ずっと」は much、「2さい」「3センチ」などの 差も、er の 前に 置きます。very は 使えません。",
+8.08,
+37.58
+],
+[
+"en|He is much taller than me. He is two years older than me.",
+3.32,
+46.26
+],
+[
+"ja|書きかえの 問題で いちばん 多い 形です。「どちらが 上か」を 考えれば、まよいません。",
+6.12,
+50.18
+],
+[
+"en|Ken isn't as old as Tom. Tom is older than Ken.",
+3.58,
+56.9
+],
+[
+"ja|「ほかの どの 生徒よりも 速い」は、つまり「いちばん 速い」です。any other の 後ろは、student と 1人の 形に します。",
+9.42,
+61.08
+],
+[
+"en|She is the fastest in her class. She is faster than any other student in her class.",
+5.1,
+71.1
+],
+[
+"en|Health is more important than anything.",
+2.23,
+76.8
+],
+[
+"en|This is the oldest temple in the city.",
+2.28,
+79.63
+],
+[
+"en|I can cook as well as my father.",
+2.26,
+82.52
+],
+[
+"en|Which do you like better, summer or winter?",
+2.44,
+85.38
+],
+[
+"en|Kyoto is one of the most popular cities in Japan.",
+3.31,
+88.42
+],
+[
+"en|This box is three times as heavy as that one.",
+2.77,
+92.32
+],
+[
+"ja|長い ことばは more です。",
+1.49,
+95.7
+],
+[
+"ja|er は つけません。",
+1.38,
+97.79
+],
+[
+"ja|than が あるので more です。",
+1.48,
+99.77
+],
+[
+"en|This question is more difficult than that one.",
+2.79,
+101.84
+],
+[
+"ja|「1年の 中で」です。of the year と 言えます。",
+3.32,
+105.23
+],
+[
+"ja|than は「〜より」です。",
+1.96,
+109.15
+],
+[
+"ja|at は 使いません。",
+1.4,
+111.71
+],
+[
+"en|August is the hottest month of the year.",
+2.4,
+113.71
+],
+[
+"ja|as と as の 間は もとの 形です。",
+2.32,
+116.72
+],
+[
+"ja|est は つけません。",
+1.43,
+119.64
+],
+[
+"en|My bag is as heavy as yours.",
+1.97,
+121.67
+],
+[
+"ja|well → better です。",
+1.53,
+124.24
+],
+[
+"ja|than が あるので くらべる 形です。",
+2.05,
+126.38
+],
+[
+"ja|best は「いちばん」です。",
+2.17,
+129.03
+],
+[
+"en|She speaks English better than me.",
+1.95,
+131.8
+],
+[
+"ja|差は er の 前に 置きます。",
+1.99,
+134.34
+],
+[
+"ja|er の 前に very は 使えません。",
+2.36,
+136.94
+],
+[
+"ja|3年なので years です。",
+1.62,
+139.89
+],
+[
+"en|My sister is three years older than me.",
+2.23,
+142.11
+],
+[
+"ja|「ケンほど 速く 走れない」＝ ケンの ほうが 速いです。",
+3.32,
+144.94
+],
+[
+"ja|反対の 意味です。",
+1.2,
+148.87
+],
+[
+"ja|くらべて いません。",
+1.07,
+150.67
+],
+[
+"en|Ken can run faster than me.",
+1.79,
+152.34
+],
+[
+"ja|any other の 後ろは 1つの 形です。",
+2.4,
+154.74
+],
+[
+"ja|s は つけません。",
+1.18,
+157.74
+],
+[
+"ja|the は つけません。",
+1.06,
+159.51
+],
+[
+"en|Mt. Fuji is higher than any other mountain in Japan.",
+3.9,
+161.18
+],
+[
+"ja|2つなので better です。",
+1.49,
+165.68
+],
+[
+"ja|best は 3つ以上です。",
+1.53,
+167.77
+],
+[
+"ja|than の 後ろが ありません。",
+1.53,
+169.9
+],
+[
+"en|Which do you like better, tea or coffee?",
+2.33,
+172.03
+],
+[
+"ja|one of の 後ろは 複数です。",
+1.98,
+174.96
+],
+[
+"ja|複数に します。",
+1.12,
+177.55
+],
+[
+"ja|the は もう あります。",
+1.15,
+179.27
+],
+[
+"en|He is one of the best players in our team.",
+2.2,
+181.02
+],
+[
+"ja|数なので of です。",
+1.23,
+183.82
+],
+[
+"ja|「いちばん」は est です。",
+2.33,
+185.65
+],
+[
+"ja|数の ときは of です。",
+1.39,
+188.58
+],
+[
+"en|This dog is the smallest of the three.",
+2.39,
+190.57
+],
+[
+"ja|twice as 〜 as です。",
+1.39,
+193.56
+],
+[
+"ja|twice は as の 前です。",
+1.6,
+195.55
+],
+[
+"ja|後ろが as なので 合いません。",
+1.78,
+197.75
+],
+[
+"en|Your room is twice as large as mine.",
+2.39,
+200.13
+],
+[
+"ja|less は くらべる 形なので than です。",
+2.18,
+203.12
+],
+[
+"ja|as 〜 as の 形では ありません。",
+1.95,
+205.89
+],
+[
+"ja|of は「いちばん」です。",
+2.1,
+208.45
+],
+[
+"en|There is less water in this glass than in that one.",
+2.92,
+211.15
+],
+[
+"en|This movie isn't as interesting as that one.",
+2.92,
+214.67
+],
+[
+"ja|isn't の 後ろに as 〜 as です。",
+1.94,
+218.19
+],
+[
+"en|My brother is five years older than me.",
+2.23,
+220.73
+],
+[
+"ja|five years は older の 前です。",
+2.07,
+223.56
+],
+[
+"en|He is the most popular singer in Japan.",
+2.36,
+226.23
+],
+[
+"ja|the most popular singer を まとめます。",
+2.25,
+229.18
+],
+[
+"en|This river is longer than any other river in the world.",
+3.26,
+232.03
+],
+[
+"ja|any other の 後ろは river です。",
+1.84,
+235.9
+],
+[
+"en|What food do you like the best?",
+1.72,
+238.33
+],
+[
+"ja|what food を 前に 置きます。",
+1.84,
+240.65
+],
+[
+"en|Please come as soon as possible.",
+1.93,
+243.09
+],
+[
+"ja|as 〜 as possible で「できるだけ 〜」です。",
+3.05,
+245.62
+],
+[
+"en|She has twice as many books as me.",
+2.09,
+249.27
+],
+[
+"ja|many books を as で はさみます。",
+2.03,
+251.96
+],
+[
+"en|She runs the fastest in her class.",
+2.08,
+254.59
+],
+[
+"en|This flower is as beautiful as that one.",
+2.52,
+257.27
+],
+[
+"en|My English is better than before.",
+2.14,
+260.39
+],
+[
+"en|I am not as tall as Tom.",
+1.72,
+263.13
+],
+[
+"en|Math is more difficult than English for me.",
+2.47,
+265.45
+],
+[
+"en|This is the biggest of the three.",
+2.03,
+268.52
+],
+[
+"en|He is two years younger than me.",
+1.85,
+271.14
+],
+[
+"en|Today is much colder than yesterday.",
+2.26,
+273.6
+],
+[
+"en|He is one of the most famous players in the world.",
+2.53,
+276.46
+],
+[
+"en|Look at this graph. Which sport is the most popular in our class?",
+3.98,
+279.59
+],
+[
+"en|Soccer is. It is more popular than baseball.",
+3.0,
+284.17
+],
+[
+"en|How about tennis?",
+1.28,
+287.77
+],
+[
+"en|Tennis is as popular as basketball.",
+2.52,
+289.65
+],
+[
+"en|Right. And swimming isn't as popular as tennis.",
+3.04,
+292.77
+]
+]

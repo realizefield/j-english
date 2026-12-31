@@ -1,0 +1,472 @@
+[
+[
+"ja|英語の 文は、動詞の 後ろに 何が 来るかで、形が 決まります。大事な 2つの 形を 学びましょう。",
+7.15,
+0.0
+],
+[
+"ja|is を looks に かえると、「〜に 見える」に なります。どちらも、彼女 ＝ 幸せ という 関係です。",
+7.89,
+7.75
+],
+[
+"en|She is happy. She looks happy.",
+2.05,
+16.23
+],
+[
+"ja|look の なかまです。sound は、That sounds good. のように、返事で よく 使います。become と get は「〜に なる」です。",
+9.02,
+18.88
+],
+[
+"en|look, sound, feel, become, get.",
+1.89,
+28.51
+],
+[
+"ja|become の 後ろには、名詞も 様子も 置けます。get の 後ろは 様子の ことばだけです。",
+5.67,
+31.0
+],
+[
+"en|He became a teacher. It got dark.",
+2.42,
+37.27
+],
+[
+"ja|「あげる」には、だれに と 何を の 2つが 必要です。英語では、人を 先に、ものを 後に 置きます。人は him や me の 形です。",
+9.3,
+40.29
+],
+[
+"en|I gave him a book.",
+1.33,
+50.19
+],
+[
+"ja|この 形に なる 動詞です。どれも、相手に 何かを わたす 感じが あります。",
+4.92,
+52.13
+],
+[
+"en|give, tell, show, teach, send, buy, make.",
+2.32,
+57.65
+],
+[
+"ja|ものを 先に 言う ことも できます。その ときは、人の 前に to が 必要です。",
+4.98,
+60.56
+],
+[
+"en|I gave a book to him.",
+1.43,
+66.14
+],
+[
+"ja|make や buy は、相手が いなくても できる ことです。「あなたの ために」という 気持ちなので、for を 使います。",
+7.12,
+68.17
+],
+[
+"en|She made a cake for me. She bought a cap for me.",
+2.68,
+75.89
+],
+[
+"en|You look tired.",
+1.15,
+79.17
+],
+[
+"en|That sounds interesting.",
+1.48,
+80.92
+],
+[
+"en|My sister became a singer.",
+1.78,
+83.0
+],
+[
+"en|Ms. Ito teaches us music.",
+2.31,
+85.38
+],
+[
+"en|Can you show me your notebook?",
+1.57,
+88.29
+],
+[
+"en|I sent a letter to Emma.",
+1.5,
+90.45
+],
+[
+"ja|look ＋ 様子で「〜に 見える」です。",
+2.81,
+92.55
+],
+[
+"ja|see は「〜が 見える」です。",
+2.22,
+95.96
+],
+[
+"ja|look at は「〜を 見る」です。",
+2.32,
+98.77
+],
+[
+"en|You look sleepy.",
+1.16,
+101.69
+],
+[
+"ja|「医者に なった」です。",
+1.58,
+103.45
+],
+[
+"ja|「見えた」では ありません。",
+1.87,
+105.63
+],
+[
+"ja|get の 後ろに 名詞は 置けません。",
+2.18,
+108.1
+],
+[
+"en|He became a doctor last year.",
+1.86,
+110.88
+],
+[
+"ja|「よさそうに 聞こえる」です。",
+1.94,
+113.34
+],
+[
+"ja|listen は「聞く」です。",
+1.92,
+115.88
+],
+[
+"ja|hear は「聞こえて くる」です。",
+2.33,
+118.4
+],
+[
+"en|That sounds good.",
+1.2,
+121.33
+],
+[
+"ja|人 → もの の 順です。",
+1.6,
+123.13
+],
+[
+"ja|人を 先に します。",
+1.25,
+125.34
+],
+[
+"ja|「わたしに」は me です。",
+1.7,
+127.19
+],
+[
+"en|My uncle gave me a watch.",
+1.64,
+129.48
+],
+[
+"ja|「わたしたちに」は us です。",
+1.93,
+131.72
+],
+[
+"ja|we は「わたしたちは」です。",
+2.3,
+134.25
+],
+[
+"ja|our は「わたしたちの」です。",
+2.46,
+137.15
+],
+[
+"en|Mr. Brown teaches us English.",
+2.38,
+140.21
+],
+[
+"ja|show は to です。",
+1.06,
+143.19
+],
+[
+"ja|for は buy や make の ときです。",
+1.85,
+144.85
+],
+[
+"ja|at は 使いません。",
+1.4,
+147.3
+],
+[
+"en|I showed my pictures to her.",
+1.73,
+149.31
+],
+[
+"ja|make は for です。",
+1.14,
+151.63
+],
+[
+"ja|to は give や show の ときです。",
+1.74,
+153.37
+],
+[
+"en|My mother made lunch for me.",
+1.69,
+155.71
+],
+[
+"ja|tell ＋ 人 ＋ もの です。",
+1.29,
+158.0
+],
+[
+"ja|人が 先の ときは to は いりません。",
+2.49,
+159.89
+],
+[
+"en|Please tell me the way to the station.",
+2.12,
+162.98
+],
+[
+"ja|「寒く なる」です。",
+1.46,
+165.7
+],
+[
+"ja|天気が「見える」では ありません。",
+2.69,
+167.76
+],
+[
+"ja|「あげる」では ありません。",
+1.83,
+171.05
+],
+[
+"en|It gets cold in winter.",
+1.57,
+173.48
+],
+[
+"ja|buy は for です。",
+1.01,
+175.66
+],
+[
+"ja|buy に to は 使いません。",
+1.54,
+177.27
+],
+[
+"ja|もの → for 人 の 順です。",
+1.84,
+179.41
+],
+[
+"en|He bought a bike for me.",
+1.37,
+181.84
+],
+[
+"ja|後ろが 名詞の ときは look like です。",
+2.39,
+183.82
+],
+[
+"ja|名詞の 前には like が 必要です。",
+2.34,
+186.8
+],
+[
+"ja|「〜を 見る」に なります。",
+1.53,
+189.74
+],
+[
+"en|The girl looks like my sister.",
+1.8,
+191.87
+],
+[
+"ja|もの が it の ときは it to 人 です。",
+2.27,
+194.28
+],
+[
+"ja|it は ふつう 後ろに 置きません。",
+2.07,
+197.15
+],
+[
+"ja|順番が ちがいます。",
+1.36,
+199.82
+],
+[
+"en|Give it to me, please.",
+1.4,
+201.78
+],
+[
+"en|The boy looked happy.",
+1.4,
+203.78
+],
+[
+"ja|looked の 後ろに 様子の ことばです。",
+2.18,
+205.78
+],
+[
+"en|My grandmother told me an old story.",
+2.24,
+208.55
+],
+[
+"ja|「わたしに」、「昔の 話を」の 順です。",
+3.01,
+211.39
+],
+[
+"en|He became a famous player.",
+1.68,
+215.0
+],
+[
+"ja|「なりました」は became です。",
+1.96,
+217.28
+],
+[
+"en|Please show me your new bike.",
+1.53,
+219.84
+],
+[
+"ja|show の すぐ 後ろに me です。",
+1.73,
+221.98
+],
+[
+"en|I bought some flowers for her.",
+1.63,
+224.3
+],
+[
+"ja|「花を」が 先なら for her です。",
+2.22,
+226.53
+],
+[
+"en|It gets cool in the evening.",
+1.64,
+229.35
+],
+[
+"ja|天気は it から 始めます。",
+1.78,
+231.59
+],
+[
+"en|My father sends me a present every year.",
+2.39,
+233.96
+],
+[
+"ja|「わたしに」、「プレゼントを」の 順です。",
+2.83,
+236.95
+],
+[
+"en|He looks tired.",
+1.13,
+240.38
+],
+[
+"en|She became a nurse.",
+1.36,
+242.11
+],
+[
+"en|She made a cake for me.",
+1.36,
+244.07
+],
+[
+"en|Please show me your picture.",
+1.55,
+246.03
+],
+[
+"en|Mr. Nishikawa teaches us math.",
+2.54,
+248.17
+],
+[
+"en|That sounds fun.",
+1.19,
+251.31
+],
+[
+"en|I sent an e-mail to Tom.",
+1.84,
+253.11
+],
+[
+"en|It got dark.",
+1.08,
+255.55
+],
+[
+"en|You look happy, Ken.",
+1.35,
+257.23
+],
+[
+"en|Yes. My grandfather gave me this watch.",
+2.48,
+259.17
+],
+[
+"en|It looks nice! Can you show it to me?",
+2.27,
+262.25
+],
+[
+"en|Sure. And my sister made a cake for me.",
+2.31,
+265.12
+],
+[
+"en|That sounds great. Happy birthday!",
+2.35,
+268.03
+]
+]

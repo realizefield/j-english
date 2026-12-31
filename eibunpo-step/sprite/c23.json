@@ -1,0 +1,467 @@
+[
+[
+"ja|前置詞は、日本語に ひとつずつ 直すより、もとの 感じで つかむと 楽に なります。at は 点、on は くっついて いる、in は 中、です。",
+9.81,
+0.0
+],
+[
+"ja|時刻や 駅は 点。曜日は カレンダーの その日の 上。年や 箱は 中です。時も 場所も、同じ 感じで 使います。",
+8.1,
+10.41
+],
+[
+"en|at noon, at the station. on Monday, on the wall. in 2030, in the box.",
+5.72,
+19.12
+],
+[
+"ja|in a week は「1週間後に」という 意味に なります。これからの ことに 使う in は、「〜後に」です。",
+7.25,
+25.44
+],
+[
+"en|by six, until six. for a week, during the week, in a week, since Monday.",
+4.78,
+33.29
+],
+[
+"ja|over は「はなれて 上」。橋が 川の 上に ある ときは over the river です。",
+4.69,
+38.67
+],
+[
+"en|between, among, across, around, over, under, along, through, toward.",
+4.68,
+43.95
+],
+[
+"ja|前置詞の かたまりも、名詞の 後ろに 置いて 説明できます。with は「〜を 持った」「〜の ある」です。",
+6.92,
+49.24
+],
+[
+"en|the girl with long hair, the book on the desk, the people in the park.",
+3.86,
+56.76
+],
+[
+"ja|look の 後ろが at か for か after かで、意味が まったく かわります。セットで おぼえましょう。",
+5.83,
+61.22
+],
+[
+"en|look for, look after, wait for, listen to, belong to, take part in, take care of, get on, get off, turn on, turn off.",
+7.42,
+67.66
+],
+[
+"ja|こちらも、かたまりで 声に 出して おぼえます。",
+2.85,
+75.68
+],
+[
+"en|be good at, be interested in, be famous for, be different from, be late for, be afraid of, be full of, thanks to.",
+6.95,
+79.13
+],
+[
+"en|You must finish it by Friday.",
+1.82,
+86.68
+],
+[
+"en|I will be back in ten minutes.",
+1.72,
+89.1
+],
+[
+"en|The store is across the street.",
+1.78,
+91.42
+],
+[
+"en|I want a room with a big window.",
+1.96,
+93.79
+],
+[
+"en|My sister belongs to the tennis club.",
+2.52,
+96.35
+],
+[
+"en|Your idea is different from mine.",
+2.2,
+99.47
+],
+[
+"ja|正午は 時の 一点なので at です。",
+2.33,
+102.27
+],
+[
+"ja|on は 日です。",
+0.9,
+105.2
+],
+[
+"ja|in は 長い 期間です。",
+1.48,
+106.69
+],
+[
+"en|Let's meet at noon.",
+1.26,
+108.77
+],
+[
+"ja|「5時まで ずっと いた」です。",
+1.85,
+110.64
+],
+[
+"ja|by は しめ切りです。",
+1.25,
+113.09
+],
+[
+"ja|時刻に in は 使いません。",
+1.71,
+114.94
+],
+[
+"en|I stayed there until five o'clock.",
+2.23,
+117.25
+],
+[
+"ja|「5分後に」は in です。",
+1.86,
+120.08
+],
+[
+"ja|「5分間 来る」では 合いません。",
+2.31,
+122.54
+],
+[
+"ja|during の 後ろは 期間の 名前です。",
+2.41,
+125.45
+],
+[
+"en|The bus will come in five minutes.",
+2.05,
+128.46
+],
+[
+"ja|our trip は 期間の 名前です。",
+2.17,
+131.11
+],
+[
+"ja|for の 後ろは 長さです。",
+1.59,
+133.88
+],
+[
+"ja|while の 後ろは 文です。",
+1.69,
+136.06
+],
+[
+"en|We visited many places during our trip.",
+2.47,
+138.35
+],
+[
+"ja|川の 上に はなれて あるので over です。",
+2.4,
+141.42
+],
+[
+"ja|at は 地点を 表します。",
+1.86,
+144.43
+],
+[
+"ja|「川の 中」に なります。",
+1.81,
+146.89
+],
+[
+"en|There is a bridge over the river.",
+1.81,
+149.31
+],
+[
+"ja|「めがねを かけた」は with です。",
+2.05,
+151.72
+],
+[
+"ja|of は「〜の」です。ここでは 使いません。",
+3.47,
+154.37
+],
+[
+"ja|on では ありません。",
+1.21,
+158.45
+],
+[
+"en|Who is the man with glasses?",
+1.75,
+160.26
+],
+[
+"ja|出る ときは「消す」です。",
+2.14,
+162.61
+],
+[
+"ja|「つける」に なります。",
+1.53,
+165.35
+],
+[
+"ja|turn to では「消す」に なりません。",
+2.72,
+167.48
+],
+[
+"en|Please turn off the light when you leave.",
+2.12,
+170.79
+],
+[
+"ja|take part in で「参加する」です。",
+3.01,
+173.51
+],
+[
+"ja|at では ありません。",
+1.41,
+177.11
+],
+[
+"ja|to では ありません。",
+1.17,
+179.12
+],
+[
+"en|He took part in the contest.",
+1.86,
+180.89
+],
+[
+"ja|different from で「〜と ちがう」です。",
+2.74,
+183.36
+],
+[
+"ja|with では ありません。",
+1.23,
+186.7
+],
+[
+"en|My opinion is different from yours.",
+2.28,
+188.53
+],
+[
+"ja|「何も 言わないで」です。",
+1.87,
+191.41
+],
+[
+"ja|「言って」に なります。",
+1.65,
+193.87
+],
+[
+"ja|「言う ことに よって」に なります。",
+2.12,
+196.12
+],
+[
+"en|She went out without saying anything.",
+2.13,
+198.84
+],
+[
+"ja|thanks to で「〜の おかげで」です。",
+2.7,
+201.57
+],
+[
+"ja|because なら of が 続きます。",
+1.81,
+204.87
+],
+[
+"ja|to に つながりません。",
+1.31,
+207.27
+],
+[
+"en|Thanks to your help, I finished it.",
+1.96,
+209.18
+],
+[
+"ja|「歩いて」は on foot です。",
+1.93,
+211.74
+],
+[
+"ja|by は 乗り物です。",
+1.21,
+214.27
+],
+[
+"en|My mother goes to work on foot.",
+1.89,
+216.08
+],
+[
+"en|He stayed in the library until six.",
+2.37,
+218.57
+],
+[
+"ja|「まで ずっと」は until です。",
+2.08,
+221.54
+],
+[
+"en|The girl with a red hat is my sister.",
+2.38,
+224.23
+],
+[
+"ja|「赤い ぼうしの」は girl の 後ろです。",
+2.64,
+227.21
+],
+[
+"en|We visited our aunt during the summer vacation.",
+2.96,
+230.45
+],
+[
+"ja|期間の 名前なので during です。",
+2.2,
+234.0
+],
+[
+"en|My town is famous for its old temples.",
+2.44,
+236.81
+],
+[
+"ja|famous の 後ろは for です。",
+1.71,
+239.85
+],
+[
+"en|Who takes care of the dog?",
+1.58,
+242.16
+],
+[
+"ja|「だれが」なので すぐ takes です。",
+2.15,
+244.34
+],
+[
+"en|The game was canceled because of the rain.",
+2.47,
+247.09
+],
+[
+"ja|後ろが 名詞なので because of です。",
+2.34,
+250.16
+],
+[
+"en|She got off the train at the next station.",
+2.21,
+253.1
+],
+[
+"ja|「降りる」は get off です。",
+2.02,
+255.9
+],
+[
+"en|Please finish it by tomorrow.",
+1.78,
+258.52
+],
+[
+"en|I will come back in an hour.",
+1.71,
+260.9
+],
+[
+"en|The book on the desk is mine.",
+1.72,
+263.2
+],
+[
+"en|I'm looking for my key.",
+1.48,
+265.52
+],
+[
+"en|She is interested in music.",
+1.81,
+267.6
+],
+[
+"en|The park is between the school and the station.",
+2.49,
+270.01
+],
+[
+"en|I was late for school.",
+1.37,
+273.1
+],
+[
+"en|Please turn off the TV.",
+1.61,
+275.07
+],
+[
+"en|That girl with long hair is Emi.",
+1.89,
+277.28
+],
+[
+"en|Did you take part in the volunteer work on Sunday?",
+3.04,
+279.77
+],
+[
+"en|Yes. We cleaned the beach from nine to noon.",
+2.56,
+283.4
+],
+[
+"en|Who is the man with a camera in this picture?",
+2.57,
+286.57
+],
+[
+"en|He's from the city office. He takes care of our group.",
+3.16,
+289.74
+],
+[
+"en|I'm interested in it, too!",
+1.63,
+293.5
+]
+]

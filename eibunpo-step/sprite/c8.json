@@ -1,0 +1,462 @@
+[
+[
+"ja|同じ have ＋ 過去分詞で、「今までに 〜した ことが ある」という 経験も 言えます。形は 前の 単元と まったく 同じです。",
+8.09,
+0.0
+],
+[
+"ja|「前に」の before や、twice、three times のような 回数が あれば、経験の 意味です。文の 最後に 置きます。",
+8.42,
+8.69
+],
+[
+"en|I have seen the movie before. I have seen the movie twice.",
+3.47,
+17.71
+],
+[
+"ja|3回からは times を 使います。",
+2.25,
+21.78
+],
+[
+"en|once, twice, three times, many times, before.",
+3.16,
+24.64
+],
+[
+"ja|「今までに 〜した ことが ありますか」は Have you ever です。ever は 過去分詞の 前に 入れます。会話で とても よく 使います。",
+7.89,
+28.39
+],
+[
+"en|Have you ever eaten natto? Yes, I have. No, I haven't.",
+3.69,
+36.88
+],
+[
+"ja|「一度も ない」は never です。never に「ない」が 入って いるので、not は 使いません。",
+6.86,
+41.18
+],
+[
+"en|I have never played golf.",
+1.59,
+48.64
+],
+[
+"ja|回数を 聞くときは How many times です。How often でも 聞けます。",
+4.47,
+50.83
+],
+[
+"en|How many times have you read it? Three times.",
+2.82,
+55.9
+],
+[
+"ja|「行った ことが ある」は、go では なく be動詞の been を 使います。行って、もどって きた、という 意味です。",
+7.53,
+59.31
+],
+[
+"en|I have been to Hawaii once.",
+1.69,
+67.45
+],
+[
+"ja|go の 過去分詞 gone を 使うと、「行って しまって、今 ここに いない」という 意味に なります。くらべて おぼえましょう。",
+7.69,
+69.74
+],
+[
+"en|He has gone to Hawaii.",
+1.55,
+78.03
+],
+[
+"en|I have met her father before.",
+1.78,
+80.18
+],
+[
+"en|My sister has read this book many times.",
+2.5,
+82.55
+],
+[
+"en|Have you ever seen a koala?",
+1.79,
+85.65
+],
+[
+"en|She has never been late for school.",
+1.89,
+88.04
+],
+[
+"en|Have you ever been to Okinawa?",
+1.83,
+90.54
+],
+[
+"en|How many times have you been there?",
+1.89,
+92.97
+],
+[
+"ja|「聞いた ことが ある」です。",
+1.73,
+95.46
+],
+[
+"ja|have が 先です。",
+1.06,
+97.79
+],
+[
+"ja|「聞かれる」では ありません。",
+1.93,
+99.44
+],
+[
+"en|I have heard this song before.",
+1.63,
+101.97
+],
+[
+"ja|3回は three times です。",
+1.84,
+104.2
+],
+[
+"ja|複数なので times です。",
+1.71,
+106.63
+],
+[
+"ja|third は「3番目」です。",
+2.33,
+108.94
+],
+[
+"en|She has visited Kyoto three times.",
+2.24,
+111.87
+],
+[
+"ja|「今までに」は ever です。",
+1.98,
+114.7
+],
+[
+"ja|ago は「〜前に」です。過去形と いっしょに 使います。",
+4.17,
+117.29
+],
+[
+"ja|before は 文の 最後です。",
+1.59,
+122.06
+],
+[
+"en|Have you ever climbed Mt. Fuji?",
+2.71,
+124.25
+],
+[
+"ja|have never ＋ 過去分詞です。",
+1.69,
+127.56
+],
+[
+"ja|not と never は 重ねません。",
+1.81,
+129.85
+],
+[
+"ja|not は いりません。",
+1.49,
+132.25
+],
+[
+"en|I have never taken a plane.",
+1.76,
+134.35
+],
+[
+"ja|回数を 答えて います。",
+1.59,
+136.7
+],
+[
+"ja|長さでは ありません。",
+1.35,
+138.89
+],
+[
+"ja|When と 現在完了は いっしょに 使いません。",
+2.79,
+140.84
+],
+[
+"en|How many times have you seen the movie?",
+2.1,
+144.24
+],
+[
+"ja|「行った ことが ある」は been to です。",
+2.5,
+146.94
+],
+[
+"ja|gone は「行って しまった」です。",
+2.5,
+150.04
+],
+[
+"ja|went は 過去形です。",
+1.36,
+153.14
+],
+[
+"en|I have been to Canada twice.",
+1.82,
+155.11
+],
+[
+"ja|「行って しまって ここに いない」です。",
+2.32,
+157.53
+],
+[
+"ja|「行った ことが ある」に なります。",
+2.13,
+160.44
+],
+[
+"ja|1人なので has です。",
+1.35,
+163.17
+],
+[
+"en|He has gone to the library.",
+1.66,
+165.12
+],
+[
+"ja|last year は 過去の 時なので 過去形です。",
+2.54,
+167.38
+],
+[
+"ja|現在完了と last year は 使えません。",
+2.58,
+170.52
+],
+[
+"ja|去年の ことです。",
+1.1,
+173.7
+],
+[
+"en|I met Emma in Tokyo last year.",
+2.21,
+175.4
+],
+[
+"ja|write の 過去分詞は written です。",
+1.88,
+178.22
+],
+[
+"ja|wrote は 過去形です。",
+1.34,
+180.7
+],
+[
+"ja|過去分詞に します。",
+1.24,
+182.64
+],
+[
+"en|My brother has never written a letter in English.",
+2.69,
+184.47
+],
+[
+"ja|Has には hasn't で 答えます。",
+1.94,
+187.76
+],
+[
+"ja|been の 質問は Has です。",
+1.71,
+190.29
+],
+[
+"ja|Did の 質問では ありません。",
+1.78,
+192.61
+],
+[
+"en|No, he hasn't.",
+1.18,
+194.99
+],
+[
+"ja|「今までに 食べた 中で いちばん」です。",
+2.61,
+196.76
+],
+[
+"ja|never では 合いません。",
+1.37,
+199.98
+],
+[
+"ja|once では 合いません。",
+1.33,
+201.94
+],
+[
+"en|This is the best cake I have ever eaten.",
+2.36,
+203.88
+],
+[
+"ja|「前に 来た ことが ない」です。",
+2.04,
+206.84
+],
+[
+"en|I have never been to Kyoto before.",
+2.2,
+209.48
+],
+[
+"en|I have read this book before.",
+1.67,
+212.28
+],
+[
+"ja|before は 最後です。",
+1.25,
+214.55
+],
+[
+"en|Have you ever ridden a horse?",
+1.65,
+216.4
+],
+[
+"ja|ever は 過去分詞の 前です。",
+1.85,
+218.65
+],
+[
+"en|He has never told a lie.",
+1.67,
+221.1
+],
+[
+"ja|has の 後ろに never です。",
+1.61,
+223.37
+],
+[
+"en|My parents have been to Hokkaido three times.",
+2.49,
+225.58
+],
+[
+"en|How many times have you seen this movie?",
+2.2,
+228.68
+],
+[
+"ja|how many times を 前に 置きます。",
+2.22,
+231.47
+],
+[
+"en|I have never seen such a beautiful flower.",
+2.58,
+234.29
+],
+[
+"ja|such a の 後ろに beautiful です。",
+2.11,
+237.47
+],
+[
+"en|Has she ever been abroad?",
+1.58,
+240.18
+],
+[
+"ja|abroad の 前に to は いりません。",
+2.43,
+242.37
+],
+[
+"en|I have met him before.",
+1.43,
+245.39
+],
+[
+"en|Have you ever eaten sushi?",
+1.7,
+247.42
+],
+[
+"en|She has never skied.",
+1.34,
+249.73
+],
+[
+"en|I have been to Kyoto twice.",
+1.84,
+251.67
+],
+[
+"en|I have seen the movie three times.",
+1.97,
+254.11
+],
+[
+"en|I have never been to Okinawa.",
+1.91,
+256.68
+],
+[
+"en|He has heard this song before.",
+1.73,
+259.19
+],
+[
+"en|Have you ever been to Hokkaido?",
+1.76,
+261.52
+],
+[
+"en|Yes, I have. I have been there three times.",
+2.81,
+263.87
+],
+[
+"en|Really? I've never been there.",
+1.92,
+267.28
+],
+[
+"en|You should go! I have never seen such beautiful snow.",
+3.28,
+269.79
+],
+[
+"en|I want to go next winter.",
+1.6,
+273.67
+]
+]

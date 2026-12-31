@@ -1,0 +1,457 @@
+[
+[
+"ja|interesting や beautiful は 長い ことばです。er を つけると 言いにくいので、前に more を 置きます。",
+6.81,
+0.0
+],
+[
+"ja|more を 前に 置いて、ことばの 形は かえません。than は 前の 単元と 同じです。",
+5.71,
+7.41
+],
+[
+"en|This book is more interesting than that one.",
+2.37,
+13.72
+],
+[
+"ja|「いちばん」は the most です。",
+2.06,
+16.69
+],
+[
+"en|This is the most beautiful flower here.",
+2.21,
+19.35
+],
+[
+"ja|アイウエオの 音が 3つ以上 ある ことばは、だいたい more です。famous や、slowly のような ly の ことばも more です。",
+7.8,
+22.16
+],
+[
+"en|more popular, more famous, more difficult, more important, more slowly.",
+4.59,
+30.56
+],
+[
+"ja|同じくらい、と 言うときは、as と as で はさみます。中の ことばは、もとの 形です。er は つけません。",
+7.84,
+35.75
+],
+[
+"en|Emi is as tall as her mother.",
+1.86,
+44.19
+],
+[
+"ja|ここが まちがえやすい ところです。「同じでは ない」では なく、「トムほど 高くない」。つまり、トムの ほうが 高いのです。",
+8.07,
+46.64
+],
+[
+"en|I am not as tall as Tom. Tom is taller than me.",
+3.38,
+55.32
+],
+[
+"ja|この 3組は、形が まるごと かわります。good、better、best と、声に 出して おぼえましょう。",
+7.8,
+59.3
+],
+[
+"en|good, better, best. many, more, most. bad, worse, worst.",
+3.61,
+67.69
+],
+[
+"ja|better は、good の「より よい」と、well の「より 上手に」の 両方に 使えます。",
+6.89,
+71.9
+],
+[
+"en|He sings better than me. She is the best singer in our school.",
+3.59,
+79.38
+],
+[
+"en|Health is more important than money.",
+2.19,
+83.58
+],
+[
+"en|Soccer is the most popular sport in my class.",
+2.94,
+86.37
+],
+[
+"en|I can run as fast as my father.",
+2.22,
+89.91
+],
+[
+"en|This question isn't as difficult as that one.",
+3.06,
+92.74
+],
+[
+"en|My English is better than before.",
+2.14,
+96.39
+],
+[
+"en|He has more books than me.",
+1.55,
+99.13
+],
+[
+"ja|popular は more を つけます。",
+1.57,
+101.28
+],
+[
+"ja|er は つけません。",
+1.38,
+103.44
+],
+[
+"ja|than が あるので more です。",
+1.48,
+105.42
+],
+[
+"en|This song is more popular than that one.",
+2.29,
+107.5
+],
+[
+"ja|the が あるので most です。",
+1.47,
+110.39
+],
+[
+"ja|est は つけません。",
+1.43,
+112.46
+],
+[
+"en|She is the most famous singer in Japan.",
+2.16,
+114.49
+],
+[
+"ja|長い ことばは most です。",
+1.56,
+117.25
+],
+[
+"ja|more は「〜より」です。",
+1.9,
+119.41
+],
+[
+"en|This is the most difficult question.",
+2.21,
+121.91
+],
+[
+"ja|as と as の 間は もとの 形です。",
+2.32,
+124.72
+],
+[
+"en|My room is as large as yours.",
+2.12,
+127.64
+],
+[
+"ja|not as 〜 as で「〜ほど …ない」です。",
+3.4,
+130.36
+],
+[
+"ja|as の 間は もとの 形です。",
+1.97,
+134.36
+],
+[
+"ja|than なら faster に します。",
+1.49,
+136.92
+],
+[
+"en|I can't run as fast as my brother.",
+2.2,
+139.01
+],
+[
+"ja|「ケンは トムほど 年を とって いない」です。",
+2.73,
+141.82
+],
+[
+"ja|ケンの ほうが 年下です。",
+1.58,
+145.14
+],
+[
+"ja|「同じでは ない」と 言っています。",
+2.16,
+147.33
+],
+[
+"en|Ken isn't as old as Tom.",
+1.82,
+150.09
+],
+[
+"ja|well → better です。",
+1.53,
+152.51
+],
+[
+"ja|gooder という 形は ありません。",
+1.91,
+154.65
+],
+[
+"ja|well は better に かわります。",
+1.61,
+157.15
+],
+[
+"en|He plays the guitar better than me.",
+2.16,
+159.37
+],
+[
+"ja|the が つく「いちばん」なので best です。",
+2.99,
+162.12
+],
+[
+"ja|better は 2つを くらべる ときです。",
+2.07,
+165.71
+],
+[
+"ja|goodest という 形は ありません。",
+2.04,
+168.38
+],
+[
+"en|This is the best movie of the year.",
+2.13,
+171.02
+],
+[
+"ja|small は 短いので er です。",
+2.22,
+173.75
+],
+[
+"ja|短い ことばに more は 使いません。",
+2.15,
+176.57
+],
+[
+"ja|than が あるので er です。",
+1.75,
+179.32
+],
+[
+"en|My bag is smaller than yours.",
+1.97,
+181.67
+],
+[
+"ja|much → more です。",
+1.49,
+184.24
+],
+[
+"ja|「いちばん」では ありません。",
+1.99,
+186.33
+],
+[
+"en|I have more homework than yesterday.",
+2.06,
+188.92
+],
+[
+"ja|ly の ことばは more です。",
+1.72,
+191.58
+],
+[
+"ja|動作なので slowly です。",
+1.54,
+193.9
+],
+[
+"en|Please speak more slowly.",
+1.63,
+196.05
+],
+[
+"ja|twice ＋ as 〜 as です。",
+1.45,
+198.28
+],
+[
+"ja|twice を 使います。",
+1.35,
+200.33
+],
+[
+"ja|twice は as の 前です。",
+1.6,
+202.27
+],
+[
+"en|This bridge is twice as long as that one.",
+2.7,
+204.47
+],
+[
+"en|This movie is more exciting than that one.",
+2.65,
+207.77
+],
+[
+"ja|more は exciting の 前です。",
+1.96,
+211.02
+],
+[
+"en|Time is as important as money.",
+2.17,
+213.57
+],
+[
+"ja|as と as で はさみます。",
+1.54,
+216.34
+],
+[
+"en|This book is the most useful of the three.",
+2.5,
+218.49
+],
+[
+"ja|the most の 後ろに useful です。",
+2.04,
+221.58
+],
+[
+"en|I can't cook as well as my sister.",
+2.24,
+224.23
+],
+[
+"ja|as と as の 間は well です。",
+1.84,
+227.07
+],
+[
+"en|She speaks English better than me.",
+1.95,
+229.51
+],
+[
+"ja|better than を まとめて 置きます。",
+1.87,
+232.06
+],
+[
+"en|What is the most famous song in Japan?",
+2.21,
+234.53
+],
+[
+"ja|the most famous song を まとめます。",
+2.3,
+237.34
+],
+[
+"en|My dog is as big as yours.",
+1.96,
+240.24
+],
+[
+"ja|as big as を まとめます。",
+1.76,
+242.8
+],
+[
+"en|This flower is more beautiful than that one.",
+2.65,
+245.16
+],
+[
+"en|This is the most important point.",
+2.11,
+248.41
+],
+[
+"en|I am as tall as my father.",
+1.77,
+251.12
+],
+[
+"en|He swims better than me.",
+1.61,
+253.49
+],
+[
+"en|This book is more difficult than that one.",
+2.27,
+255.7
+],
+[
+"en|I can run as fast as Ken.",
+1.73,
+258.57
+],
+[
+"en|He is the best player in his class.",
+1.97,
+260.9
+],
+[
+"en|Today isn't as hot as yesterday.",
+2.42,
+263.48
+],
+[
+"en|Soccer is more popular than baseball.",
+2.34,
+266.5
+],
+[
+"en|I think math is more difficult than English.",
+2.61,
+269.44
+],
+[
+"en|Really? For me, English is as difficult as math.",
+3.47,
+272.65
+],
+[
+"en|But you speak English better than me!",
+1.91,
+276.72
+],
+[
+"en|Thanks. What is the most interesting subject for you?",
+3.08,
+279.23
+],
+[
+"en|Science! It's the best.",
+1.57,
+282.91
+]
+]

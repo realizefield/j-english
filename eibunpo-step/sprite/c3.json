@@ -1,0 +1,472 @@
+[
+[
+"ja|助動詞は、話す 人の 気持ちを 足します。形の きまりは 1つ。後ろは もとの 形です。意味を 整理しましょう。",
+8.01,
+0.0
+],
+[
+"ja|助動詞には、だいたい 2つの 意味が あります。1つは「する」ことについて。もう 1つは「たぶん」「きっと」のような 予想です。",
+9.68,
+8.61
+],
+[
+"en|can, may, must, should, will.",
+1.65,
+18.89
+],
+[
+"ja|予想の 強さで くらべましょう。must は「ちがいない」、may は「かもしれない」、そして can't は「はずが ない」です。",
+8.29,
+21.14
+],
+[
+"en|He must be tired. He may be tired. He can't be tired.",
+3.71,
+30.03
+],
+[
+"ja|must と have to は 同じ 意味なのに、否定に すると 分かれます。must not は 禁止、don't have to は「しなくて よい」です。",
+8.69,
+34.34
+],
+[
+"en|You must not open it. You don't have to open it.",
+2.94,
+43.63
+],
+[
+"ja|過去や 未来に する ときは、be able to と have to が 活やくします。助動詞は 2つ 並べられないからです。",
+6.91,
+47.17
+],
+[
+"en|I was able to swim. I had to go. I will be able to swim. I will have to go.",
+5.03,
+54.68
+],
+[
+"ja|会話の 問題では、だれが するのかに 注目します。I なら 自分、you なら 相手、we なら いっしょに、です。",
+7.98,
+60.31
+],
+[
+"en|May I sit here? Could you help me? Shall I help you? Shall we go? Would you like some tea?",
+5.12,
+68.89
+],
+[
+"ja|want to では、少し 子どもっぽく 聞こえる ことが あります。お店や 電話では、I'd like to と 言いましょう。",
+6.92,
+74.61
+],
+[
+"en|I'd like to see Mr. Suzuki.",
+2.17,
+82.14
+],
+[
+"en|That man must be her father.",
+1.79,
+84.91
+],
+[
+"en|The story can't be true.",
+1.62,
+87.3
+],
+[
+"en|You don't have to bring lunch.",
+1.5,
+89.52
+],
+[
+"en|I had to wait for an hour.",
+1.58,
+91.62
+],
+[
+"en|You'll have to study harder.",
+1.63,
+93.81
+],
+[
+"en|I'd like to ask a question.",
+1.64,
+96.04
+],
+[
+"ja|may の 後ろは もとの 形の be です。",
+2.28,
+98.28
+],
+[
+"ja|is を もとの 形に します。",
+1.71,
+101.15
+],
+[
+"ja|「ちがいない」に なります。",
+1.7,
+103.46
+],
+[
+"en|She may be sick.",
+1.13,
+105.76
+],
+[
+"ja|「つかれて いるに ちがいない」です。",
+2.17,
+107.49
+],
+[
+"ja|「はずが ない」では 合いません。",
+2.11,
+110.26
+],
+[
+"ja|「〜ないかも」では 合いません。",
+1.85,
+112.97
+],
+[
+"en|You must be tired.",
+1.34,
+115.42
+],
+[
+"ja|日曜なので「起きなくて いい」です。",
+2.87,
+117.36
+],
+[
+"ja|「起きては いけない」に なります。",
+2.08,
+120.83
+],
+[
+"ja|「起きられない」に なります。",
+1.81,
+123.5
+],
+[
+"en|You don't have to get up early.",
+1.66,
+125.92
+],
+[
+"ja|were が あるので 過去です。",
+1.47,
+128.17
+],
+[
+"ja|must に 過去の 形は ありません。",
+2.06,
+130.25
+],
+[
+"ja|過去の ことです。",
+0.99,
+132.91
+],
+[
+"en|We had to walk home because there were no buses.",
+2.79,
+134.5
+],
+[
+"ja|will の 後ろに can は 置けません。",
+1.93,
+137.89
+],
+[
+"ja|助動詞は 2つ 並べられません。",
+2.05,
+140.42
+],
+[
+"ja|be と to が 必要です。",
+1.52,
+143.07
+],
+[
+"en|You will be able to speak English better.",
+2.04,
+145.18
+],
+[
+"ja|「開けましょうか」と 申し出て います。",
+2.34,
+147.82
+],
+[
+"ja|Will I では 申し出に なりません。",
+2.01,
+150.76
+],
+[
+"ja|Would I では 申し出に なりません。",
+2.19,
+153.37
+],
+[
+"en|Shall I open the window?",
+1.5,
+156.16
+],
+[
+"ja|I'd like to ＋ もとの 形です。",
+2.09,
+158.26
+],
+[
+"ja|to が ぬけています。",
+1.2,
+160.95
+],
+[
+"ja|ing に しません。",
+1.48,
+162.75
+],
+[
+"en|I'd like to buy this shirt.",
+1.59,
+164.82
+],
+[
+"ja|過去なので could です。",
+1.33,
+167.02
+],
+[
+"ja|was が あるので 過去です。",
+1.46,
+168.95
+],
+[
+"ja|「泳がなければ ならない」では ありません。",
+2.77,
+171.01
+],
+[
+"en|He could swim when he was three.",
+1.71,
+174.38
+],
+[
+"ja|禁止は must not です。",
+1.56,
+176.69
+],
+[
+"ja|「とらなくて いい」に なります。",
+1.96,
+178.85
+],
+[
+"ja|「とっても よい」に なります。",
+1.88,
+181.41
+],
+[
+"en|You must not take pictures here.",
+1.9,
+183.88
+],
+[
+"ja|「今日 終えなくて いい」です。",
+1.91,
+186.38
+],
+[
+"ja|「終えては いけない」に なります。",
+2.1,
+188.9
+],
+[
+"ja|「終えられない」に なります。",
+1.8,
+191.6
+],
+[
+"en|No, you don't have to.",
+1.51,
+194.0
+],
+[
+"ja|had better で「〜した ほうが よい」です。",
+2.98,
+196.11
+],
+[
+"ja|should better とは 言いません。",
+1.71,
+199.7
+],
+[
+"ja|must better とは 言いません。",
+1.69,
+202.0
+],
+[
+"en|You had better see a doctor.",
+1.62,
+204.3
+],
+[
+"ja|used to で「昔は 〜だった」です。",
+3.01,
+206.52
+],
+[
+"ja|used と d が 必要です。",
+1.79,
+210.13
+],
+[
+"ja|to が ありません。",
+1.05,
+212.52
+],
+[
+"en|There used to be a school here.",
+1.68,
+214.17
+],
+[
+"en|He must be in the library now.",
+1.78,
+216.44
+],
+[
+"ja|must の 後ろは be です。",
+1.6,
+218.83
+],
+[
+"en|You don't have to finish this work today.",
+2.07,
+221.02
+],
+[
+"ja|「しなくて よい」は don't have to です。",
+2.63,
+223.69
+],
+[
+"en|Could you speak a little more slowly?",
+1.85,
+226.92
+],
+[
+"ja|相手に たのむので could you です。",
+2.02,
+229.38
+],
+[
+"en|I had to get up early.",
+1.53,
+232.0
+],
+[
+"ja|過去なので had to です。",
+1.46,
+234.13
+],
+[
+"en|Shall we go to the station together?",
+1.87,
+236.19
+],
+[
+"ja|「いっしょに」は shall we です。",
+1.95,
+238.66
+],
+[
+"en|The news can't be true.",
+1.55,
+241.21
+],
+[
+"ja|can't be で「はずが ない」です。",
+2.58,
+243.36
+],
+[
+"en|You will be able to speak English soon.",
+2.05,
+246.54
+],
+[
+"ja|will の 後ろに be able to です。",
+2.07,
+249.19
+],
+[
+"en|He must be a doctor.",
+1.45,
+251.86
+],
+[
+"en|You don't have to hurry.",
+1.4,
+253.91
+],
+[
+"en|I had to work yesterday.",
+1.63,
+255.92
+],
+[
+"en|Shall I carry it?",
+1.15,
+258.15
+],
+[
+"en|You must not swim here.",
+1.42,
+259.9
+],
+[
+"en|Could you open the window?",
+1.45,
+261.92
+],
+[
+"en|It may rain tomorrow.",
+1.38,
+263.97
+],
+[
+"en|I'd like to buy a ticket.",
+1.67,
+265.95
+],
+[
+"en|Hello. This is Tom. May I speak to Aya?",
+2.79,
+268.22
+],
+[
+"en|I'm sorry, she is out now. Shall I take a message?",
+3.17,
+271.61
+],
+[
+"en|Yes, please. Could you tell her to call me back?",
+2.83,
+275.38
+],
+[
+"en|Sure. She may be late today.",
+1.75,
+278.81
+],
+[
+"en|That's OK. She doesn't have to hurry. Thank you.",
+2.92,
+281.17
+]
+]

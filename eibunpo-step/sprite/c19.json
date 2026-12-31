@@ -1,0 +1,437 @@
+[
+[
+"ja|「彼は どこに 住んで いますか」を、「わたしは 彼が どこに 住んで いるか 知って います」の ように、文の 中に 入れます。間接疑問文と いいます。",
+10.13,
+0.0
+],
+[
+"ja|文の 中に 入ると、もう 質問では なく なります。だから、is と he の 順番が、ふつうの 文に もどります。",
+7.49,
+10.73
+],
+[
+"en|Where is he? I know where he is.",
+2.08,
+18.82
+],
+[
+"ja|いちばん 多い まちがいです。疑問詞の 後ろは「だれが ＋ 動詞」と おぼえましょう。",
+5.51,
+21.5
+],
+[
+"ja|do や does や did は 消えます。does に うつって いた s が、動詞に もどって lives に なります。",
+5.74,
+27.61
+],
+[
+"en|Where does he live? I know where he lives.",
+2.3,
+33.94
+],
+[
+"ja|did が 消えると、動詞は 過去形に もどります。come が came です。",
+4.46,
+36.84
+],
+[
+"en|When did she come? I don't know when she came.",
+2.64,
+41.9
+],
+[
+"ja|「だれが」を 聞く 疑問文は、もともと ふつうの 順番なので、かわりません。",
+5.09,
+45.14
+],
+[
+"en|Who made this? I know who made this.",
+2.19,
+50.83
+],
+[
+"ja|会話では、この 2つの 形で よく 使います。Do you know の 文は、全体が 疑問文なので、最後は はてなマークです。How old のような かたまりは、いっしょに 動きます。",
+11.89,
+53.63
+],
+[
+"en|Please tell me what this is. Do you know how old she is?",
+3.31,
+66.11
+],
+[
+"ja|疑問詞の ない 疑問文を 入れる ときは、if を 使って「〜か どうか」と 言います。",
+5.37,
+70.02
+],
+[
+"en|I don't know if she will come.",
+1.48,
+75.99
+],
+[
+"en|I know who that man is.",
+1.52,
+78.07
+],
+[
+"en|Do you know what Emma likes?",
+1.53,
+80.19
+],
+[
+"en|Tell me why you were late.",
+1.42,
+82.33
+],
+[
+"en|I'm not sure what I should do.",
+1.69,
+84.35
+],
+[
+"en|I don't remember who told me.",
+1.75,
+86.64
+],
+[
+"en|I wonder if it will rain.",
+1.55,
+88.99
+],
+[
+"ja|疑問詞 ＋ だれが ＋ 動詞です。",
+1.75,
+91.14
+],
+[
+"ja|疑問文の 順番の ままです。",
+1.87,
+93.49
+],
+[
+"ja|疑問詞が 先です。",
+1.26,
+95.96
+],
+[
+"en|I don't know what this is.",
+1.43,
+97.82
+],
+[
+"ja|「だれが（何が）」＋ is です。",
+2.11,
+99.85
+],
+[
+"ja|動詞が ありません。",
+1.18,
+102.56
+],
+[
+"en|Do you know where my bag is?",
+1.56,
+104.34
+],
+[
+"ja|does が 消えて lives に なります。",
+1.88,
+106.5
+],
+[
+"ja|does は 使いません。",
+1.24,
+108.97
+],
+[
+"ja|s が 必要です。",
+1.26,
+110.82
+],
+[
+"en|I know where he lives.",
+1.34,
+112.68
+],
+[
+"ja|did が 消えて came に なります。",
+1.81,
+114.61
+],
+[
+"ja|did は 使いません。",
+1.28,
+117.02
+],
+[
+"ja|did は 消えます。",
+1.06,
+118.9
+],
+[
+"en|Please tell me when you came here.",
+1.73,
+120.56
+],
+[
+"ja|「だれが」なので そのままです。",
+1.98,
+122.88
+],
+[
+"ja|who が「だれが」なので he は いりません。",
+3.21,
+125.46
+],
+[
+"en|I know who broke this window.",
+1.76,
+129.27
+],
+[
+"ja|「〜か どうか」は if です。",
+1.64,
+131.63
+],
+[
+"ja|「〜という こと」では 合いません。",
+2.04,
+133.87
+],
+[
+"ja|「何を」では ありません。",
+1.84,
+136.51
+],
+[
+"en|I don't know if he can swim.",
+1.59,
+138.95
+],
+[
+"ja|how old は ひとかたまりです。",
+1.84,
+141.14
+],
+[
+"ja|how と old を はなしません。",
+1.72,
+143.58
+],
+[
+"en|Please tell me how old he is.",
+1.78,
+145.9
+],
+[
+"ja|think の ときは 疑問詞が いちばん 前です。「彼は だれだと 思いますか」です。",
+5.16,
+148.28
+],
+[
+"ja|疑問詞が 前に 出ます。",
+1.51,
+154.04
+],
+[
+"ja|疑問詞が 必要です。",
+1.44,
+156.15
+],
+[
+"en|Who do you think he is?",
+1.37,
+158.19
+],
+[
+"ja|does が 消えて leaves に なります。",
+1.96,
+160.17
+],
+[
+"en|I want to know what time the train leaves.",
+2.22,
+162.73
+],
+[
+"ja|「何を すれば いいか」です。",
+1.95,
+165.55
+],
+[
+"ja|順番が ちがいます。",
+1.36,
+168.1
+],
+[
+"ja|to が 必要です。",
+1.2,
+170.06
+],
+[
+"en|I didn't know what to do.",
+1.44,
+171.86
+],
+[
+"ja|asked に 合わせて 過去形です。",
+1.94,
+173.9
+],
+[
+"ja|do は 使いません。",
+1.22,
+176.44
+],
+[
+"en|She asked me where I lived.",
+1.55,
+178.26
+],
+[
+"ja|how many books ＋ I have です。",
+2.03,
+180.41
+],
+[
+"ja|「だれが」が 先です。",
+1.46,
+183.03
+],
+[
+"en|Can you guess how many books I have?",
+2.11,
+185.09
+],
+[
+"en|I don't know where she is from.",
+1.5,
+187.8
+],
+[
+"ja|where she is の 順です。",
+1.64,
+189.89
+],
+[
+"en|Do you know when he will come?",
+1.47,
+192.14
+],
+[
+"ja|when he will の 順です。",
+1.65,
+194.21
+],
+[
+"en|Please tell me what you did yesterday.",
+2.17,
+196.46
+],
+[
+"ja|what you did の 順です。",
+1.57,
+199.23
+],
+[
+"en|I know who is singing this song.",
+1.69,
+201.4
+],
+[
+"en|Can you tell me where the station is?",
+1.85,
+203.69
+],
+[
+"ja|where the station is の 順です。",
+2.09,
+206.13
+],
+[
+"en|I don't know if he will come.",
+1.52,
+208.82
+],
+[
+"en|Do you understand why she is angry?",
+2.08,
+210.94
+],
+[
+"ja|why she is の 順です。",
+1.6,
+213.62
+],
+[
+"en|I know who he is.",
+1.31,
+215.82
+],
+[
+"en|Do you know where she lives?",
+1.43,
+217.73
+],
+[
+"en|I don't know when he came.",
+1.34,
+219.76
+],
+[
+"en|Please tell me what this is.",
+1.65,
+221.7
+],
+[
+"en|I don't know where he is.",
+1.44,
+223.95
+],
+[
+"en|Do you know what this word means?",
+1.71,
+225.99
+],
+[
+"en|Please tell me what you want to eat.",
+1.96,
+228.3
+],
+[
+"en|I don't know if it will rain.",
+1.52,
+230.86
+],
+[
+"en|Do you know who wrote this letter?",
+1.75,
+232.98
+],
+[
+"en|Excuse me. I found this wallet. Do you know whose wallet this is?",
+4.02,
+235.33
+],
+[
+"en|No. Can you tell me where you found it?",
+2.08,
+239.94
+],
+[
+"en|In front of the library.",
+1.53,
+242.63
+],
+[
+"en|Do you remember what time it was?",
+1.96,
+244.76
+],
+[
+"en|I don't know if it is right, but it was about four.",
+2.72,
+247.32
+]
+]

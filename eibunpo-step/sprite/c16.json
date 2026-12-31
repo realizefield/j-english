@@ -1,0 +1,452 @@
+[
+[
+"ja|前の 単元は「〜する 人」でした。今度は「わたしが 買った 本」のように、説明の 中に「だれが」が 入って いる 形です。",
+9.66,
+0.0
+],
+[
+"ja|2つ目の 文の it は、the book の ことです。この it を which に かえて、前に 出します。",
+5.98,
+10.26
+],
+[
+"en|This is the book. I bought it yesterday.",
+2.43,
+16.84
+],
+[
+"ja|which の 後ろは、だれが、動詞、の 順です。bought の 後ろに あった it は、もう ありません。",
+6.56,
+19.87
+],
+[
+"en|This is the book which I bought yesterday.",
+2.53,
+27.02
+],
+[
+"ja|it は which に かわって 前に 出たので、後ろには 残しません。よく ある まちがいです。",
+5.92,
+30.16
+],
+[
+"ja|この 形では、which や that を 省けます。名詞の すぐ 後ろに「だれが ＋ 動詞」が 来たら、説明が 始まった 合図です。会話では、省くほうが ふつうです。",
+11.57,
+36.68
+],
+[
+"en|This is the book I bought yesterday.",
+2.15,
+48.85
+],
+[
+"ja|前の 単元の「who ＋ 動詞」の 形では、who を 省けません。すぐ 後ろが 動詞なら 必要、「だれが」なら 省ける、と おぼえましょう。",
+10.26,
+51.6
+],
+[
+"en|the boy I met. the boy who met me.",
+2.35,
+62.46
+],
+[
+"ja|The movie I saw last night までが、文の「だれが」です。saw は 説明の 中の 動詞、was が 本当の 動詞です。",
+8.28,
+65.41
+],
+[
+"en|The movie I saw last night was great.",
+2.18,
+74.29
+],
+[
+"ja|「今まで 〜した 中で いちばん」は、最上級と、I have ever 過去分詞 の 組み合わせです。この ときは that を 使うか、省きます。",
+9.38,
+77.07
+],
+[
+"en|This is the best movie that I have ever seen.",
+2.86,
+87.04
+],
+[
+"en|The cake which she made was delicious.",
+2.14,
+90.5
+],
+[
+"en|He is the man that I met at the party.",
+2.28,
+93.24
+],
+[
+"en|Is this the key you lost?",
+1.65,
+96.11
+],
+[
+"en|English is the subject I like the best.",
+2.52,
+98.37
+],
+[
+"en|The people I met in Canada were kind.",
+2.37,
+101.49
+],
+[
+"en|She is the kindest person I have ever met.",
+2.62,
+104.46
+],
+[
+"ja|かばんは ものなので which です。",
+1.87,
+107.68
+],
+[
+"ja|who は 人の ときです。",
+1.37,
+110.15
+],
+[
+"ja|it では つながりません。",
+1.59,
+112.12
+],
+[
+"en|This is the bag which my mother gave me.",
+2.6,
+114.31
+],
+[
+"ja|it は 残しません。",
+1.38,
+117.51
+],
+[
+"ja|it は いりません。",
+1.54,
+119.49
+],
+[
+"ja|which は「だれが」の 前です。",
+2.26,
+121.62
+],
+[
+"en|the book which I read yesterday",
+1.86,
+124.49
+],
+[
+"ja|後ろが「だれが ＋ 動詞」です。",
+2.52,
+126.95
+],
+[
+"ja|後ろが すぐ 動詞なので 省けません。",
+2.29,
+130.08
+],
+[
+"en|the pen I use",
+1.21,
+132.96
+],
+[
+"ja|名詞 ＋ だれが ＋ 動詞です。",
+1.67,
+134.77
+],
+[
+"ja|「だれが」が 先です。",
+1.46,
+137.03
+],
+[
+"ja|them は 残しません。",
+1.27,
+139.09
+],
+[
+"en|The pictures he took are beautiful.",
+2.04,
+140.96
+],
+[
+"ja|文の 本当の 動詞で、映画は 1つです。",
+3.08,
+143.6
+],
+[
+"ja|映画は 1つなので was です。",
+1.87,
+147.28
+],
+[
+"ja|動詞が 必要です。",
+1.31,
+149.75
+],
+[
+"en|The movie we saw yesterday was very long.",
+2.69,
+151.66
+],
+[
+"ja|最上級の 後ろは that です。",
+2.08,
+154.94
+],
+[
+"ja|湖は 人では ありません。",
+1.81,
+157.62
+],
+[
+"ja|what は 名詞の 後ろに 置けません。",
+2.19,
+160.03
+],
+[
+"en|This is the most beautiful lake that I have ever seen.",
+3.22,
+162.82
+],
+[
+"ja|後ろが すぐ 動詞なので who が 必要です。",
+2.63,
+166.64
+],
+[
+"ja|人なので which では ありません。",
+1.92,
+169.87
+],
+[
+"en|The boy who is standing there is my brother.",
+2.39,
+172.39
+],
+[
+"ja|順番が ちがいます。",
+1.36,
+175.38
+],
+[
+"en|Which is the watch you want?",
+1.7,
+177.34
+],
+[
+"ja|言語は「話される」ので 過去分詞です。",
+2.96,
+179.64
+],
+[
+"ja|言語は 自分で 話しません。",
+1.82,
+183.2
+],
+[
+"en|The language spoken in Brazil is Portuguese.",
+3.14,
+185.61
+],
+[
+"ja|「わたしが 会った 女の子」です。",
+2.22,
+189.35
+],
+[
+"ja|her は 残しません。",
+1.27,
+192.17
+],
+[
+"en|The girl I met yesterday was Emma.",
+2.04,
+194.04
+],
+[
+"ja|最後に in が あるので which です。",
+2.07,
+196.68
+],
+[
+"ja|where なら in は いりません。",
+2.03,
+199.35
+],
+[
+"ja|家は 人では ありません。",
+1.56,
+201.99
+],
+[
+"en|This is the house which he lives in.",
+2.24,
+204.14
+],
+[
+"ja|all の 後ろは that です。",
+1.65,
+206.99
+],
+[
+"ja|all の 後ろは ふつう that です。",
+2.0,
+209.23
+],
+[
+"ja|人では ありません。",
+1.2,
+211.83
+],
+[
+"en|All that you need is love.",
+1.54,
+213.63
+],
+[
+"en|These are the shoes I bought yesterday.",
+2.22,
+215.77
+],
+[
+"ja|the shoes の 後ろに I bought です。",
+2.04,
+218.59
+],
+[
+"en|The letter which he wrote was very long.",
+2.16,
+221.23
+],
+[
+"ja|「彼が 書いた 手紙」から 始めます。",
+2.46,
+223.99
+],
+[
+"en|The season I like the best is fall.",
+2.05,
+227.04
+],
+[
+"ja|the season の 後ろに I like です。",
+2.11,
+229.69
+],
+[
+"en|Who is the woman you met yesterday?",
+2.07,
+232.4
+],
+[
+"ja|the woman の 後ろに you met です。",
+2.03,
+235.07
+],
+[
+"en|This is the best sushi I have ever eaten.",
+2.41,
+237.7
+],
+[
+"ja|the best sushi の 後ろに 続けます。",
+2.22,
+240.71
+],
+[
+"en|The town that we visited was beautiful.",
+2.45,
+243.53
+],
+[
+"ja|「わたしたちが 訪れた 町」から 始めます。",
+2.99,
+246.58
+],
+[
+"en|The key you are looking for is on the desk.",
+2.36,
+250.17
+],
+[
+"ja|looking for の for が 残ります。",
+2.05,
+253.13
+],
+[
+"en|This is the cake which my mother made.",
+2.26,
+255.78
+],
+[
+"en|The man I met was kind.",
+1.64,
+258.64
+],
+[
+"en|This is the dictionary I use every day.",
+2.65,
+260.88
+],
+[
+"en|This is the most interesting book I have ever read.",
+3.05,
+264.12
+],
+[
+"en|This is the picture I took yesterday.",
+2.28,
+267.77
+],
+[
+"en|The singer she likes is famous.",
+1.88,
+270.65
+],
+[
+"en|What is the thing you want?",
+1.52,
+273.13
+],
+[
+"en|The language he speaks is French.",
+1.94,
+275.25
+],
+[
+"en|The movie I saw last night was interesting.",
+2.52,
+277.78
+],
+[
+"en|These are the pictures I took in Okinawa.",
+2.54,
+280.9
+],
+[
+"en|Wow! Is this the hotel you stayed at?",
+2.44,
+284.04
+],
+[
+"en|Yes. It's the best hotel I have ever stayed at.",
+2.94,
+287.08
+],
+[
+"en|Who are the people you are standing with?",
+2.03,
+290.62
+],
+[
+"en|They are the friends I made there.",
+1.77,
+293.24
+]
+]

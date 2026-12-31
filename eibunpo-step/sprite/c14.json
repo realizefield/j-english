@@ -1,0 +1,457 @@
+[
+[
+"ja|「泣いて いる 赤ちゃん」「こわれた 窓」のように、動詞を 使って 名詞を 説明します。使うのは、もう 知って いる ing と 過去分詞です。",
+9.46,
+0.0
+],
+[
+"ja|赤ちゃんは「泣いて いる」ので crying。窓は「割られた」ので broken。1語だけなら、日本語と 同じで 名詞の 前に 置きます。",
+9.77,
+10.06
+],
+[
+"en|a crying baby. a broken window.",
+2.5,
+20.44
+],
+[
+"ja|playing tennis のように 2語以上に なると、名詞の 後ろに 置きます。日本語と 反対です。",
+6.69,
+23.54
+],
+[
+"en|the boy playing tennis. the boy playing tennis with Emi.",
+3.71,
+30.83
+],
+[
+"ja|かたまりの the boy playing tennis までが「だれが」です。その 後ろに is が 来ます。文の 切れ目を 見つけるのが コツです。",
+8.02,
+35.14
+],
+[
+"en|The boy playing tennis is Ken.",
+1.91,
+43.76
+],
+[
+"ja|車は「作られた」ものなので、過去分詞の made です。make の ing では ありません。",
+6.48,
+46.28
+],
+[
+"en|I have a car made in Germany.",
+1.89,
+53.36
+],
+[
+"ja|迷ったら、名詞に 聞いて みます。その 人は「話す」ほう？ それとも「話される」ほう？ するなら ing、されるなら 過去分詞です。",
+10.97,
+55.85
+],
+[
+"en|the man speaking English. the language spoken here.",
+3.32,
+67.42
+],
+[
+"ja|is singing と すると「歌って います」という 文に なって しまいます。説明の ときは、be動詞を つけません。",
+7.67,
+71.34
+],
+[
+"en|The girl singing over there is Aya.",
+1.98,
+79.61
+],
+[
+"en|Look at the sleeping cat.",
+1.51,
+82.19
+],
+[
+"en|I bought a used car.",
+1.44,
+84.3
+],
+[
+"en|Do you know the woman standing by the door?",
+2.21,
+86.34
+],
+[
+"en|This is a picture taken by my father.",
+2.45,
+89.15
+],
+[
+"en|The boys running in the park are my friends.",
+2.56,
+92.2
+],
+[
+"en|The languages spoken in Canada are English and French.",
+3.61,
+95.36
+],
+[
+"ja|「走って いる 犬」です。",
+1.81,
+99.57
+],
+[
+"ja|ing に します。",
+1.37,
+101.98
+],
+[
+"ja|過去形は 名詞の 前に 置けません。",
+2.23,
+103.94
+],
+[
+"en|Look at that running dog.",
+1.61,
+106.78
+],
+[
+"ja|「割れた（割られた）」なので 過去分詞です。",
+2.92,
+108.98
+],
+[
+"ja|「割って いる ガラス」に なります。",
+2.03,
+112.51
+],
+[
+"ja|broke は 過去形です。",
+1.45,
+115.13
+],
+[
+"en|Be careful of the broken glass.",
+1.96,
+117.18
+],
+[
+"ja|「読んで いる 人」です。",
+1.61,
+119.74
+],
+[
+"ja|人は「読まれる」ほうでは ありません。",
+2.72,
+121.95
+],
+[
+"ja|説明の ときは be動詞を つけません。",
+2.53,
+125.27
+],
+[
+"en|The man reading a book over there is my uncle.",
+2.62,
+128.4
+],
+[
+"ja|手紙は「書かれた」ものです。",
+2.27,
+131.62
+],
+[
+"ja|手紙は 書きません。",
+1.26,
+134.49
+],
+[
+"ja|wrote は 過去形です。",
+1.34,
+136.35
+],
+[
+"en|This is a letter written in English.",
+1.96,
+138.29
+],
+[
+"ja|2語以上なので 名詞の 後ろです。",
+2.17,
+140.85
+],
+[
+"ja|名詞が 先です。",
+1.16,
+143.61
+],
+[
+"ja|be動詞が あると 文に なります。",
+1.95,
+145.37
+],
+[
+"en|the girl sitting by the window",
+1.71,
+147.93
+],
+[
+"ja|絵は「かかれた」ものです。",
+2.14,
+150.24
+],
+[
+"ja|絵は 自分で かきません。",
+1.44,
+152.98
+],
+[
+"ja|過去分詞に します。",
+1.24,
+155.02
+],
+[
+"en|I like the pictures painted by him.",
+2.27,
+156.86
+],
+[
+"ja|「話して いる 男の子」です。",
+2.13,
+159.73
+],
+[
+"ja|「話された」では ありません。",
+2.05,
+162.46
+],
+[
+"ja|文の 動詞は is です。",
+1.45,
+165.1
+],
+[
+"en|The boy talking with Emi is my brother.",
+2.3,
+167.15
+],
+[
+"ja|「おどって いる 女の子たち」です。",
+2.33,
+170.06
+],
+[
+"ja|「おどられた」では ありません。",
+1.99,
+172.99
+],
+[
+"en|The girls dancing in the room are my classmates.",
+2.86,
+175.57
+],
+[
+"ja|時計は「作られた」ものです。",
+2.39,
+179.04
+],
+[
+"ja|時計は 作りません。",
+1.34,
+182.03
+],
+[
+"ja|説明の ときは was を つけません。",
+2.18,
+183.97
+],
+[
+"en|He has a watch made in Switzerland.",
+2.04,
+186.75
+],
+[
+"ja|「ひいて いる 男の子」です。",
+2.02,
+189.39
+],
+[
+"ja|「ひかれた」では ありません。",
+1.89,
+192.02
+],
+[
+"en|Who is the boy playing the guitar?",
+2.09,
+194.51
+],
+[
+"ja|試合は「わくわくさせる」ほうです。",
+2.76,
+197.2
+],
+[
+"ja|excited は 人の 気持ちです。",
+1.95,
+200.56
+],
+[
+"ja|様子の ことばに します。",
+1.45,
+203.11
+],
+[
+"en|The game was exciting.",
+1.49,
+205.16
+],
+[
+"ja|メールは「送られた」ものです。",
+2.39,
+207.25
+],
+[
+"ja|メールは 自分で 送りません。",
+1.82,
+210.24
+],
+[
+"en|I received an e-mail sent by my friend in Canada.",
+3.19,
+212.67
+],
+[
+"en|That sleeping baby is cute.",
+1.79,
+216.46
+],
+[
+"ja|1語なので baby の 前です。",
+1.84,
+218.85
+],
+[
+"en|Who is the man walking over there?",
+2.1,
+221.29
+],
+[
+"ja|the man の 後ろに walking です。",
+1.96,
+223.98
+],
+[
+"en|This is a house built a hundred years ago.",
+2.71,
+226.54
+],
+[
+"ja|a house の 後ろに built です。",
+1.79,
+229.85
+],
+[
+"en|The girl playing the piano is my sister.",
+2.43,
+232.24
+],
+[
+"ja|「ひいて いる 女の子」が「だれが」です。",
+3.32,
+235.28
+],
+[
+"en|I like the books written by him.",
+1.83,
+239.2
+],
+[
+"ja|the books の 後ろに written です。",
+1.87,
+241.63
+],
+[
+"en|What is the language spoken in this country?",
+2.46,
+244.1
+],
+[
+"ja|the language の 後ろに spoken です。",
+2.38,
+247.16
+],
+[
+"en|The people eating lunch under the tree look happy.",
+2.8,
+250.14
+],
+[
+"ja|eating から tree までが 説明です。",
+2.33,
+253.55
+],
+[
+"en|a sleeping cat",
+1.14,
+256.48
+],
+[
+"en|a broken dish",
+1.15,
+258.21
+],
+[
+"en|The boy watching TV is Ken.",
+2.02,
+259.97
+],
+[
+"en|This is a camera made in Japan.",
+1.94,
+262.59
+],
+[
+"en|The girl running in the park is Aya.",
+2.07,
+265.13
+],
+[
+"en|I got a letter written in English.",
+1.81,
+267.8
+],
+[
+"en|Do you know the woman playing the piano?",
+2.03,
+270.21
+],
+[
+"en|the languages spoken in Canada",
+2.08,
+272.84
+],
+[
+"en|Is this a picture taken in Kyoto?",
+2.25,
+275.51
+],
+[
+"en|Yes. The girl wearing a red kimono is me.",
+2.79,
+278.36
+],
+[
+"en|Who is the man standing next to you?",
+2.0,
+281.75
+],
+[
+"en|He's my grandfather. Look at the temple behind us.",
+3.18,
+284.35
+],
+[
+"en|It's a temple built 600 years ago, right?",
+2.75,
+288.13
+]
+]

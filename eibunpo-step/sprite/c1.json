@@ -1,0 +1,467 @@
+[
+[
+"ja|中3の 最初は、動詞の 総まとめです。1つ目に「です」の 文か「する」の 文か。2つ目に いつの ことか。この 2つを 決めれば、正しい 文が 作れます。",
+12.3,
+0.0
+],
+[
+"ja|上は「看護師です」なので be動詞。下は「働いて います」なので 一般動詞です。1つの 文に、両方は 使いません。",
+9.58,
+12.9
+],
+[
+"en|She is a nurse. She works at a hospital.",
+2.64,
+23.08
+],
+[
+"ja|be動詞なら、not を 後ろに、疑問は 前に。一般動詞なら、do、does、did を 使って、動詞を もとの 形に もどします。",
+10.11,
+26.32
+],
+[
+"ja|同じ walk でも、いつの ことかで 形が かわります。every day、now、yesterday、then などの ことばが 合図です。",
+8.62,
+37.03
+],
+[
+"en|I walk to school. I am walking now. I walked yesterday. I was walking then.",
+4.87,
+46.25
+],
+[
+"ja|時の ことばが なくても、動詞の 形で 分かります。goes なら いつもの こと。went なら 終わった ことです。",
+6.76,
+51.72
+],
+[
+"en|He goes to bed at ten. He went to bed at ten.",
+2.97,
+59.08
+],
+[
+"ja|「知って いる」「好きで ある」は 動作では ありません。日本語が「〜して いる」でも、進行形に しません。",
+7.77,
+62.65
+],
+[
+"en|I know him.",
+0.96,
+71.02
+],
+[
+"ja|「〜が ある」は There is です。ものの 数と、いつの ことかで、be動詞を えらびます。",
+5.85,
+72.58
+],
+[
+"en|There was a festival in my town.",
+1.88,
+79.03
+],
+[
+"ja|書いた 後は、3つを 見直しましょう。1つ目、be動詞と 一般動詞が 並んで いないか。2つ目、he や she に s が あるか。3つ目、did や does の 後ろが もとの 形か。これだけで、まちがいが ぐっと へります。",
+14.92,
+81.52
+],
+[
+"en|These pictures are beautiful.",
+1.77,
+97.04
+],
+[
+"en|My sister has a guitar.",
+1.72,
+99.41
+],
+[
+"en|He doesn't eat meat.",
+1.41,
+101.73
+],
+[
+"en|We didn't see the movie.",
+1.39,
+103.74
+],
+[
+"en|What are you looking for?",
+1.33,
+105.73
+],
+[
+"en|Were there many people in the park?",
+1.86,
+107.66
+],
+[
+"ja|1人なので lives です。",
+1.44,
+110.13
+],
+[
+"ja|is と live は 並べません。",
+1.58,
+112.17
+],
+[
+"ja|s が 必要です。",
+1.26,
+114.35
+],
+[
+"en|My brother lives in Osaka.",
+1.88,
+116.21
+],
+[
+"ja|busy は 様子なので be動詞、2人なので Are です。",
+3.58,
+118.69
+],
+[
+"ja|動詞が ないので Do は 使いません。",
+2.12,
+122.87
+],
+[
+"ja|2人なので Are です。",
+1.31,
+125.59
+],
+[
+"en|Are your parents busy?",
+1.42,
+127.5
+],
+[
+"ja|昨夜 8時の 最中なので 過去進行形です。",
+3.53,
+129.53
+],
+[
+"ja|last night が あるので 過去です。",
+1.85,
+133.66
+],
+[
+"ja|毎日の ことでは ありません。",
+1.8,
+136.11
+],
+[
+"en|I was doing my homework at eight last night.",
+2.44,
+138.51
+],
+[
+"ja|usually なので 今の 形です。",
+2.08,
+141.54
+],
+[
+"ja|いつもの ことなので 進行形に しません。",
+2.58,
+144.23
+],
+[
+"ja|終わった ことでは ありません。",
+1.64,
+147.41
+],
+[
+"en|Emma usually has breakfast at seven.",
+2.32,
+149.66
+],
+[
+"ja|今朝 終わった ことです。",
+1.31,
+152.58
+],
+[
+"ja|was に 合わせて 過去形に します。",
+1.94,
+154.48
+],
+[
+"ja|今 している ことでは ありません。",
+1.82,
+157.02
+],
+[
+"en|She missed the bus this morning and was late.",
+2.42,
+159.44
+],
+[
+"ja|3びきで 昨日なので were です。",
+1.95,
+162.46
+],
+[
+"ja|3びきなので were です。",
+1.52,
+165.01
+],
+[
+"ja|昨日の ことです。",
+1.07,
+167.14
+],
+[
+"en|There were three cats on the roof yesterday.",
+2.46,
+168.81
+],
+[
+"ja|didn't の 後ろは もとの 形です。",
+2.14,
+171.87
+],
+[
+"ja|もとの 形に もどします。",
+1.58,
+174.62
+],
+[
+"ja|s は つけません。",
+1.18,
+176.8
+],
+[
+"en|He didn't say anything.",
+1.41,
+178.57
+],
+[
+"ja|know は 進行形に しません。",
+1.86,
+180.58
+],
+[
+"ja|am と know は 並べません。",
+1.59,
+183.04
+],
+[
+"en|I know this song.",
+1.23,
+185.23
+],
+[
+"ja|「だれが」の ときは すぐ 過去形です。",
+2.28,
+187.06
+],
+[
+"ja|「だれが」の ときは did を 使いません。",
+2.31,
+189.93
+],
+[
+"ja|答えが did なので 過去です。",
+1.69,
+192.85
+],
+[
+"en|Who made this cake?",
+1.3,
+195.14
+],
+[
+"ja|「ほら、聞いて」なので 今 している ことです。",
+2.98,
+197.04
+],
+[
+"ja|今 起きて いる ことなので 進行形です。",
+2.49,
+200.62
+],
+[
+"ja|今の ことです。",
+0.99,
+203.71
+],
+[
+"en|Listen! Someone is knocking at the door.",
+2.45,
+205.3
+],
+[
+"ja|帰った とき、眠って いる 最中でした。",
+2.82,
+208.35
+],
+[
+"ja|got に 合わせて 過去に します。",
+1.78,
+211.76
+],
+[
+"ja|過去の ことです。",
+0.99,
+214.14
+],
+[
+"en|When I got home, my dog was sleeping on my bed.",
+3.05,
+215.74
+],
+[
+"ja|いつも かわらない ことは 今の 形です。",
+2.45,
+219.39
+],
+[
+"ja|昔だけの ことでは ありません。",
+1.91,
+222.44
+],
+[
+"en|The sun rises in the east.",
+1.87,
+224.95
+],
+[
+"en|She walks in the park with her dog every morning.",
+2.66,
+227.42
+],
+[
+"ja|「公園を」、「犬と」、「毎朝」の 順です。",
+3.51,
+230.68
+],
+[
+"en|What were you doing then?",
+1.33,
+234.79
+],
+[
+"ja|what の 後ろに were you です。",
+1.81,
+236.72
+],
+[
+"en|My father doesn't watch TV.",
+1.93,
+239.13
+],
+[
+"ja|doesn't の 後ろは もとの 形です。",
+2.2,
+241.66
+],
+[
+"en|There was a big festival yesterday.",
+2.1,
+244.46
+],
+[
+"ja|過去で 1つなので was です。",
+1.74,
+247.16
+],
+[
+"en|When did they come here?",
+1.34,
+249.5
+],
+[
+"ja|when の 後ろに did they です。",
+1.81,
+251.44
+],
+[
+"en|My grandparents are very well.",
+1.86,
+253.85
+],
+[
+"ja|2人なので are です。",
+1.31,
+256.31
+],
+[
+"en|There are no windows in this room.",
+1.84,
+258.22
+],
+[
+"ja|no windows で「窓が 1つも ない」です。",
+3.27,
+260.66
+],
+[
+"en|My mother works at a hospital.",
+1.79,
+264.53
+],
+[
+"en|They are playing soccer now.",
+1.61,
+266.93
+],
+[
+"en|He didn't come to school yesterday.",
+1.91,
+269.13
+],
+[
+"en|There were two books on the desk.",
+1.72,
+271.64
+],
+[
+"en|Does your brother play the guitar?",
+1.82,
+273.96
+],
+[
+"en|I was writing a letter then.",
+1.71,
+276.38
+],
+[
+"en|She isn't busy now.",
+1.37,
+278.69
+],
+[
+"en|My friends are kind.",
+1.38,
+280.66
+],
+[
+"en|Who wrote this letter?",
+1.35,
+282.64
+],
+[
+"en|Hi, Ken. Do you live near here?",
+2.0,
+284.59
+],
+[
+"en|Yes. I walk to school every day. How about you?",
+3.17,
+287.19
+],
+[
+"en|I came here from Australia last month.",
+2.31,
+290.96
+],
+[
+"en|Really? Are you studying Japanese now?",
+2.54,
+293.87
+],
+[
+"en|Yes. It isn't easy, but there are many kind people here.",
+3.57,
+297.01
+]
+]

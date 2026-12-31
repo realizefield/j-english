@@ -1,0 +1,467 @@
+[
+[
+"ja|I want to go. は「わたしが 行きたい」。では「あなたに 行って ほしい」は どう 言うのでしょう。want と to の 間に、人を 入れます。",
+9.68,
+0.0
+],
+[
+"ja|行くのは、わたしでは なく you です。この「人」が、to の 後ろの 動作を します。人は him や me の 形です。",
+8.19,
+10.28
+],
+[
+"en|I want you to go.",
+1.24,
+19.06
+],
+[
+"ja|ask は「たずねる」だけで なく「たのむ」という 意味にも なります。ていねいに 言う ときは would like 人 to です。",
+7.81,
+20.9
+],
+[
+"en|want, tell, ask, help.",
+1.47,
+29.31
+],
+[
+"ja|「〜しないように」は、to の 前に not を 置きます。",
+3.51,
+31.38
+],
+[
+"en|She told me not to run.",
+1.45,
+35.49
+],
+[
+"ja|too は「〜すぎる」。too と to で はさむと、「〜すぎて …できない」です。not が ないのに「できない」に なる ところが 大事です。",
+9.19,
+37.54
+],
+[
+"en|I'm too tired to walk.",
+1.63,
+47.33
+],
+[
+"ja|「わたしには」と 言う ときは、to の 前に for me を 入れます。最後に it は つけません。",
+5.78,
+49.56
+],
+[
+"en|This box is too heavy for me to carry.",
+2.29,
+55.94
+],
+[
+"ja|enough は「十分に」。様子の ことばの 後ろに 置きます。enough old とは 言いません。",
+5.9,
+58.83
+],
+[
+"en|He is old enough to drive.",
+1.69,
+65.33
+],
+[
+"ja|so と that で、同じ ことを 言えます。that の 後ろは ふつうの 文なので、できない ときは can't が 必要です。too の 文と 書きかえる 問題が よく 出ます。",
+10.3,
+67.62
+],
+[
+"en|I'm so tired that I can't walk.",
+2.1,
+78.51
+],
+[
+"en|My mother wants me to be a doctor.",
+1.94,
+81.21
+],
+[
+"en|Tell him to come here.",
+1.34,
+83.76
+],
+[
+"en|I asked her to help me.",
+1.45,
+85.7
+],
+[
+"en|It was too dark to read.",
+1.58,
+87.74
+],
+[
+"en|She was kind enough to show me the way.",
+2.06,
+89.92
+],
+[
+"en|The bag was so heavy that I couldn't carry it.",
+2.52,
+92.58
+],
+[
+"ja|want ＋ 人 ＋ to 〜 です。",
+1.41,
+95.7
+],
+[
+"ja|to が ぬけています。",
+1.2,
+97.71
+],
+[
+"ja|人は to の 前です。",
+1.35,
+99.51
+],
+[
+"en|I want you to come to my party.",
+1.82,
+101.46
+],
+[
+"ja|tell の 後ろは us の 形です。",
+1.9,
+103.88
+],
+[
+"ja|「わたしたちは」では ありません。",
+2.05,
+106.38
+],
+[
+"ja|「わたしたちの」では ありません。",
+2.12,
+109.03
+],
+[
+"en|Our teacher told us to study hard.",
+2.22,
+111.75
+],
+[
+"ja|「たのむ」は ask です。",
+1.63,
+114.57
+],
+[
+"ja|say 人 to とは 言いません。",
+1.7,
+116.8
+],
+[
+"ja|speak 人 to とは 言いません。",
+1.9,
+119.09
+],
+[
+"en|My father asked me to wash the car.",
+2.09,
+121.59
+],
+[
+"ja|「開けないように」は not to 〜 です。",
+2.34,
+124.28
+],
+[
+"ja|to の 後ろは もとの 形です。",
+1.87,
+127.22
+],
+[
+"ja|don't では つなげません。",
+1.42,
+129.69
+],
+[
+"en|She told me not to open the box.",
+2.02,
+131.72
+],
+[
+"ja|後ろに to が あるので too です。",
+1.88,
+134.34
+],
+[
+"ja|so の ときは that が 必要です。",
+2.09,
+136.82
+],
+[
+"ja|very では「できない」に なりません。",
+2.59,
+139.5
+],
+[
+"en|This tea is too hot to drink.",
+1.75,
+142.69
+],
+[
+"ja|後ろに that が あるので so です。",
+1.99,
+145.04
+],
+[
+"ja|too の ときは to 〜 です。",
+1.33,
+147.63
+],
+[
+"ja|very と that は 組に なりません。",
+1.97,
+149.56
+],
+[
+"en|He was so busy that he couldn't eat lunch.",
+2.35,
+152.13
+],
+[
+"ja|様子 ＋ enough の 順です。",
+1.54,
+155.08
+],
+[
+"ja|enough は 後ろに 置きます。",
+1.63,
+157.22
+],
+[
+"ja|too と enough は 重ねません。",
+1.67,
+159.45
+],
+[
+"en|My brother is old enough to go to school alone.",
+2.62,
+161.72
+],
+[
+"ja|「眠すぎて 勉強できなかった」です。",
+2.6,
+164.94
+],
+[
+"ja|「勉強できるほど」に なります。",
+2.22,
+168.14
+],
+[
+"ja|not は いりません。",
+1.49,
+170.96
+],
+[
+"en|I was too sleepy to study.",
+1.71,
+173.05
+],
+[
+"ja|「わたしに 手伝って ほしいですか」です。",
+2.59,
+175.36
+],
+[
+"ja|to ＋ もとの 形に します。",
+1.67,
+178.56
+],
+[
+"en|Do you want me to help you?",
+1.39,
+180.83
+],
+[
+"ja|「わたしには」は for me です。",
+2.04,
+182.81
+],
+[
+"ja|人の 前は for です。",
+1.34,
+185.45
+],
+[
+"ja|of では ありません。",
+1.22,
+187.39
+],
+[
+"en|This question is too difficult for me to answer.",
+3.05,
+189.2
+],
+[
+"ja|would like 人 to 〜 です。",
+1.49,
+192.86
+],
+[
+"en|I would like you to meet him.",
+1.57,
+194.94
+],
+[
+"ja|help 人 ＋ もとの 形 で 言えます。",
+2.11,
+197.12
+],
+[
+"ja|過去形に しません。",
+1.25,
+199.83
+],
+[
+"ja|ing に しません。",
+1.48,
+201.68
+],
+[
+"en|He helped me carry the desk.",
+1.66,
+203.76
+],
+[
+"en|I want you to read this book.",
+1.65,
+206.02
+],
+[
+"ja|want の 後ろに you です。",
+1.56,
+208.27
+],
+[
+"en|Please tell her to call me.",
+1.51,
+210.43
+],
+[
+"ja|tell の 後ろに her です。",
+1.42,
+212.54
+],
+[
+"en|The teacher told us not to talk.",
+2.13,
+214.56
+],
+[
+"ja|not は to の 前です。",
+1.48,
+217.29
+],
+[
+"en|This soup is too hot to eat.",
+1.78,
+219.37
+],
+[
+"ja|スープは eat を 使います。",
+1.73,
+221.74
+],
+[
+"en|He ran so fast that he won.",
+1.86,
+224.07
+],
+[
+"ja|so と that で はさみます。",
+1.58,
+226.53
+],
+[
+"en|She is old enough to travel alone.",
+2.05,
+228.71
+],
+[
+"ja|old の 後ろに enough です。",
+1.76,
+231.36
+],
+[
+"en|I asked my brother to teach me English.",
+2.19,
+233.72
+],
+[
+"ja|asked の 後ろに 人です。",
+1.67,
+236.51
+],
+[
+"en|I want him to come.",
+1.28,
+238.78
+],
+[
+"en|My mother told me to clean my room.",
+2.04,
+240.66
+],
+[
+"en|I'm too tired to run.",
+1.51,
+243.3
+],
+[
+"en|It was so hot that I couldn't sleep.",
+1.94,
+245.4
+],
+[
+"en|I want you to help me.",
+1.41,
+247.95
+],
+[
+"en|This book is too difficult to read.",
+2.12,
+249.95
+],
+[
+"en|Please tell her to come here.",
+1.5,
+252.67
+],
+[
+"en|He told me not to be late.",
+1.71,
+254.77
+],
+[
+"en|He is rich enough to buy a car.",
+1.96,
+257.08
+],
+[
+"en|Yuta, this desk is too heavy for me to move.",
+2.65,
+259.64
+],
+[
+"en|Yes, please. Ms. Green asked me to clean this room.",
+3.66,
+262.89
+],
+[
+"en|OK. I'm strong enough to carry it alone.",
+2.67,
+267.14
+],
+[
+"en|Thank you. You're so kind that everyone likes you.",
+2.74,
+270.41
+]
+]

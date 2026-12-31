@@ -1,0 +1,442 @@
+[
+[
+"ja|「もし つばさが あったら、飛べるのに」。本当は つばさは ありませんね。このように、今の 事実と ちがう ことを 言う 文を、仮定法と いいます。",
+9.48,
+0.0
+],
+[
+"ja|上は、明日 晴れるかも しれない、ありえる 話です。下は、今 雨なので、事実と ちがいます。その とき、動詞を 過去の 形に して、「本当は ちがう」と 知らせます。",
+12.03,
+10.08
+],
+[
+"en|If it is sunny tomorrow, I will go out. If it were sunny now, I would go out.",
+5.02,
+22.71
+],
+[
+"ja|前の 半分は 過去形の had。後ろの 半分は would と もとの 形です。過去の 形ですが、話して いるのは 今の ことです。",
+8.16,
+28.33
+],
+[
+"en|If I had a car, I would drive to the sea.",
+2.74,
+37.09
+],
+[
+"ja|「できるのに」と 言いたい ときは could です。will の 過去の 形が would、can の 過去の 形が could でしたね。",
+6.94,
+40.43
+],
+[
+"en|would, could, might.",
+1.17,
+47.97
+],
+[
+"ja|仮定法では、I でも he でも were を 使います。If I were you は、相手に やさしく アドバイスする ときの 決まった 言い方です。",
+8.34,
+49.74
+],
+[
+"en|If I were you, I would ask the teacher.",
+2.31,
+58.68
+],
+[
+"ja|「〜だったら いいのに」と、かなわない 願いを 言う ときは I wish です。後ろの 文は、やはり 過去の 形に します。",
+7.85,
+61.59
+],
+[
+"en|I wish I had a brother. I wish I could fly.",
+2.76,
+70.04
+],
+[
+"ja|wish の 後ろは、can では なく could です。「今は できない」という 事実と 反対の 願いだからです。",
+6.55,
+73.4
+],
+[
+"en|I wish I could speak English.",
+1.76,
+80.55
+],
+[
+"en|If I had more time, I would read more books.",
+2.91,
+82.9
+],
+[
+"en|If he were here, he could help us.",
+2.02,
+86.41
+],
+[
+"en|If I were you, I wouldn't go.",
+1.92,
+89.03
+],
+[
+"en|What would you do if you had one million yen?",
+2.46,
+91.55
+],
+[
+"en|I wish it were Sunday today.",
+1.71,
+94.61
+],
+[
+"en|I wish I could play the piano.",
+1.84,
+96.93
+],
+[
+"ja|事実と ちがうので 過去形です。",
+1.95,
+99.36
+],
+[
+"ja|今の 形では「ありえる 話」に なります。",
+3.28,
+101.92
+],
+[
+"ja|if の 中で will は 使いません。",
+1.93,
+105.8
+],
+[
+"en|If I had wings, I could fly to you.",
+2.27,
+108.33
+],
+[
+"ja|仮定法の 後ろの 文は would です。",
+2.19,
+111.21
+],
+[
+"ja|knew が 過去形なので would です。",
+1.86,
+114.0
+],
+[
+"ja|もとの 形の 前には 助動詞が 必要です。",
+2.78,
+116.45
+],
+[
+"en|If I knew his address, I would write to him.",
+2.61,
+119.83
+],
+[
+"ja|will が あるので、ありえる 話です。",
+2.43,
+123.04
+],
+[
+"ja|後ろが will なので 今の 形です。",
+2.16,
+126.07
+],
+[
+"en|If it rains tomorrow, we will stay home.",
+2.53,
+128.83
+],
+[
+"ja|If I were you が 決まった 形です。",
+2.28,
+131.96
+],
+[
+"ja|事実と ちがうので were です。",
+1.76,
+134.84
+],
+[
+"ja|もとの 形は 使いません。",
+1.68,
+137.2
+],
+[
+"en|If I were you, I would go to bed early.",
+2.49,
+139.48
+],
+[
+"ja|仮定法では だれでも were です。",
+1.94,
+142.57
+],
+[
+"ja|事実と ちがう ことです。",
+1.49,
+145.11
+],
+[
+"ja|過去の 形に します。",
+1.36,
+147.2
+],
+[
+"en|If my grandmother were alive, she would be happy.",
+3.03,
+149.17
+],
+[
+"ja|wish の 後ろは 過去の 形です。",
+2.04,
+152.79
+],
+[
+"ja|can を could に します。",
+1.34,
+155.43
+],
+[
+"en|I wish I could sing well.",
+1.51,
+157.37
+],
+[
+"ja|wish の 後ろは 過去形です。",
+1.79,
+159.48
+],
+[
+"ja|過去形に します。",
+1.14,
+161.87
+],
+[
+"ja|ing に しません。",
+1.48,
+163.61
+],
+[
+"en|I wish I had more money.",
+1.54,
+165.68
+],
+[
+"ja|事実と 反対の 願いです。",
+1.83,
+167.82
+],
+[
+"ja|飼って いれば 願いません。",
+1.48,
+170.26
+],
+[
+"ja|昔の 話では ありません。",
+1.78,
+172.33
+],
+[
+"en|I wish I had a dog.",
+1.41,
+174.71
+],
+[
+"ja|were が あるので would です。",
+1.52,
+176.72
+],
+[
+"ja|仮定法なので would です。",
+1.63,
+178.84
+],
+[
+"ja|「〜するだろうか」は would です。",
+1.98,
+181.07
+],
+[
+"en|What would you do if you were a bird?",
+1.83,
+183.65
+],
+[
+"ja|本当は いそがしいので 仮定法です。",
+2.38,
+186.09
+],
+[
+"en|If I were free, I could go with you.",
+2.28,
+189.07
+],
+[
+"ja|「水が なければ」は 事実と ちがう ことです。",
+2.83,
+191.95
+],
+[
+"ja|couldn't が あるので 過去の 形です。",
+2.14,
+195.38
+],
+[
+"en|If there were no water, we couldn't live.",
+2.3,
+198.12
+],
+[
+"ja|かなう かもしれない 願いは hope です。",
+2.26,
+201.01
+],
+[
+"ja|wish なら could に なります。",
+1.63,
+203.88
+],
+[
+"ja|want の 後ろに この 形は 置けません。",
+2.41,
+206.11
+],
+[
+"en|I hope you can pass the test.",
+1.75,
+209.12
+],
+[
+"en|If I were you, I would call him.",
+1.96,
+211.46
+],
+[
+"ja|if I were you から 始めます。",
+1.99,
+214.02
+],
+[
+"en|If I had time, I could help you.",
+2.11,
+216.61
+],
+[
+"ja|if の 中は 過去形です。",
+1.62,
+219.32
+],
+[
+"en|I wish I could speak English better.",
+1.97,
+221.54
+],
+[
+"ja|I wish の 後ろに I could です。",
+2.13,
+224.1
+],
+[
+"en|Where would you go if you were a fish?",
+1.89,
+226.84
+],
+[
+"ja|where の 後ろに would you です。",
+1.92,
+229.32
+],
+[
+"en|I wish you were here.",
+1.24,
+231.84
+],
+[
+"ja|wish の 後ろは were です。",
+1.61,
+233.68
+],
+[
+"en|If I were rich, I would buy a big house.",
+2.44,
+235.9
+],
+[
+"ja|if I were rich から 始めます。",
+2.03,
+238.94
+],
+[
+"en|If I had a brother, I could play baseball with him.",
+2.91,
+241.57
+],
+[
+"en|If I had a car, I would go there.",
+2.21,
+245.08
+],
+[
+"en|If I were you, I wouldn't buy it.",
+2.06,
+247.89
+],
+[
+"en|I wish I could fly.",
+1.36,
+250.55
+],
+[
+"en|I wish it were a holiday today.",
+1.93,
+252.51
+],
+[
+"en|If I were a bird, I could fly.",
+2.0,
+255.04
+],
+[
+"en|I wish I were taller.",
+1.31,
+257.64
+],
+[
+"en|If I had time, I would read books.",
+2.27,
+259.55
+],
+[
+"en|If I knew his name, I could tell you.",
+2.29,
+262.42
+],
+[
+"en|What would you do if you had a time machine?",
+2.3,
+265.32
+],
+[
+"en|I would go back to the Edo period. How about you?",
+3.13,
+268.22
+],
+[
+"en|I would visit the future. I wish I could see my own house!",
+3.56,
+271.94
+],
+[
+"en|If I were you, I would check the test answers, too.",
+2.94,
+276.1
+],
+[
+"en|Tom! Let's study now.",
+1.63,
+279.65
+]
+]

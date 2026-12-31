@@ -1,0 +1,477 @@
+[
+[
+"ja|短い 文だけでも 通じますが、つなぐ ことばを 使うと、自分の 考えを しっかり 伝えられます。作文でも とても 役に 立ちます。",
+8.67,
+0.0
+],
+[
+"ja|どれも 使い方は 同じです。かたまりを 前に 置いたら、切れ目に コンマを つけます。",
+5.4,
+9.27
+],
+[
+"en|when, while, before, after, until, if, because, though.",
+3.24,
+15.27
+],
+[
+"ja|though は、後ろの 文に「予想と ちがう こと」が 来ます。but の 文と 書きかえられます。",
+6.32,
+19.11
+],
+[
+"en|Though he was tired, he kept running.",
+2.31,
+26.03
+],
+[
+"ja|when、if、before、after、until の かたまりの 中では、未来の ことでも will を 使いません。he will come では なく、he comes です。",
+10.23,
+28.94
+],
+[
+"en|I'll tell him when he comes.",
+1.52,
+39.78
+],
+[
+"ja|think や know だけで なく、I'm sure や I'm glad の 後ろにも that の 文を 置けます。that は どれも 省けます。",
+7.2,
+41.9
+],
+[
+"en|I'm sure that you can do it. I'm glad that you came.",
+3.13,
+49.7
+],
+[
+"ja|「人に 〜だと 言う」は tell 人 that です。前が told なら、that の 中も was と、過去に そろえます。日本語は「いそがしい」の ままなので、気をつけましょう。",
+10.76,
+53.43
+],
+[
+"en|He told me that he was busy.",
+1.74,
+64.79
+],
+[
+"ja|2つの ことばが 組に なる ものです。片方を 見つけたら、もう 片方を さがしましょう。",
+5.55,
+67.12
+],
+[
+"en|both Ken and Tom, either tea or coffee, not only English but also French.",
+5.42,
+73.27
+],
+[
+"ja|命令文の 後ろの and は「そうすれば」、or は「さもないと」です。if の 文と 書きかえられます。",
+7.3,
+79.29
+],
+[
+"en|Get up now, and you will catch the bus. Get up now, or you will miss the bus.",
+4.73,
+87.19
+],
+[
+"en|While I was sleeping, it snowed.",
+1.84,
+92.52
+],
+[
+"en|Though it was raining, they played soccer.",
+2.33,
+94.96
+],
+[
+"en|I didn't buy it because it was expensive.",
+2.41,
+97.89
+],
+[
+"en|I'm sure you will pass the test.",
+1.79,
+100.9
+],
+[
+"en|Both Emi and Ken like music.",
+2.2,
+103.29
+],
+[
+"en|She speaks not only English but also Chinese.",
+3.05,
+106.08
+],
+[
+"ja|「若い けれども」です。",
+1.6,
+109.73
+],
+[
+"ja|「若いので」では 合いません。",
+2.06,
+111.93
+],
+[
+"ja|「もし」では 合いません。",
+1.81,
+114.59
+],
+[
+"en|Though he is young, he knows a lot.",
+2.13,
+117.0
+],
+[
+"ja|until の 中は 今の 形です。",
+2.07,
+119.74
+],
+[
+"ja|until の 中で will は 使いません。",
+2.12,
+122.41
+],
+[
+"ja|これからの ことです。",
+1.21,
+125.13
+],
+[
+"en|Let's wait here until he comes.",
+1.91,
+126.94
+],
+[
+"ja|後ろが 文なので while です。",
+1.92,
+129.45
+],
+[
+"ja|during の 後ろは 名詞です。",
+1.98,
+131.97
+],
+[
+"ja|「見るまで」では 合いません。",
+1.94,
+134.55
+],
+[
+"en|My mother came home while I was watching TV.",
+3.0,
+137.09
+],
+[
+"ja|「〜する 前に」です。",
+1.54,
+140.69
+],
+[
+"ja|「〜した 後に」に なります。",
+1.72,
+142.84
+],
+[
+"ja|「もし」に なります。",
+1.47,
+145.15
+],
+[
+"en|Brush your teeth before you go to bed.",
+2.21,
+147.22
+],
+[
+"ja|I'm glad that で「〜で うれしい」です。",
+3.12,
+150.03
+],
+[
+"ja|I'm の 後ろに think は 置けません。",
+2.18,
+153.75
+],
+[
+"ja|I'm の 後ろに hope は 置けません。",
+2.16,
+156.53
+],
+[
+"en|I'm glad that you came to see me.",
+1.84,
+159.3
+],
+[
+"ja|told に 合わせて 過去に します。",
+1.87,
+161.74
+],
+[
+"ja|前が 過去なので そろえます。",
+1.72,
+164.22
+],
+[
+"ja|もとの 形は 置けません。",
+1.62,
+166.53
+],
+[
+"en|She told me that she was sick.",
+1.6,
+168.75
+],
+[
+"ja|or と 組に なるのは either です。",
+1.96,
+170.96
+],
+[
+"ja|both は and と 組です。",
+1.57,
+173.52
+],
+[
+"ja|neither は nor と 組です。",
+1.49,
+175.68
+],
+[
+"en|You can have either tea or coffee.",
+2.03,
+177.77
+],
+[
+"ja|both と 組に なるのは and です。",
+1.99,
+180.39
+],
+[
+"ja|or は either と 組です。",
+1.46,
+182.99
+],
+[
+"ja|but は not と 組です。",
+1.53,
+185.04
+],
+[
+"en|Both my father and my mother are teachers.",
+2.84,
+187.17
+],
+[
+"ja|「さもないと おくれる」です。",
+1.92,
+190.61
+],
+[
+"ja|「そうすれば おくれる」では 合いません。",
+2.54,
+193.12
+],
+[
+"ja|「だから」では 合いません。",
+1.74,
+196.26
+],
+[
+"en|Run, or you will be late.",
+1.64,
+198.6
+],
+[
+"ja|「だから 早く 寝た」です。",
+1.82,
+200.85
+],
+[
+"ja|後ろは わけでは ありません。",
+1.69,
+203.27
+],
+[
+"ja|予想と ちがって いません。",
+1.56,
+205.56
+],
+[
+"en|He was tired, so he went to bed early.",
+2.41,
+207.72
+],
+[
+"ja|as soon as で「〜すると すぐに」です。",
+3.07,
+210.73
+],
+[
+"ja|as long as は「〜する 限り」です。",
+2.95,
+214.4
+],
+[
+"ja|as well as は「〜と 同じように」です。",
+2.93,
+217.95
+],
+[
+"en|As soon as I got home, it began to rain.",
+2.57,
+221.48
+],
+[
+"ja|but also の 後ろの parents に 合わせます。",
+2.92,
+224.65
+],
+[
+"ja|parents は 2人です。",
+1.42,
+228.17
+],
+[
+"en|Not only my brother but also my parents are coming.",
+3.22,
+230.18
+],
+[
+"en|Though it was raining, we went out.",
+2.02,
+234.0
+],
+[
+"ja|though から 始めます。",
+1.28,
+236.62
+],
+[
+"en|I think that you are right.",
+1.66,
+238.5
+],
+[
+"ja|think の 後ろに that です。",
+1.71,
+240.76
+],
+[
+"en|He told me that he was hungry.",
+1.88,
+243.07
+],
+[
+"ja|told me の 後ろに that です。",
+1.96,
+245.54
+],
+[
+"en|I like both baseball and soccer.",
+2.17,
+248.1
+],
+[
+"ja|both と and が 組です。",
+1.52,
+250.88
+],
+[
+"en|If it is sunny tomorrow, I will go fishing.",
+2.76,
+253.0
+],
+[
+"ja|if から 始めます。中は 今の 形です。",
+2.98,
+256.35
+],
+[
+"en|I'll call you as soon as I get home.",
+1.89,
+259.93
+],
+[
+"ja|as soon as の 中は 今の 形です。",
+2.48,
+262.42
+],
+[
+"en|She is good at not only singing but also dancing.",
+3.09,
+265.5
+],
+[
+"ja|not only と but also が 組です。",
+2.47,
+269.18
+],
+[
+"en|Though I was tired, I studied.",
+1.88,
+272.26
+],
+[
+"en|Let's start when he comes.",
+1.54,
+274.74
+],
+[
+"en|I'm sure that you will win.",
+1.52,
+276.89
+],
+[
+"en|Hurry up, and you will be in time.",
+2.05,
+279.01
+],
+[
+"en|Both Emi and Ken like tennis.",
+2.01,
+281.66
+],
+[
+"en|When I was a child, I lived here.",
+2.11,
+284.27
+],
+[
+"en|You can drink either tea or coffee.",
+2.27,
+286.97
+],
+[
+"en|He told me that he was tired.",
+1.74,
+289.84
+],
+[
+"en|Do you think that we should wear a school uniform?",
+2.62,
+292.18
+],
+[
+"en|Yes, because we don't have to choose clothes every day.",
+3.17,
+295.4
+],
+[
+"en|I don't think so. If we wear our own clothes, school will be more fun.",
+4.3,
+299.17
+],
+[
+"en|Though it's fun, it may cost a lot.",
+2.17,
+304.07
+],
+[
+"en|I'm glad that both of you have good ideas.",
+2.49,
+306.84
+]
+]

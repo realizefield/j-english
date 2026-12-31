@@ -1,0 +1,477 @@
+[
+[
+"ja|ものの 様子を 言う ことばが 形容詞、動作などを くわしく する ことばが 副詞です。置く 場所に 気をつけましょう。",
+6.95,
+0.0
+],
+[
+"ja|名詞の 前、be動詞の 後ろ。そして something、anything、nothing だけは、後ろに 置きます。",
+7.46,
+7.55
+],
+[
+"en|This is a new bag. This bag is new. something new.",
+3.15,
+15.61
+],
+[
+"ja|数える ものには many と few、数えない ものには much と little です。a lot of は、どちらにも 使えます。",
+7.23,
+19.36
+],
+[
+"en|many books, much water. a few books, a little water.",
+3.15,
+27.19
+],
+[
+"ja|a few は「少し ある」。a を 取った few は「ほとんど ない」。a が あるか どうかで、気持ちが 反対に なります。",
+7.59,
+30.95
+],
+[
+"en|I have a few friends. I have few friends.",
+2.57,
+39.13
+],
+[
+"ja|回数の 多い 順に 並べました。never には「ない」が 入って いるので、not は いりません。",
+6.98,
+42.3
+],
+[
+"en|always, usually, often, sometimes, never.",
+2.79,
+49.89
+],
+[
+"ja|置く 場所は not と 同じ、と 考えると かんたんです。「する」の 動詞の 前、be動詞の 後ろです。",
+7.14,
+53.28
+],
+[
+"en|He often plays chess. He is often late.",
+2.77,
+61.02
+],
+[
+"ja|動作の 様子を 言うときは、ly を つけます。careful は carefully、slow は slowly。good は 特別で、well に なります。",
+8.95,
+64.39
+],
+[
+"en|She is a careful driver. She drives carefully.",
+2.98,
+73.95
+],
+[
+"ja|「わたしも」は too。でも「わたしも 〜ない」と、否定の 文に つけるときは either です。",
+6.33,
+77.53
+],
+[
+"en|I like it, too. I don't like it, either.",
+2.66,
+84.46
+],
+[
+"en|I bought something nice.",
+1.48,
+87.72
+],
+[
+"en|There were a few people in the shop.",
+1.86,
+89.8
+],
+[
+"en|Can I have a little milk?",
+1.51,
+92.25
+],
+[
+"en|My father is always busy.",
+1.82,
+94.36
+],
+[
+"en|I never eat breakfast.",
+1.64,
+96.79
+],
+[
+"en|Please speak more slowly.",
+1.63,
+99.03
+],
+[
+"ja|something は 後ろから 説明します。",
+2.36,
+101.26
+],
+[
+"ja|strange は something の 後ろです。",
+2.25,
+104.22
+],
+[
+"ja|a は つけません。",
+1.03,
+107.07
+],
+[
+"en|I found something strange in the box.",
+2.18,
+108.7
+],
+[
+"ja|books は 数えるので many です。",
+2.06,
+111.48
+],
+[
+"ja|much は 数えない ものです。",
+1.72,
+114.14
+],
+[
+"ja|How の 後ろは many か much です。",
+2.02,
+116.46
+],
+[
+"en|How many books do you have?",
+1.52,
+119.08
+],
+[
+"ja|水は 数えないので a little です。",
+2.04,
+121.2
+],
+[
+"ja|a few は 数える ものです。",
+1.76,
+123.84
+],
+[
+"ja|few は 数える ものです。",
+1.6,
+126.2
+],
+[
+"en|There is a little water in the glass.",
+1.87,
+128.4
+],
+[
+"ja|「ほとんど いない」です。",
+1.64,
+130.87
+],
+[
+"ja|little は 数えない ものです。",
+1.71,
+133.11
+],
+[
+"en|He is new here, so he has few friends.",
+2.33,
+135.42
+],
+[
+"ja|「する」の 動詞の 前です。",
+1.91,
+138.35
+],
+[
+"ja|gets の 前に 置きます。",
+1.52,
+140.86
+],
+[
+"ja|is は いりません。",
+1.45,
+142.98
+],
+[
+"en|She usually gets up at seven.",
+1.79,
+145.03
+],
+[
+"ja|be動詞の 後ろです。",
+1.4,
+147.42
+],
+[
+"ja|ふつうは be動詞の 後ろに 置きます。",
+2.34,
+149.42
+],
+[
+"ja|is が ぬけています。",
+1.26,
+152.35
+],
+[
+"en|Tom is always kind to everyone.",
+2.1,
+154.21
+],
+[
+"ja|「上手に 歌う」は well です。",
+2.03,
+156.91
+],
+[
+"ja|good は 名詞の 説明に 使います。",
+2.37,
+159.54
+],
+[
+"ja|nice は 名詞の 説明に 使います。",
+2.41,
+162.51
+],
+[
+"en|My brother can sing well.",
+1.53,
+165.52
+],
+[
+"ja|否定の 文の「〜も」は either です。",
+2.8,
+167.65
+],
+[
+"ja|too は ふつうの 文に 使います。",
+1.94,
+171.04
+],
+[
+"ja|also は 文の 最後に 置きません。",
+2.27,
+173.58
+],
+[
+"en|I'm not hungry, either.",
+1.59,
+176.45
+],
+[
+"ja|snow は 数えないので much です。",
+2.01,
+178.64
+],
+[
+"ja|many は 数える ものです。",
+1.6,
+181.25
+],
+[
+"en|We had much snow last year.",
+1.62,
+183.45
+],
+[
+"ja|動作の 様子なので ly の 形です。",
+2.52,
+185.67
+],
+[
+"ja|careful は 名詞の 説明に 使います。",
+2.53,
+188.79
+],
+[
+"ja|care は「注意」という 名詞です。",
+2.83,
+191.92
+],
+[
+"en|The boy opened the box carefully.",
+1.99,
+195.35
+],
+[
+"ja|fast は その まま 副詞にも なります。",
+2.27,
+197.94
+],
+[
+"ja|fastly という ことばは ありません。",
+2.09,
+200.81
+],
+[
+"ja|「いちばん 速く」の 形です。",
+2.1,
+203.5
+],
+[
+"en|He runs very fast.",
+1.49,
+206.2
+],
+[
+"ja|never の 後ろに 動詞です。",
+1.69,
+208.29
+],
+[
+"ja|never と don't は 重ねません。",
+1.8,
+210.58
+],
+[
+"ja|動詞の 前に 置きます。",
+1.49,
+212.99
+],
+[
+"en|I never drink coffee.",
+1.45,
+215.07
+],
+[
+"en|I sometimes play video games with my brother.",
+2.63,
+217.13
+],
+[
+"ja|sometimes は play の 前です。",
+1.99,
+220.36
+],
+[
+"en|He never tells a lie.",
+1.5,
+222.95
+],
+[
+"ja|never の 後ろに tells です。",
+1.67,
+225.05
+],
+[
+"en|There were a few books in the bag.",
+1.68,
+227.32
+],
+[
+"ja|「少し」は a few です。",
+1.88,
+229.6
+],
+[
+"en|She speaks English very well.",
+1.87,
+232.08
+],
+[
+"ja|very well は 最後です。",
+1.46,
+234.55
+],
+[
+"en|We have little time.",
+1.36,
+236.61
+],
+[
+"ja|time は 数えないので little です。",
+2.04,
+238.57
+],
+[
+"en|The train is always crowded.",
+1.79,
+241.2
+],
+[
+"ja|always は is の 後ろです。",
+1.95,
+243.6
+],
+[
+"en|Did you find anything interesting?",
+2.05,
+246.14
+],
+[
+"ja|anything の 後ろに interesting です。",
+2.52,
+248.79
+],
+[
+"en|I have a few books.",
+1.35,
+251.91
+],
+[
+"en|There is a little milk.",
+1.32,
+253.86
+],
+[
+"en|He always comes early.",
+1.53,
+255.78
+],
+[
+"en|I can't swim, either.",
+1.42,
+257.9
+],
+[
+"en|I often go to the library.",
+1.84,
+259.93
+],
+[
+"en|She is sometimes late.",
+1.53,
+262.37
+],
+[
+"en|He can run fast.",
+1.35,
+264.51
+],
+[
+"en|something new",
+1.02,
+266.45
+],
+[
+"en|I don't have much money.",
+1.47,
+268.08
+],
+[
+"en|Do you always eat breakfast?",
+1.7,
+270.14
+],
+[
+"en|I usually eat a little rice. How about you?",
+2.91,
+272.45
+],
+[
+"en|I sometimes have bread, but I never drink milk.",
+2.89,
+275.95
+],
+[
+"en|I don't like milk, either.",
+1.53,
+279.44
+],
+[
+"en|Let's try something new tomorrow!",
+1.86,
+281.57
+]
+]

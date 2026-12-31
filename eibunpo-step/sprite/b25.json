@@ -1,0 +1,467 @@
+[
+[
+"ja|「父が 車を 洗った」を、車を 主役に して、「車が 洗われた」と 言う 文です。これを 受け身と いいます。",
+8.24,
+0.0
+],
+[
+"ja|「何を」だった this room が、文の 最初に 来ました。動詞は、be動詞と 過去分詞の 2語に なります。",
+7.42,
+8.84
+],
+[
+"en|This room is cleaned by us.",
+1.75,
+16.86
+],
+[
+"ja|ed を つける 動詞は、過去形と 過去分詞が 同じ 形です。不規則な 動詞は、3つ目の 形を おぼえます。",
+7.7,
+19.21
+],
+[
+"en|clean, cleaned, cleaned. make, made, made. write, wrote, written. speak, spoke, spoken. see, saw, seen.",
+7.13,
+27.52
+],
+[
+"ja|英語は、自分で 話しません。人に「話される」ものです。主役が「する」のか「される」のかを、まず 考えましょう。",
+10.02,
+35.24
+],
+[
+"en|English is spoken in many countries.",
+2.28,
+45.86
+],
+[
+"ja|過去の ことは、be動詞を was か were に かえます。過去分詞は かわりません。",
+5.04,
+48.74
+],
+[
+"en|This house was built in 1990.",
+2.9,
+54.38
+],
+[
+"ja|打ち消すときは、be動詞の 後ろに not。たずねるときは、be動詞を 前に 出します。do や did は 使いません。",
+7.86,
+57.88
+],
+[
+"en|It isn't used now. Is it used now? Yes, it is.",
+3.44,
+66.34
+],
+[
+"ja|疑問詞は 一番 前です。その 後ろは、be動詞の 疑問文と 同じ 順番です。",
+5.59,
+70.38
+],
+[
+"en|When was it built?",
+1.31,
+76.57
+],
+[
+"ja|だれに されたかを 言いたい ときは by を つけます。だれか 分からない ときや、言わなくても 分かる ときは つけません。",
+6.91,
+78.48
+],
+[
+"en|This picture was painted by my sister. This temple was built long ago.",
+4.71,
+86.0
+],
+[
+"en|This song is loved by many people.",
+2.17,
+91.31
+],
+[
+"en|The window was broken last night.",
+2.01,
+94.08
+],
+[
+"en|These letters were written in English.",
+2.02,
+96.69
+],
+[
+"en|I wasn't invited to the party.",
+1.89,
+99.31
+],
+[
+"en|Is Spanish spoken in your country?",
+1.96,
+101.81
+],
+[
+"en|Where was this photo taken?",
+1.78,
+104.36
+],
+[
+"ja|「そうじされる」です。",
+1.61,
+106.74
+],
+[
+"ja|部屋は 自分で そうじしません。",
+1.84,
+108.95
+],
+[
+"ja|「そうじして いる」に なります。",
+2.02,
+111.39
+],
+[
+"en|This room is cleaned every day.",
+1.9,
+114.01
+],
+[
+"ja|write, wrote, written です。",
+2.42,
+116.52
+],
+[
+"ja|wrote は 過去形です。",
+1.34,
+119.54
+],
+[
+"ja|writed という 形は ありません。",
+2.0,
+121.48
+],
+[
+"en|It was written in English.",
+1.53,
+124.08
+],
+[
+"ja|make の 過去分詞は made です。",
+1.95,
+126.21
+],
+[
+"ja|過去分詞に します。",
+1.24,
+128.76
+],
+[
+"ja|「作って いる」に なります。",
+1.83,
+130.6
+],
+[
+"en|These cars are made in Japan.",
+1.86,
+133.03
+],
+[
+"ja|ten years ago なので was です。",
+1.95,
+135.49
+],
+[
+"ja|過去の ことです。",
+0.99,
+138.04
+],
+[
+"ja|受け身に did は 使いません。",
+1.69,
+139.63
+],
+[
+"en|The library was built ten years ago.",
+2.26,
+141.92
+],
+[
+"ja|答えが was なので Was です。",
+1.77,
+144.79
+],
+[
+"ja|本は 1さつです。",
+1.18,
+147.16
+],
+[
+"en|Was this book written by a student?",
+2.06,
+148.94
+],
+[
+"ja|be動詞 ＋ not ＋ 過去分詞です。",
+2.02,
+151.6
+],
+[
+"ja|「ドアは 使わない」に なります。",
+2.13,
+154.21
+],
+[
+"ja|「使って いない」に なります。",
+1.89,
+156.95
+],
+[
+"en|The door isn't used.",
+1.43,
+159.44
+],
+[
+"ja|「〜によって」は by です。",
+1.68,
+161.47
+],
+[
+"ja|from は「〜から」です。",
+1.91,
+163.75
+],
+[
+"ja|with は 道具の ときです。",
+1.5,
+166.26
+],
+[
+"en|This cake was made by my father.",
+2.11,
+168.35
+],
+[
+"ja|母が「作った」です。",
+2.03,
+171.07
+],
+[
+"ja|「母が 作られた」に なります。",
+2.11,
+173.7
+],
+[
+"ja|昨日の ことで、母は「する」ほうです。",
+3.14,
+176.41
+],
+[
+"en|My mother made this cake yesterday.",
+2.05,
+180.15
+],
+[
+"ja|受け身の 疑問なので was です。",
+1.85,
+182.8
+],
+[
+"ja|did は 使いません。",
+1.28,
+185.26
+],
+[
+"ja|主語は the picture です。",
+1.34,
+187.13
+],
+[
+"en|When was the picture taken?",
+1.66,
+189.08
+],
+[
+"ja|「訪れられる」です。",
+1.64,
+191.34
+],
+[
+"ja|公園は 訪れません。",
+1.59,
+193.58
+],
+[
+"en|This park is visited by many people.",
+2.27,
+195.77
+],
+[
+"ja|「何語が 話されて いますか」です。",
+2.42,
+198.63
+],
+[
+"ja|言葉は 自分で 話しません。",
+1.78,
+201.65
+],
+[
+"en|What language is spoken in Brazil?",
+2.13,
+204.03
+],
+[
+"ja|助動詞 ＋ be ＋ 過去分詞です。",
+1.87,
+206.76
+],
+[
+"ja|will の 後ろは be です。",
+1.46,
+209.23
+],
+[
+"ja|橋は「建てられる」ほうです。",
+2.25,
+211.29
+],
+[
+"en|A new bridge will be built next year.",
+2.07,
+214.14
+],
+[
+"en|This machine is used every day.",
+2.14,
+216.81
+],
+[
+"ja|is の 後ろに used です。",
+1.69,
+219.56
+],
+[
+"en|This picture was painted by a famous artist.",
+2.77,
+221.85
+],
+[
+"ja|by から 後ろは 最後です。",
+1.7,
+225.22
+],
+[
+"en|This book isn't read by children.",
+2.0,
+227.52
+],
+[
+"ja|isn't の 後ろに 過去分詞です。",
+1.97,
+230.12
+],
+[
+"en|What language is spoken in Canada?",
+2.05,
+232.69
+],
+[
+"ja|what language を 前に 置きます。",
+2.19,
+235.34
+],
+[
+"en|When was the temple built?",
+1.61,
+238.14
+],
+[
+"ja|when の 後ろに was です。",
+1.65,
+240.34
+],
+[
+"en|My bike was stolen yesterday.",
+1.91,
+242.6
+],
+[
+"ja|steal の 過去分詞は stolen です。",
+2.2,
+245.1
+],
+[
+"en|A hundred people were invited to the party.",
+2.65,
+247.9
+],
+[
+"ja|100人なので were です。",
+1.53,
+251.15
+],
+[
+"en|This car is made in Japan.",
+1.81,
+253.28
+],
+[
+"en|The window was broken by Tom.",
+2.01,
+255.69
+],
+[
+"en|Is this room used?",
+1.37,
+258.3
+],
+[
+"en|This song is sung by many people.",
+1.92,
+260.27
+],
+[
+"en|This letter was written by Emma.",
+2.08,
+262.8
+],
+[
+"en|When was this picture taken?",
+1.78,
+265.47
+],
+[
+"en|The shop isn't opened on Sundays.",
+2.14,
+267.86
+],
+[
+"en|This temple was built five hundred years ago.",
+2.6,
+270.6
+],
+[
+"en|This temple is beautiful. When was it built?",
+2.87,
+273.8
+],
+[
+"en|It was built about 400 years ago.",
+2.52,
+277.27
+],
+[
+"en|Wow. Is it visited by many people?",
+2.45,
+280.39
+],
+[
+"en|Yes. This picture was taken last summer.",
+2.61,
+283.44
+],
+[
+"en|There are so many people! I'm glad we came today.",
+3.12,
+286.65
+]
+]
