@@ -529,6 +529,7 @@ function vIndex(){stop();closeSheet();U=null;
   <div style="color:var(--sub);font-size:15px">覚えた単語 <b style="color:var(--ink)">${L}</b> 語　／　覚えたい単語 <b style="color:var(--ink)">${vocab().length}</b> 語</div>
   <div style="font-size:14px;color:var(--sub);margin-top:6px">単元は「説明を最後まで聞く・確認で${'4'}問以上正解・実践2問」で 完了 になります。</div>
   <div class="pguide">🖨 <b>単元ごとの プリント</b>は、下の 一覧の <b>「閲覧・印刷」</b>から 開けます。<br>A4 1まい（表＝テキスト、裏＝確認テスト）。答えは 裏の 下に さかさまに のっています。</div>
+  <a class="ucard" style="margin:12px 0 0" href="nyushi.html"><span class="no">🎯</span><span class="tt">高校入試 英文法 類題<span class="st">公立高校入試に 出る 文法を 項目べつに 練習。県べつの 実戦問題も あります</span></span></a>
   <details class="more"><summary>まとめて 印刷・ほかの 教材</summary>
   <div class="pdfs"><span>プリントを まとめて：</span><a href="pdf/print/part1.pdf" target="_blank" rel="noopener">第1部</a><a href="pdf/print/part2.pdf" target="_blank" rel="noopener">第2部</a><a href="pdf/print/part3.pdf" target="_blank" rel="noopener">第3部</a><a href="pdf/print/part4.pdf" target="_blank" rel="noopener">第4部</a><a href="pdf/print/part5.pdf" target="_blank" rel="noopener">第5部</a></div>
   <div class="pdfs"><span>もっと 練習（解答つき）：</span><a href="viewer.html?f=practice_part1_u01-06.pdf">第1部</a><a href="viewer.html?f=practice_part2_u07-13.pdf">第2部</a><a href="viewer.html?f=practice_part3_u14-25.pdf">第3部</a><a href="viewer.html?f=practice_part4_u26-41.pdf">第4部</a><a href="viewer.html?f=practice_part5_u42-55.pdf">第5部</a></div>
@@ -541,13 +542,15 @@ function vIndex(){stop();closeSheet();U=null;
   document.querySelectorAll('.zb[data-k]').forEach(b=>b.onclick=()=>zodPop(+b.dataset.k,false));
   window.scrollTo(0,0)}
 
+/* 単元 → 入試類題（nyushi.html）の項目。nyushi-data.js の us と同じ対応 */
+const NYUC=lb=>{const n=parseInt(lb);return lb==='1-2'?5:[[9,1],[13,2],[16,3],[20,4],[22,7],[23,5],[24,6],[25,7],[29,8],[30,9],[31,8],[33,10],[35,11],[38,12],[40,13],[41,14],[45,15],[47,16],[50,17],[52,18],[53,19],[55,20]].find(x=>n<=x[0])[1]};
 const prn=u=>'pdf/print/u'+u.lb.split('-').map((x,i)=>i?'-'+x:x.padStart(2,'0')).join('')+'.pdf';
 const VIEWS=[vTalk,vEx,vQuiz,vDrill,vDlg,vPts];
 function go(t){stop();closeSheet();tab=t;document.querySelectorAll('#tabs button').forEach((b,i)=>b.classList.toggle('on',i===t));VIEWS[t]();window.scrollTo(0,0)}
 function load(){const id=location.hash.slice(1);U=DATA.units.find(u=>u.id===id);if(!U){vcount();return vIndex()}step=0;qi=0;score=0;
   const ix=DATA.units.indexOf(U),pv=DATA.units[ix-1],nx=DATA.units[ix+1];$('#units').innerHTML=`<a href="#top">目次</a>${pv?`<a href="#${pv.id}">◀ 単元${pv.lb}</a>`:''}${nx?`<a href="#${nx.id}">単元${nx.lb} ▶</a>`:''}`;
   $('#wpop').classList.remove('on');
-  $('#ttl').innerHTML=`<small>${esc(U.part)}　単元${U.lb}</small>${esc(U.title)}`+`<div class="hbtns"><a class="prb" href="${prn(U)}" target="_blank" rel="noopener">🖨 プリント 閲覧・印刷</a>`+(U.deep&&U.deep.length?'<button class="deepb" id="deepb">📖 くわしく知る</button>':'')+(U.memo?'<button class="deepb memob" id="memob">🧠 代名詞を覚える</button>':'')+'</div>';
+  $('#ttl').innerHTML=`<small>${esc(U.part)}　単元${U.lb}</small>${esc(U.title)}`+`<div class="hbtns"><a class="prb" href="${prn(U)}" target="_blank" rel="noopener">🖨 プリント 閲覧・印刷</a><a class="prb" href="nyushi.html#c${NYUC(U.lb)}">🎯 入試問題に 挑戦</a>`+(U.deep&&U.deep.length?'<button class="deepb" id="deepb">📖 くわしく知る</button>':'')+(U.memo?'<button class="deepb memob" id="memob">🧠 代名詞を覚える</button>':'')+'</div>';
   if($('#memob'))$('#memob').onclick=()=>vMemo();
   if($('#deepb'))$('#deepb').onclick=deepPop;
   $('#tabs').innerHTML=TABS.map((t,i)=>`<button>${i+1} ${t}</button>`).join('');

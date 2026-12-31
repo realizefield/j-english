@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高校入試 英文法 類題 | GAMBA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1f24,#eef1f4);--sub:light-dark(#5b6470,#a4adb8);--line:light-dark(#dfe4ea,#2d333b);--card:light-dark(#f4f7fb,#1b1f25);--main:light-dark(#1a56a0,#5b9bea);--ok:light-dark(#2b8a3e,#51cf66);--ng:light-dark(#e03131,#ff8787)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 'BIZ UDPGothic','Meiryo',sans-serif}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffd43b;outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto}
+header{background:#1a56a0;color:#fff;padding:14px 16px}
+header a{color:#fff;display:inline-flex;align-items:center;min-height:40px;border:2px solid #ffffff80;border-radius:99px;padding:0 14px;font-size:14px;text-decoration:none;margin-right:8px}
+h1{font-size:clamp(22px,5vw,30px);line-height:1.3;margin:10px 0 2px}h1 small{display:block;font-size:14px;font-weight:400}
+main{padding:18px 16px 90px}
+h2{font-size:19px;margin:28px 0 8px}
+.note,.st{color:var(--sub);font-size:15px}
+.cd{display:flex;gap:12px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;text-decoration:none;color:inherit}
+.cd b{flex:1}.cd .st{display:block;font-weight:400;font-size:13px}.cd .sr{color:light-dark(#b07a00,#f5b301);white-space:nowrap}.cd.done{border-color:var(--ok)}
+.cd .mk{white-space:nowrap;font-size:14px;font-weight:700}
+.tip{border:2px solid var(--main);border-radius:12px;padding:10px 14px;margin:0 0 18px}.tip b{color:var(--main)}
+.tip a{color:var(--main);display:inline-block;padding:4px 8px 4px 0}
+.ps{background:var(--card);border-radius:12px;padding:14px 16px;margin:0 0 18px;white-space:pre-line;font:18px/1.9 system-ui,sans-serif}
+.q{background:var(--card);border-radius:14px;padding:14px;margin-bottom:18px;border:2px solid transparent}.q.ok{border-color:var(--ok)}
+.q .no{font-size:14px;font-weight:700;color:var(--main)}
+.en{font:600 clamp(18px,4.6vw,21px)/1.7 system-ui,sans-serif;margin:6px 0 12px}.en .l{display:flex;gap:.5em}.en .l>i{font-style:normal;color:var(--sub);flex:none}
+.bl{display:inline-block;min-width:4em;border-bottom:2px solid var(--main);text-align:center;color:var(--main)}
+.ch{display:block;width:100%;text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;margin-bottom:8px;font-size:18px;min-height:50px}
+.ch:disabled{cursor:default;color:inherit}.ch.ok{border-color:var(--ok)}.ch.ok::after{content:" ○";color:var(--ok);font-weight:700}.ch.ng{border-color:var(--ng)}.ch.ng::after{content:" ✕";color:var(--ng);font-weight:700}
+.slot{min-height:56px;border-bottom:3px solid var(--main);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0;margin-bottom:12px}
+.bank{display:flex;flex-wrap:wrap;gap:8px}.w{border:2px solid var(--main);background:var(--bg);border-radius:10px;padding:6px 14px;font:19px system-ui,sans-serif;min-height:44px}.slot .w{background:#1a56a0;color:#fff}.w.used{visibility:hidden}
+input{width:100%;max-width:260px;font:20px system-ui,sans-serif;border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;min-height:48px}
+.acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.btn{border:0;border-radius:99px;min-height:46px;padding:0 20px;background:var(--line);font-weight:700}.btn.go{background:#1a56a0;color:#fff}
+.r{margin-top:12px}.r:empty{display:none}.r h3{margin:0;font-size:18px}.r .g{color:var(--ok)}.r .b{color:var(--ng)}.r p{margin:4px 0}.r a{color:var(--main)}
+.end{text-align:center;padding:10px 0}.end b{font-size:30px;color:var(--main)}.end .acts{justify-content:center}.end a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}.end a.go{color:#fff}
+footer{color:var(--sub);font-size:13px;text-align:center;padding:0 16px 30px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav id="nav"></nav><h1 id="ttl"></h1></div></header>
+<main class="wrap" id="main"></main>
+<footer>問題は すべて 江原予備校の 新作です。公立高校入試（2022年）の 出題の 形に 合わせて 作りました。</footer>
+<script src="nyushi-data.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),main=$('#main');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KEY='jeg2:nyu',load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
+const mark=(id,i)=>{const p=load();(p[id]=p[id]||{})[i]=1;try{localStorage.setItem(KEY,JSON.stringify(p))}catch(e){}};
+const cnt=(id,g)=>{const p=load()[id]||{};return g.qs.filter((q,i)=>p[i]).length};
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const FORM={s:'あてはまる 語句を えらぼう',w:'1語を 書こう',o:'語句を 正しい 順に ならべよう'};
+const UID=l=>{const [n,m]=l.split('-');return 'u'+n.padStart(2,'0')+(m?'b':'')}; // 単元番号 → index.html の リンク先
+const B='<span class="bl">　　</span>';
+const en=(s,fill)=>'<div class="en">'+s.split('\n').map(l=>{const m=l.match(/^([AB]): (.*)$/);const t=esc(m?m[2]:l).replace(/\( \)/g,fill?`<span class="bl">${esc(fill)}</span>`:B).replace(/\((\w)＿\)/g,fill?`<span class="bl">${esc(fill)}</span>`:'<span class="bl">$1　　　</span>').replace(/\[(\w+)\]/g,fill?`<span class="bl">${esc(fill)}</span>`:'<span class="bl">( $1 )</span>').replace('{}',fill?`<span class="bl">${esc(fill)}</span>`:'<span class="bl">　　　　　　　</span>');
+  return `<div class="l">${m?`<i>${m[1]}</i>`:''}<span>${t}</span></div>`}).join('')+'</div>';
+function startsSentence(t){return /(^|\n|[AB]: |[.?!] )(\{\}|\( \)|\(\w＿\)|\[\w+\])/.test(t)}
+const fillOf=q=>{const s=q.t==='s'?q.c[0]:q.t==='w'?(q.sh||q.a[0]):q.w.join(' ');return startsSentence(q.q)?s[0].toUpperCase()+s.slice(1):s};
+function home(){document.title='高校入試 英文法 類題 | GAMBA';
+  $('#nav').innerHTML='<a href="index.html">◀ 中学英文法</a>';$('#ttl').innerHTML='<small>江原予備校　中学英文法</small>高校入試 英文法 類題';
+  const card=(g,id)=>{const n=cnt(id,g),d=n===g.qs.length;return `<a class="cd ${d?'done':''}" href="#${id}"><b>${esc(g.t)}<span class="st">${g.us?'単元 '+g.us.join('・'):g.qs.length+'問'}</span></b>${g.star?`<span class="sr" aria-label="出やすさ ${g.star}">${'★'.repeat(g.star)}</span>`:''}<span class="mk">${d?'できた ✓':n+' / '+g.qs.length}</span></a>`};
+  main.innerHTML=`<p style="margin-top:0">全国の 公立高校入試で 出る 文法を、項目ごとに 分けました。どこから 始めても だいじょうぶ。まちがえても、何度でも やり直せます。</p>
+  <p class="note">★の 数は 入試での 出やすさです（★★★＝よく 出る）。</p><div class="acts"><a class="btn go" style="display:inline-flex;align-items:center;text-decoration:none" href="pdf/print/nyushi.pdf" target="_blank" rel="noopener">🖨 プリントで 練習する（PDF）</a></div>
+  <h2>文法の 項目べつ</h2>${NYU.cats.map((g,i)=>card(g,'c'+(i+1))).join('')}
+  <h2>【実戦】県べつの 形で 練習</h2><p class="note">その県の 問題の 形に 合わせた 類題です。項目べつが 終わったら 挑戦しよう。</p>${NYU.sets.map((g,i)=>card(g,'s'+(i+1))).join('')}`}
+function view(id){const L=id[0]==='c'?NYU.cats:NYU.sets,k=+id.slice(1)-1,g=L[k];if(!g)return home();
+  document.title=g.t+' | 高校入試 英文法 類題';
+  $('#nav').innerHTML='<a href="#top">◀ 一覧</a><a href="index.html">中学英文法</a>';$('#ttl').innerHTML=`<small>高校入試 英文法 類題${g.star?'　出やすさ '+'★'.repeat(g.star):''}</small>${esc(g.t)}`;
+  main.innerHTML=`<div class="tip">${g.tip?`<b>コツ</b>　${esc(g.tip)}<br><span class="note">説明を 先に 見たい人は：</span>${g.us.map(u=>`<a href="index.html#${UID(u)}">単元${u}</a>`).join('')}`:esc(g.d)}</div>${g.ps?`<div class="ps" lang="en">${esc(g.ps).replace(/\((\w)＿\)/g,'( $1　　　)').replace(/\[(\w+)\]/g,'( $1 )').replace(/\( \)/g,'(　　　)')}</div>`:''}`+
+  g.qs.map((q,i)=>`<section class="q" data-i="${i}"><div class="no">問${i+1}　${q.n?esc(q.n):q.t==='w'&&/\[/.test(q.q)?'( ) の 語を 正しい 形に 直して 書こう':FORM[q.t]+(q.x?'（使わない 語が 1つ あります）':'')}</div>${g.ps?`<div class="en">${esc(q.q).replace(/\((\w)＿\)/,'( $1　　　)').replace(/\[(\w+)\]/,'( $1 )')}</div>`:en(q.q)}<div class="a"></div><div class="r" aria-live="polite"></div></section>`).join('')+'<div class="end" id="end"></div>';
+  main.querySelectorAll('.q').forEach((el,i)=>ask(el,g,g.qs[i],id,i));fin(g,id,k,L)}
+function fin(g,id,k,L){const n=cnt(id,g),nx=L[k+1];$('#end').innerHTML=`<div>${g.qs.length}問中</div><b>${n}問 できた</b><div class="acts"><a class="btn" href="#top">一覧へ</a>${nx?`<a class="btn go" href="#${id[0]}${k+2}">次：${esc(nx.t)}</a>`:''}</div>`}
+function ask(el,g,q,id,i){const a=$('.a',el),r=$('.r',el),L=id[0]==='c'?NYU.cats:NYU.sets;
+  const done=(ok,retry)=>{el.classList.toggle('ok',ok);
+    if(ok){mark(id,i);fin(g,id,+id.slice(1)-1,L)}
+    r.innerHTML=`<h3 class="${ok?'g':'b'}">${ok?'○ せいかい！':'✕ おしい！'}</h3>`+(ok||retry==='show'?`${g.ps?`<p><b>${esc(fillOf(q))}</b></p>`:en(q.q,fillOf(q))}<p>${esc(q.ja)}</p>`:'')+`<p>${ok||retry==='show'?'':'<b>ヒント</b>　'}${ok||retry==='show'?esc(q.why)+` <a href="index.html#${UID(q.u)}">単元${q.u}で 確かめる</a>`:esc(q.t==='o'?'日本語の 意味：'+q.ja:q.why.split('。')[0]+'。')}</p>`+(ok?'':`<div class="acts"><button class="btn go re">もう一度</button>${retry==='show'?'':'<button class="btn sh">答えを 見る</button>'}</div>`);
+    const re=$('.re',r);if(re)re.onclick=()=>{r.innerHTML='';build()};const sh=$('.sh',r);if(sh)sh.onclick=()=>done(false,'show')};
+  function build(){el.classList.remove('ok');
+    if(q.t==='s'){a.innerHTML=shuf(q.c).map(c=>`<button class="ch" lang="en">${esc(c)}</button>`).join('');
+      a.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{const ok=b.textContent===q.c[0];a.querySelectorAll('.ch').forEach(x=>x.disabled=true);b.classList.add(ok?'ok':'ng');done(ok,'show')})}
+    if(q.t==='w'){a.innerHTML='<input autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="答え" lang="en"><div class="acts"><button class="btn go ck">答え合わせ</button></div>';
+      const inp=$('input',a),go=()=>{const v=inp.value.trim().toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g,' ');if(v)done(q.a.includes(v));else inp.focus()};$('.ck',a).onclick=go;inp.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)go()}}
+    if(q.t==='o'){const all=[...q.w,...(q.x?[q.x]:[])];let o;do o=shuf(all.map((w,k)=>k));while(o.every((v,k)=>v===k));
+      a.innerHTML=`<div class="slot" lang="en"></div><div class="bank" lang="en">${o.map(k=>`<button class="w" data-k="${k}">${esc(all[k])}</button>`).join('')}</div><div class="acts"><button class="btn go ck">答え合わせ</button><button class="btn cl">やり直す</button></div>`;
+      const s=$('.slot',a);a.querySelectorAll('.bank .w').forEach(b=>b.onclick=()=>{b.classList.add('used');b.disabled=true;const c=document.createElement('button');c.className='w';c.textContent=b.textContent;c.onclick=()=>{c.remove();b.disabled=false;b.classList.remove('used')};s.append(c)});
+      $('.cl',a).onclick=()=>{r.innerHTML='';build()};
+      $('.ck',a).onclick=()=>{const v=[...s.children].map(x=>x.textContent).join('|');if(v)done([q.w,...(q.alt||[])].some(w=>w.join('|')===v))}}}
+  build()}
+function route(){const h=location.hash.slice(1);/^[cs]\d+$/.test(h)?view(h):home();scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
