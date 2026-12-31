@@ -1,0 +1,477 @@
+[
+[
+"ja|動詞の 中には、ed を つけないで、形が かわる ものが あります。不規則動詞と いいます。",
+6.49,
+0.0
+],
+[
+"ja|go の 過去形は went です。goed とは 言いません。",
+3.15,
+7.09
+],
+[
+"en|I went to the park yesterday.",
+1.73,
+10.84
+],
+[
+"ja|よく 使う 動詞ほど、形が かわります。もとの 形と 過去形を、セットで 声に 出しましょう。",
+6.44,
+13.16
+],
+[
+"en|go, went. come, came. eat, ate. see, saw. have, had. do, did.",
+3.91,
+20.2
+],
+[
+"ja|似た 形を なかまに すると、おぼえやすく なります。bought、thought、taught は、どれも「オート」と 読みます。",
+7.87,
+24.71
+],
+[
+"en|bought, thought, taught.",
+1.31,
+33.19
+],
+[
+"ja|形が 同じ なかまも あります。ただし、read は、つづりは 同じで、読み方が レッド に かわります。",
+7.19,
+35.09
+],
+[
+"en|put, put. cut, cut.",
+1.57,
+42.88
+],
+[
+"ja|打ち消すときは didn't を 使い、動詞は もとの 形に もどします。went は go に もどります。",
+5.98,
+45.05
+],
+[
+"en|I didn't go to school.",
+1.38,
+51.64
+],
+[
+"ja|たずねるときも 同じです。Did が あるので、went では なく go です。",
+4.49,
+53.62
+],
+[
+"en|Did you go there?",
+1.08,
+58.72
+],
+[
+"ja|疑問詞の 質問も、did you の 後ろは もとの 形。答えの 文では、過去形に もどります。",
+6.25,
+60.4
+],
+[
+"en|Where did you go? I went to Kyoto.",
+2.31,
+67.25
+],
+[
+"en|My family went to the sea last summer.",
+2.24,
+70.16
+],
+[
+"en|She had a cold last week.",
+1.75,
+73.0
+],
+[
+"en|I bought a new bag.",
+1.33,
+75.35
+],
+[
+"en|He got up at five this morning.",
+1.86,
+77.28
+],
+[
+"en|We didn't see him there.",
+1.35,
+79.74
+],
+[
+"en|What did you eat for lunch?",
+1.43,
+81.69
+],
+[
+"ja|go の 過去形は went です。",
+1.72,
+83.72
+],
+[
+"ja|goed という 形は ありません。",
+1.91,
+86.04
+],
+[
+"ja|yesterday が あるので 過去形に します。",
+2.28,
+88.54
+],
+[
+"en|I went to the library yesterday.",
+1.91,
+91.42
+],
+[
+"ja|eat の 過去形は ate です。",
+1.84,
+93.93
+],
+[
+"ja|eated という 形は ありません。",
+2.01,
+96.37
+],
+[
+"ja|今朝 終わった ことなので 過去形に します。",
+2.37,
+98.98
+],
+[
+"en|She ate breakfast at seven this morning.",
+2.25,
+101.95
+],
+[
+"ja|have の 過去形は had です。",
+1.64,
+104.8
+],
+[
+"ja|last night が あるので 過去形に します。",
+2.33,
+107.04
+],
+[
+"ja|haved という 形は ありません。",
+1.93,
+109.97
+],
+[
+"en|We had a good time last night.",
+1.86,
+112.5
+],
+[
+"ja|bought と 書いて「ボート」と 読みます。",
+2.67,
+114.95
+],
+[
+"ja|buyed という 形は ありません。",
+1.89,
+118.22
+],
+[
+"ja|brought は bring（持ってくる）の 過去形です。",
+3.36,
+120.72
+],
+[
+"en|I bought a pen.",
+1.14,
+124.68
+],
+[
+"ja|didn't の 後ろは もとの 形です。",
+2.14,
+126.41
+],
+[
+"ja|came は もとの 形の come に もどします。",
+2.43,
+129.16
+],
+[
+"ja|s は つけません。",
+1.18,
+132.19
+],
+[
+"en|He didn't come to the party.",
+1.61,
+133.96
+],
+[
+"ja|Did が あるので もとの 形です。",
+1.93,
+136.18
+],
+[
+"ja|saw は もとの 形の see に もどします。",
+2.32,
+138.71
+],
+[
+"ja|もとの 形に します。",
+1.36,
+141.63
+],
+[
+"en|Did you see the movie?",
+1.35,
+143.59
+],
+[
+"ja|答えの 文では 過去形に もどります。",
+2.26,
+145.55
+],
+[
+"ja|終わった ことなので went です。",
+1.8,
+148.41
+],
+[
+"ja|ふつうの 文に did は いりません。",
+2.21,
+150.81
+],
+[
+"en|She went to Kobe.",
+1.22,
+153.62
+],
+[
+"ja|teach の 過去形は taught です。",
+1.82,
+155.44
+],
+[
+"ja|teached という 形は ありません。",
+2.01,
+157.86
+],
+[
+"ja|last year が あるので 過去形に します。",
+2.28,
+160.47
+],
+[
+"en|My uncle taught me English last year.",
+2.04,
+163.35
+],
+[
+"ja|didn't の 後ろに「する」の do が あります。",
+3.27,
+165.98
+],
+[
+"ja|「する」の do が ぬけています。",
+2.02,
+169.85
+],
+[
+"ja|did は もとの 形の do に もどします。",
+2.3,
+172.47
+],
+[
+"en|I didn't do my homework yesterday.",
+1.95,
+175.38
+],
+[
+"ja|毎朝の ことなので 今の 形です。",
+2.33,
+177.93
+],
+[
+"ja|終わった ことでは ありません。",
+1.64,
+180.86
+],
+[
+"ja|He なので s が 必要です。",
+1.84,
+183.1
+],
+[
+"en|He gets up at six every morning.",
+2.08,
+185.54
+],
+[
+"ja|write、wrote と セットで おぼえます。",
+2.43,
+188.23
+],
+[
+"ja|writed という 形は ありません。",
+2.0,
+191.25
+],
+[
+"ja|wrote が 正しい 形です。",
+1.71,
+193.85
+],
+[
+"en|She wrote a letter.",
+1.11,
+196.16
+],
+[
+"ja|Who が「だれが」なので、すぐ 過去形を 続けます。",
+3.87,
+197.87
+],
+[
+"ja|Who が「だれが」の ときは did を 使いません。",
+3.02,
+202.34
+],
+[
+"ja|終わった ことなので 過去形に します。",
+2.15,
+205.96
+],
+[
+"en|Who made this cake?",
+1.3,
+208.71
+],
+[
+"en|I went fishing with my grandfather yesterday.",
+2.67,
+210.61
+],
+[
+"ja|「魚つりに 行く」は go fishing です。",
+2.71,
+213.88
+],
+[
+"en|He bought a new bike.",
+1.33,
+217.19
+],
+[
+"ja|buy の 過去形を 使います。",
+1.7,
+219.12
+],
+[
+"en|She didn't come here last night.",
+1.74,
+221.42
+],
+[
+"en|Did you see Tom yesterday?",
+1.81,
+223.76
+],
+[
+"ja|did you の 後ろは もとの 形です。",
+2.14,
+226.17
+],
+[
+"en|We had lunch in the park.",
+1.52,
+228.92
+],
+[
+"ja|場所は 最後です。",
+1.19,
+231.03
+],
+[
+"en|When did you read the book?",
+1.45,
+232.82
+],
+[
+"ja|when の 後ろに did you を 続けます。",
+2.33,
+234.87
+],
+[
+"en|My father came home at seven yesterday.",
+2.46,
+237.8
+],
+[
+"ja|「帰って くる」は come home です。",
+2.22,
+240.86
+],
+[
+"en|I went to school yesterday.",
+1.65,
+243.68
+],
+[
+"en|He ate breakfast.",
+1.34,
+245.93
+],
+[
+"en|She bought a book.",
+1.13,
+247.87
+],
+[
+"en|I didn't see the movie.",
+1.43,
+249.6
+],
+[
+"en|He came here yesterday.",
+1.54,
+251.62
+],
+[
+"en|Did you go to school yesterday?",
+1.81,
+253.76
+],
+[
+"en|We had a good time.",
+1.33,
+256.18
+],
+[
+"en|She made a cake.",
+1.12,
+258.11
+],
+[
+"en|Where did you go last Sunday?",
+1.59,
+259.83
+],
+[
+"en|I went to the zoo with my family.",
+1.95,
+262.02
+],
+[
+"en|Nice! Did you see the pandas?",
+1.95,
+264.57
+],
+[
+"en|Yes, I did. We took many pictures.",
+2.55,
+267.12
+],
+[
+"en|We ate hamburgers. They were good!",
+2.01,
+270.27
+]
+]

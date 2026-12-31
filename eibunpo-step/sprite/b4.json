@@ -1,0 +1,477 @@
+[
+[
+"ja|「電話が 来たとき、何を していたの？」のように、過去の ある時に している 最中だった ことを 言う 文です。",
+7.04,
+0.0
+],
+[
+"ja|「今 している」の am を、was に かえるだけです。ing の ほうは、かわりません。",
+5.86,
+7.64
+],
+[
+"en|I was studying then.",
+1.31,
+14.1
+],
+[
+"ja|1人なら was、you と 2人以上なら were です。単元3と 同じ 決め方です。",
+5.57,
+16.01
+],
+[
+"en|He was sleeping at ten. They were sleeping at ten.",
+2.95,
+22.18
+],
+[
+"ja|ing だけでは、「していた」に なりません。be動詞と ing は、いつも 2つで 1組です。",
+7.7,
+25.73
+],
+[
+"ja|打ち消すときは wasn't や weren't。たずねるときは Was や Were を 前に 出します。",
+5.06,
+34.02
+],
+[
+"en|She wasn't sleeping. Was she sleeping?",
+2.25,
+39.69
+],
+[
+"ja|「何を していましたか」は What were you doing です。後ろに 時刻や then を つけます。",
+5.73,
+42.54
+],
+[
+"en|What were you doing at eight? I was taking a bath.",
+2.78,
+48.87
+],
+[
+"ja|上は「見た」。見終わった ことを 言います。下は「見ていた」。9時は 見ている とちゅう でした。",
+6.23,
+52.25
+],
+[
+"en|I watched a movie last night. I was watching a movie at nine.",
+3.75,
+59.08
+],
+[
+"ja|then や at that time のように、ある 一点の 時を 表す ことばが あれば、進行形に する ことが 多いです。",
+7.03,
+63.43
+],
+[
+"en|then, at that time, at nine last night.",
+2.56,
+71.06
+],
+[
+"en|It was raining this morning.",
+1.55,
+74.22
+],
+[
+"en|We were waiting for the bus then.",
+1.73,
+76.37
+],
+[
+"en|Ken wasn't listening to me.",
+1.8,
+78.7
+],
+[
+"en|Were they dancing at that time?",
+1.72,
+81.1
+],
+[
+"en|Where was she running?",
+1.18,
+83.42
+],
+[
+"en|Who was crying?",
+1.05,
+85.2
+],
+[
+"ja|過去の ある時に 最中だった ことです。",
+2.32,
+86.85
+],
+[
+"ja|last night が あるので was に します。",
+2.13,
+89.77
+],
+[
+"ja|be動詞が ぬけています。",
+1.54,
+92.49
+],
+[
+"en|I was reading a book at nine last night.",
+2.23,
+94.64
+],
+[
+"ja|2人なので were です。",
+1.36,
+97.47
+],
+[
+"ja|was は 1人の ときです。",
+1.48,
+99.43
+],
+[
+"ja|then は「そのとき」なので 過去です。",
+2.73,
+101.51
+],
+[
+"en|Emi and Kate were talking then.",
+1.79,
+104.84
+],
+[
+"ja|ing の 前なので wasn't です。",
+2.35,
+107.23
+],
+[
+"ja|ing の 文に did は 使いません。",
+2.39,
+110.17
+],
+[
+"ja|過去の ことなので wasn't です。",
+1.87,
+113.17
+],
+[
+"en|He wasn't driving then.",
+1.49,
+115.64
+],
+[
+"ja|答えが was なので Were です。",
+1.78,
+117.73
+],
+[
+"ja|ing の 文に Did は 使いません。",
+2.39,
+120.11
+],
+[
+"ja|答えが was なので 過去の 文です。",
+2.07,
+123.1
+],
+[
+"en|Were you sleeping at eleven?",
+1.57,
+125.77
+],
+[
+"ja|was doing に 合わせて 進行形で 答えます。",
+3.06,
+127.94
+],
+[
+"ja|「していた 最中」の 質問です。",
+2.22,
+131.6
+],
+[
+"ja|過去の 質問なので was です。",
+1.84,
+134.42
+],
+[
+"en|She was making dinner.",
+1.45,
+136.87
+],
+[
+"ja|起きた、という 1つの 終わった ことです。",
+2.45,
+138.91
+],
+[
+"ja|「起きている 最中」では ありません。",
+2.47,
+141.96
+],
+[
+"ja|今の ことでは ありません。",
+1.56,
+145.03
+],
+[
+"en|I got up at seven this morning.",
+1.84,
+147.19
+],
+[
+"ja|was と ing が そろっています。",
+2.2,
+149.63
+],
+[
+"ja|was が ぬけています。",
+1.25,
+152.43
+],
+[
+"ja|ing が ぬけています。",
+1.72,
+154.28
+],
+[
+"en|I was listening to music then.",
+1.92,
+156.6
+],
+[
+"ja|now が あるので 今の 進行形です。",
+2.33,
+159.13
+],
+[
+"ja|今の ことなので is です。",
+1.56,
+162.05
+],
+[
+"ja|今 降っている 最中です。",
+1.61,
+164.22
+],
+[
+"en|Look! It is snowing now.",
+1.61,
+166.43
+],
+[
+"ja|clean に ing が ないので Did です。",
+2.45,
+168.64
+],
+[
+"ja|ing が ないので Were は 使いません。",
+2.54,
+171.69
+],
+[
+"ja|ing が ないので Was は 使いません。",
+2.55,
+174.83
+],
+[
+"en|Did you clean your room yesterday?",
+1.82,
+177.98
+],
+[
+"ja|at that time は「そのとき」です。",
+3.0,
+180.4
+],
+[
+"ja|過去の ことなので were です。",
+1.61,
+184.0
+],
+[
+"ja|過去の ことで、They に s は つけません。",
+2.74,
+186.21
+],
+[
+"en|They were playing tennis in the park at that time.",
+2.6,
+189.55
+],
+[
+"ja|was で 聞かれたので was で 答えます。",
+2.17,
+192.76
+],
+[
+"ja|did は 過去形の 質問に 使います。",
+2.32,
+195.53
+],
+[
+"ja|短く was と 答えます。",
+1.64,
+198.45
+],
+[
+"en|Aya was.",
+0.97,
+200.69
+],
+[
+"ja|know は ing に しません。",
+1.83,
+202.26
+],
+[
+"ja|「知っている」は 動作では ありません。",
+2.47,
+204.69
+],
+[
+"ja|was と know は いっしょに 使えません。",
+2.02,
+207.76
+],
+[
+"en|I knew him.",
+0.93,
+210.38
+],
+[
+"en|I was eating lunch then.",
+1.49,
+211.9
+],
+[
+"ja|was の 後ろに eating を 置きます。",
+2.18,
+214.0
+],
+[
+"en|They were playing soccer at eight.",
+1.86,
+216.78
+],
+[
+"ja|2人以上なので were です。",
+1.68,
+219.23
+],
+[
+"en|She wasn't watching TV.",
+1.68,
+221.52
+],
+[
+"ja|ing の 前に wasn't を 置きます。",
+2.49,
+223.79
+],
+[
+"en|What were you doing at ten last night?",
+1.92,
+226.88
+],
+[
+"ja|what の 後ろに were you を 続けます。",
+2.32,
+229.4
+],
+[
+"en|It was snowing this morning.",
+1.5,
+232.33
+],
+[
+"ja|天気は it から 始めます。",
+1.78,
+234.42
+],
+[
+"en|Where was Tom sleeping then?",
+1.58,
+236.8
+],
+[
+"ja|where の 後ろに was を 置きます。",
+2.02,
+238.98
+],
+[
+"en|Who was cooking in the kitchen?",
+1.66,
+241.59
+],
+[
+"ja|「だれが」を 最初に 置きます。",
+1.95,
+243.85
+],
+[
+"en|I was running then.",
+1.28,
+246.4
+],
+[
+"en|They were swimming.",
+1.05,
+248.28
+],
+[
+"en|Were you studying?",
+1.11,
+249.93
+],
+[
+"en|He bought a book yesterday.",
+1.52,
+251.64
+],
+[
+"en|I was writing a letter then.",
+1.71,
+253.76
+],
+[
+"en|She wasn't sleeping.",
+1.31,
+256.07
+],
+[
+"en|What were you doing at nine?",
+1.53,
+257.98
+],
+[
+"en|They weren't talking.",
+1.27,
+260.11
+],
+[
+"en|I called you at eight last night.",
+1.81,
+261.98
+],
+[
+"en|Sorry, I was taking a bath then.",
+2.13,
+264.39
+],
+[
+"en|And at nine?",
+1.01,
+267.12
+],
+[
+"en|I was sleeping. What were you doing?",
+2.16,
+268.73
+],
+[
+"en|I was doing the math homework. It wasn't easy!",
+2.84,
+271.49
+]
+]

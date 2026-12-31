@@ -1,0 +1,487 @@
+[
+[
+"ja|「机の 上に 本が あります」のように、何かが ある ことを 相手に 知らせる 文です。",
+5.45,
+0.0
+],
+[
+"ja|There is で 始めて、もの、場所の 順に 言います。この There に「そこに」という 意味は ありません。",
+6.89,
+6.05
+],
+[
+"en|There is a cat under the chair.",
+1.68,
+13.55
+],
+[
+"ja|is か are かは、すぐ 後ろの ものの 数で 決めます。2つ以上なら are です。",
+5.01,
+15.82
+],
+[
+"en|There are three cats in the box.",
+1.91,
+21.43
+],
+[
+"ja|「あった」と 言うときは、is を was に、are を were に かえます。",
+4.41,
+23.95
+],
+[
+"en|There was a park here.",
+1.3,
+28.96
+],
+[
+"ja|打ち消すときは isn't や aren't。たずねるときは Is や Are を 前に 出します。答えにも there を 使います。",
+6.77,
+30.86
+],
+[
+"en|Is there a pool at your school? Yes, there is. No, there isn't.",
+3.85,
+38.22
+],
+[
+"ja|「1つも ない」は、not any か no で 表します。どちらも 同じ 意味です。",
+5.38,
+42.68
+],
+[
+"en|There aren't any chairs. There are no chairs.",
+2.46,
+48.65
+],
+[
+"ja|数を 聞くときは、How many boys を 前に 出して、are there を 続けます。",
+4.81,
+51.72
+],
+[
+"en|How many boys are there in your class? There are fifteen.",
+3.23,
+57.12
+],
+[
+"ja|my や the が ついた「どれか 分かって いる もの」には、There is を 使いません。My bag is と、ふつうに 言います。",
+8.05,
+60.96
+],
+[
+"en|My bag is on the desk.",
+1.58,
+69.61
+],
+[
+"en|There is a station near my house.",
+1.97,
+71.79
+],
+[
+"en|There are a lot of flowers in the garden.",
+2.21,
+74.36
+],
+[
+"en|There is some milk in the cup.",
+1.61,
+77.17
+],
+[
+"en|There were many people at the station.",
+1.9,
+79.38
+],
+[
+"en|Are there any questions?",
+1.41,
+81.88
+],
+[
+"en|How many eggs are there in the box?",
+1.98,
+83.89
+],
+[
+"ja|parks は 2つなので are です。",
+1.92,
+86.47
+],
+[
+"ja|is は 1つの ときです。",
+1.48,
+89.0
+],
+[
+"ja|be は もとの 形です。",
+1.47,
+91.08
+],
+[
+"en|There are two parks in this town.",
+1.81,
+93.16
+],
+[
+"ja|ten years ago なので 過去、1本なので was です。",
+3.54,
+95.56
+],
+[
+"ja|昔の ことです。",
+1.11,
+99.7
+],
+[
+"ja|木は 1本です。",
+1.51,
+101.41
+],
+[
+"en|There was a big tree here ten years ago.",
+2.19,
+103.52
+],
+[
+"ja|water は 数えないので is です。",
+1.94,
+106.31
+],
+[
+"ja|水は 数えられないので is です。",
+2.01,
+108.85
+],
+[
+"ja|There の 後ろは be動詞です。",
+1.86,
+111.46
+],
+[
+"en|There is some water in the glass.",
+1.79,
+113.92
+],
+[
+"ja|Is there には there is で 答えます。",
+2.12,
+116.31
+],
+[
+"ja|there で 聞かれたので there で 答えます。",
+2.16,
+119.04
+],
+[
+"ja|銀行は 1つです。",
+1.31,
+121.79
+],
+[
+"en|Yes, there is.",
+1.13,
+123.71
+],
+[
+"ja|any と いっしょで「1人も いない」です。",
+2.89,
+125.44
+],
+[
+"ja|ふつうの 文では any を 使いません。",
+2.29,
+128.93
+],
+[
+"ja|students は 2人以上の 形です。",
+2.37,
+131.82
+],
+[
+"en|There aren't any students in the room.",
+1.89,
+134.78
+],
+[
+"ja|How many の 後ろは 複数で、are there です。",
+3.13,
+137.27
+],
+[
+"ja|How many の 後ろは 複数です。",
+2.08,
+141.0
+],
+[
+"ja|There の 文に do は 使いません。",
+1.93,
+143.68
+],
+[
+"en|How many days are there in a week?",
+1.96,
+146.21
+],
+[
+"ja|my が つくので ふつうの 文です。",
+1.91,
+148.77
+],
+[
+"ja|my が つく ものに There is は 使いません。",
+2.37,
+151.28
+],
+[
+"ja|There は いりません。",
+1.43,
+154.24
+],
+[
+"en|My book is on the desk.",
+1.52,
+156.27
+],
+[
+"ja|Is there ＋ もの ＋ 場所 です。",
+1.62,
+158.39
+],
+[
+"ja|there の 場所が ちがいます。",
+1.52,
+160.62
+],
+[
+"ja|be動詞の 文です。",
+1.3,
+162.74
+],
+[
+"en|Is there a hospital near here?",
+1.75,
+164.64
+],
+[
+"ja|未来は will be です。",
+1.33,
+166.99
+],
+[
+"ja|be が ぬけています。",
+1.21,
+168.92
+],
+[
+"ja|are と be は 並べません。",
+1.59,
+170.73
+],
+[
+"en|There will be no classes tomorrow.",
+1.87,
+172.92
+],
+[
+"ja|「学校は 20人の 先生を 持つ」と 言えます。",
+3.59,
+175.39
+],
+[
+"ja|学校 ＝ 先生 に なって しまいます。",
+3.44,
+179.58
+],
+[
+"ja|学校は 1つなので has です。",
+1.92,
+183.63
+],
+[
+"en|My school has twenty teachers.",
+1.89,
+186.14
+],
+[
+"ja|「ケーキが あります」です。",
+1.81,
+188.64
+],
+[
+"ja|There is の 形に します。",
+1.66,
+191.05
+],
+[
+"ja|ケーキは 1つです。",
+1.27,
+193.3
+],
+[
+"en|There is a cake.",
+1.1,
+195.17
+],
+[
+"ja|snow は 数えないので was です。",
+1.95,
+196.87
+],
+[
+"ja|snow は 数えられません。",
+1.55,
+199.43
+],
+[
+"ja|last winter なので 過去です。",
+1.7,
+201.57
+],
+[
+"en|There was a lot of snow last winter.",
+2.0,
+203.87
+],
+[
+"en|There is a map on the wall.",
+1.52,
+206.47
+],
+[
+"ja|「もの」、「場所」の 順です。",
+2.13,
+208.59
+],
+[
+"en|There are two libraries in my town.",
+2.05,
+211.32
+],
+[
+"ja|2つなので are です。",
+1.33,
+213.97
+],
+[
+"en|There isn't any milk in the fridge.",
+1.9,
+215.9
+],
+[
+"ja|isn't any で「まったく ない」です。",
+2.9,
+218.39
+],
+[
+"en|Is there a flower shop near here?",
+1.87,
+221.89
+],
+[
+"ja|たずねる 文なので、is から 始めます。",
+2.75,
+224.36
+],
+[
+"en|How many rooms are there in your house?",
+1.93,
+227.71
+],
+[
+"ja|how many rooms を 前に 置きます。",
+2.21,
+230.24
+],
+[
+"en|There was a big earthquake yesterday.",
+2.23,
+233.05
+],
+[
+"ja|過去で 1つなので was です。",
+1.74,
+235.88
+],
+[
+"en|There were no stars in the sky.",
+1.79,
+238.22
+],
+[
+"ja|no stars で「星が 1つも ない」です。",
+3.07,
+240.61
+],
+[
+"en|There is a bag on the chair.",
+1.57,
+244.28
+],
+[
+"en|There were children in the park.",
+1.7,
+246.45
+],
+[
+"en|Is there a station near here?",
+1.68,
+248.75
+],
+[
+"en|How many apples are there in the box?",
+2.08,
+251.02
+],
+[
+"en|There are three pens on the desk.",
+1.94,
+253.7
+],
+[
+"en|There isn't a zoo in my town.",
+1.68,
+256.25
+],
+[
+"en|There was a test yesterday.",
+1.63,
+258.53
+],
+[
+"en|There are no questions.",
+1.41,
+260.76
+],
+[
+"en|There are twelve months in a year.",
+1.7,
+262.78
+],
+[
+"en|Excuse me. Is there a post office near here?",
+2.9,
+265.07
+],
+[
+"en|Yes, there is. There is one next to the park.",
+2.7,
+268.57
+],
+[
+"en|How far is it from here?",
+1.65,
+271.88
+],
+[
+"en|About five minutes. There is a big tree in front of it.",
+3.27,
+274.13
+],
+[
+"en|Thank you very much.",
+1.4,
+278.0
+]
+]

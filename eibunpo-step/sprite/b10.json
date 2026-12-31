@@ -1,0 +1,482 @@
+[
+[
+"ja|英語の 名詞には、数えられる ものと、数えられない ものが あります。日本語には ない 考え方なので、ゆっくり 見ていきましょう。",
+8.92,
+0.0
+],
+[
+"ja|犬や 本は 1つずつ 分けられるので 数えます。水の ように 形が 決まらない もの、音楽の ように 目に 見えない ものは 数えません。",
+8.31,
+9.52
+],
+[
+"en|water, milk, money, homework, music.",
+2.7,
+18.43
+],
+[
+"ja|homework は 数えない 名詞です。many も s も 使えません。a lot of なら、どちらの 名詞にも 使えます。",
+7.56,
+21.73
+],
+[
+"en|I have a lot of homework.",
+1.54,
+29.89
+],
+[
+"ja|2つ以上の 形も たしかめましょう。特別な 形は、声に 出して おぼえます。",
+5.38,
+32.04
+],
+[
+"en|buses, cities, leaves, men, women, children, teeth, feet.",
+3.95,
+38.02
+],
+[
+"ja|お茶を 2杯と 言うときは、入れ物の cup を 2つに します。tea には s が つきません。",
+5.99,
+42.56
+],
+[
+"en|a cup of tea, two cups of tea.",
+2.19,
+49.16
+],
+[
+"ja|ほかにも、piece は 1まい、slice は 1切れです。まとめて おぼえましょう。",
+6.07,
+51.95
+],
+[
+"en|a glass of water, a piece of paper, a slice of bread, a bottle of juice.",
+4.91,
+58.62
+],
+[
+"ja|はじめて 話に 出る ときは a。2回目は、どの 犬か 分かって いるので the に なります。",
+5.42,
+64.13
+],
+[
+"en|I have a dog. The dog is white.",
+2.19,
+70.15
+],
+[
+"ja|太陽の ように 1つしか ない ものは the。楽器にも the。スポーツや 食事には 何も つけません。",
+6.24,
+72.94
+],
+[
+"en|the sun, play the piano, in the morning, play tennis, have lunch, by bus.",
+4.5,
+79.78
+],
+[
+"en|There are five women in the room.",
+1.81,
+84.87
+],
+[
+"en|We need some money.",
+1.27,
+87.28
+],
+[
+"en|She drinks two glasses of milk.",
+1.88,
+89.16
+],
+[
+"en|It takes an hour.",
+1.25,
+91.64
+],
+[
+"en|Please open the window.",
+1.57,
+93.49
+],
+[
+"en|I have breakfast at seven.",
+1.66,
+95.65
+],
+[
+"ja|child の 複数は children です。",
+2.11,
+97.91
+],
+[
+"ja|childs という 形は ありません。",
+2.05,
+100.62
+],
+[
+"ja|3人なので 複数形です。",
+1.93,
+103.27
+],
+[
+"en|Three children are playing in the park.",
+2.12,
+105.8
+],
+[
+"ja|water は 数えないので そのままです。",
+2.22,
+108.52
+],
+[
+"ja|s は つけません。",
+1.18,
+111.34
+],
+[
+"ja|a は つけません。",
+1.03,
+113.12
+],
+[
+"en|He drinks a lot of water.",
+1.58,
+114.75
+],
+[
+"ja|宿題は 数えない 名詞です。",
+1.94,
+116.93
+],
+[
+"ja|本は 1さつ、2さつと 数えます。",
+2.41,
+119.47
+],
+[
+"ja|町は 1つ、2つと 数えます。",
+2.41,
+122.48
+],
+[
+"en|homework",
+0.81,
+125.49
+],
+[
+"ja|数えるのは cup です。",
+1.47,
+126.9
+],
+[
+"ja|cup を 複数に します。",
+1.59,
+128.97
+],
+[
+"ja|tea に s は つけません。",
+1.48,
+131.16
+],
+[
+"en|Two cups of tea, please.",
+1.77,
+133.24
+],
+[
+"ja|紙 1まいは a piece of paper です。",
+2.76,
+135.61
+],
+[
+"ja|cup は 飲み物に 使います。",
+1.86,
+138.97
+],
+[
+"ja|a が あるので 1つの 形です。",
+1.91,
+141.43
+],
+[
+"en|I need a piece of paper.",
+1.62,
+143.93
+],
+[
+"ja|さっき 言った 本なので「その」です。",
+2.81,
+146.15
+],
+[
+"ja|2回目なので the です。",
+1.38,
+149.56
+],
+[
+"ja|「その 本」なので the です。",
+1.86,
+151.55
+],
+[
+"en|The book was interesting.",
+1.46,
+154.01
+],
+[
+"ja|egg は エの 音で 始まるので an です。",
+2.46,
+156.07
+],
+[
+"ja|アイウエオの 音の 前は an です。",
+2.0,
+159.13
+],
+[
+"ja|two なら eggs に なります。",
+1.58,
+161.73
+],
+[
+"en|She eats an egg every morning.",
+1.9,
+163.92
+],
+[
+"ja|楽器の 前には the です。",
+1.49,
+166.42
+],
+[
+"ja|the は 名詞の 前です。",
+1.43,
+168.51
+],
+[
+"ja|スポーツに the は つけません。",
+1.62,
+170.54
+],
+[
+"en|My brother plays the guitar.",
+1.72,
+172.77
+],
+[
+"ja|by の 後ろは 何も つけません。",
+1.91,
+175.08
+],
+[
+"ja|the も s も つけません。",
+1.41,
+177.59
+],
+[
+"en|We go to school by bus.",
+1.56,
+179.6
+],
+[
+"ja|milk は 数えないので much です。",
+2.07,
+181.76
+],
+[
+"ja|many は 数える 名詞に 使います。",
+2.26,
+184.43
+],
+[
+"ja|lot だけでは 使えません。",
+1.68,
+187.29
+],
+[
+"en|How much milk do you need?",
+1.55,
+189.57
+],
+[
+"ja|knife の 複数は knives です。",
+1.97,
+191.71
+],
+[
+"ja|f を v に かえます。",
+1.43,
+194.28
+],
+[
+"ja|a lot of なので 複数形です。",
+2.11,
+196.31
+],
+[
+"en|My uncle has a lot of knives.",
+1.93,
+199.02
+],
+[
+"ja|月は 1つしか ないので the です。",
+1.96,
+201.56
+],
+[
+"ja|1つしか ない ものは the です。",
+1.72,
+204.12
+],
+[
+"ja|the が 必要です。",
+1.17,
+206.44
+],
+[
+"en|I can see the moon in the sky.",
+1.83,
+208.21
+],
+[
+"en|I drank a glass of water.",
+1.67,
+210.63
+],
+[
+"ja|a glass of の 後ろに water です。",
+2.03,
+212.9
+],
+[
+"en|We have a lot of homework today.",
+1.79,
+215.53
+],
+[
+"ja|homework に s は つきません。",
+2.02,
+217.93
+],
+[
+"en|The women are singers.",
+1.38,
+220.55
+],
+[
+"ja|2人以上の 形は women です。",
+2.04,
+222.53
+],
+[
+"en|My sister played the piano for an hour.",
+2.34,
+225.17
+],
+[
+"ja|for an hour は 最後です。",
+1.7,
+228.11
+],
+[
+"en|Please give me two pieces of paper.",
+2.27,
+230.41
+],
+[
+"ja|two pieces of の 後ろに paper です。",
+2.27,
+233.28
+],
+[
+"en|There is little furniture in this room.",
+1.98,
+236.15
+],
+[
+"ja|furniture（家具）は 数えないので is です。",
+3.19,
+238.72
+],
+[
+"en|The sun rises in the east.",
+1.87,
+242.51
+],
+[
+"ja|sun と east の 前に the が つきます。",
+2.25,
+244.98
+],
+[
+"en|There are two babies.",
+1.33,
+247.83
+],
+[
+"en|I need some money.",
+1.25,
+249.76
+],
+[
+"en|three cups of coffee",
+1.46,
+251.61
+],
+[
+"en|I have a cat. The cat is black.",
+2.02,
+253.67
+],
+[
+"en|He drinks a glass of milk every day.",
+2.2,
+256.29
+],
+[
+"en|I love music.",
+1.19,
+259.09
+],
+[
+"en|She plays the guitar every day.",
+2.11,
+260.88
+],
+[
+"en|I brush my teeth every day.",
+1.87,
+263.6
+],
+[
+"en|They go to school by train.",
+1.67,
+266.07
+],
+[
+"en|We need some eggs and milk for the cake.",
+2.28,
+268.33
+],
+[
+"en|How many eggs do we need?",
+1.61,
+271.22
+],
+[
+"en|Three eggs and two cups of milk.",
+2.04,
+273.42
+],
+[
+"en|There is an egg in the fridge, but there is no milk.",
+2.96,
+276.06
+],
+[
+"en|Can you go to the store?",
+1.39,
+279.62
+]
+]

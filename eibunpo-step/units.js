@@ -8,6 +8,10 @@ const D=(jp,en,hint,o={})=>({jp,en,hint,x:o.x||[],more:!!o.more}); // 実践（�
 const F=(g,jp,q,a,why,more)=>({t:'F',g,jp,q,a:[].concat(a),why,more:!!more}); // 1〜2語を 書く
 const W=(jp,a,why,more)=>({t:'W',jp,a:[].concat(a),why,more:!!more});          // 全文を 書く
 const S=(jp,q,ex)=>({t:'S',jp,q,ex});                                        // 自分のこと
+// 単元で 使う 音声の 一覧（音声ファイルの 並び順。gen-audio.py と 画面の 両方が 使う）
+const fullOf=d=>{if(d.t==='W')return d.a[0];if(d.t==='S')return '';const w=d.a[0].split(' ');let k=0;return d.q.replace(/＿/g,()=>w[k++])};
+const clipsOf=u=>{const s=new Set(),a=(v,t)=>t&&s.add(v+'|'+t);u.talk.forEach(k=>k.say.forEach(x=>a(x.v,x.t)));u.ex.forEach(e=>a('en',e.en));u.quiz.forEach(q=>{q.why.forEach(w=>a('ja',w));a('en',q.en)});
+  u.drill.forEach(d=>{a('en',d.en);a('ja',d.hint)});u.write.forEach(d=>a('en',fullOf(d)));u.dlg.lines.forEach(l=>a('en',l[1]));return [...s]};
 const P1='「です」の文',P3='「する」の文';
 const UNITS=[
 {id:'s1',lb:'1',pdf:'u01',part:P1,title:'I am 〜. / You are 〜.（わたしは・あなたは 〜です）',

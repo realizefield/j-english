@@ -1,0 +1,472 @@
+[
+[
+"ja|中2の 最初は、過去形の 復習です。中1で つまずいた 人も、ここから 始めて だいじょうぶです。",
+6.83,
+0.0
+],
+[
+"ja|動詞の 後ろに ed を つけると、「〜した」に なります。he でも they でも、同じ 形です。",
+6.42,
+7.43
+],
+[
+"en|We cleaned the park yesterday.",
+1.8,
+14.45
+],
+[
+"ja|e で 終われば d だけ。carry のように、y の 前が アイウエオの 文字で なければ、y を i に かえて ed。plan のように 短い ことばは、最後の 文字を 重ねます。",
+11.39,
+16.85
+],
+[
+"en|lived, carried, planned, played.",
+1.92,
+28.84
+],
+[
+"ja|打ち消すときは didn't を 置きます。過去の しるしは didn't に うつるので、called は call に もどります。",
+6.35,
+31.37
+],
+[
+"en|She didn't call me.",
+1.21,
+38.31
+],
+[
+"ja|たずねるときは Did を 前に 出します。ここでも、動詞は もとの 形です。",
+4.74,
+40.12
+],
+[
+"en|Did she call you? No, she didn't.",
+2.17,
+45.46
+],
+[
+"ja|Did と called を いっしょに 使うと、過去の しるしが 2つに なります。Did が あれば、動詞は もとの 形です。",
+6.93,
+48.23
+],
+[
+"ja|「いつ」「どこで」「何を」と 聞くときは、疑問詞の 後ろに did you を 続けます。",
+5.66,
+55.76
+],
+[
+"en|When did you move here?",
+1.35,
+62.01
+],
+[
+"ja|「だれが」と 聞くときは、Who が「だれが」の 場所に 入るので、そのまま 過去形を 続けます。did は 使いません。",
+7.9,
+63.96
+],
+[
+"en|Who opened the window? Tom did.",
+2.23,
+72.46
+],
+[
+"en|My brother carried the box.",
+1.61,
+75.29
+],
+[
+"en|They planned a party last Friday.",
+2.01,
+77.51
+],
+[
+"en|I didn't finish my homework.",
+1.62,
+80.11
+],
+[
+"en|Did the train stop at this station?",
+1.97,
+82.33
+],
+[
+"en|Where did you learn Chinese?",
+1.58,
+84.9
+],
+[
+"en|Who used my pen?",
+1.37,
+87.09
+],
+[
+"ja|y を i に かえて ed です。",
+1.93,
+89.06
+],
+[
+"ja|y を i に かえます。",
+1.43,
+91.59
+],
+[
+"ja|i が ぬけています。",
+1.24,
+93.62
+],
+[
+"en|I carried the box.",
+1.31,
+95.46
+],
+[
+"ja|last Sunday が あるので 過去形です。",
+2.26,
+97.37
+],
+[
+"ja|終わった ことなので 過去形に します。",
+2.15,
+100.23
+],
+[
+"ja|ed が 必要です。",
+1.42,
+102.98
+],
+[
+"en|My father washed the car last Sunday.",
+2.2,
+105.0
+],
+[
+"ja|didn't の 後ろが もとの 形です。",
+2.13,
+107.8
+],
+[
+"ja|過去の しるしが 2つに なって います。",
+2.12,
+110.53
+],
+[
+"ja|last night が あるので didn't です。",
+2.06,
+113.26
+],
+[
+"en|We didn't watch TV last night.",
+2.02,
+115.91
+],
+[
+"ja|答えが did なので Did です。",
+1.69,
+118.54
+],
+[
+"ja|答えが did なので、過去の 文です。",
+2.42,
+120.83
+],
+[
+"ja|enjoy が あるので Was は 使いません。",
+2.39,
+123.85
+],
+[
+"en|Did Kate enjoy the party?",
+1.73,
+126.84
+],
+[
+"ja|When did you の 後ろが もとの 形です。",
+2.53,
+129.17
+],
+[
+"ja|did が ぬけています。",
+1.25,
+132.3
+],
+[
+"ja|did の 後ろは もとの 形です。",
+1.92,
+134.15
+],
+[
+"en|When did you arrive at the station?",
+1.89,
+136.67
+],
+[
+"ja|「だれが」を 聞くので、すぐ 過去形です。",
+2.78,
+139.16
+],
+[
+"ja|「だれが」を 聞くときは did を 使いません。",
+2.47,
+142.54
+],
+[
+"ja|終わった ことなので ed が 必要です。",
+2.44,
+145.61
+],
+[
+"en|Who cleaned this room?",
+1.37,
+148.65
+],
+[
+"ja|every day なので 今の 形です。",
+2.04,
+150.62
+],
+[
+"ja|毎日の ことなので 過去形では ありません。",
+2.6,
+153.25
+],
+[
+"ja|He なので s の 形に します。",
+1.98,
+156.46
+],
+[
+"en|He studies English every day.",
+1.99,
+159.04
+],
+[
+"ja|答えの 文では 過去形に します。",
+2.04,
+161.63
+],
+[
+"ja|昨日の ことなので ed が 必要です。",
+2.43,
+164.27
+],
+[
+"ja|ふつうの 文に did は いりません。",
+2.21,
+167.3
+],
+[
+"en|I visited my uncle.",
+1.55,
+170.12
+],
+[
+"ja|didn't ＋ もとの 形です。",
+1.67,
+172.26
+],
+[
+"ja|arrive が あるので wasn't は 使いません。",
+2.49,
+174.54
+],
+[
+"ja|didn't の 後ろは もとの 形です。",
+2.14,
+177.63
+],
+[
+"en|The bus didn't arrive on time.",
+1.96,
+180.37
+],
+[
+"ja|three years ago なので 過去形です。",
+2.25,
+182.94
+],
+[
+"ja|前の 文は 3年前の ことです。",
+2.57,
+185.79
+],
+[
+"ja|今の ことでは ありません。",
+1.56,
+188.96
+],
+[
+"en|I lived in Osaka three years ago.",
+2.36,
+191.12
+],
+[
+"ja|Did には didn't で 答えます。",
+1.84,
+194.07
+],
+[
+"ja|Do で 聞かれた ときの 答えです。",
+1.94,
+196.52
+],
+[
+"ja|自分のことなので I です。",
+1.69,
+199.06
+],
+[
+"en|No, I didn't.",
+1.12,
+201.35
+],
+[
+"ja|n を 重ねて ed です。",
+1.68,
+203.07
+],
+[
+"ja|n を 重ねます。",
+1.16,
+205.35
+],
+[
+"ja|ied に するのは y で 終わる ことばです。",
+2.72,
+207.11
+],
+[
+"en|They planned a trip.",
+1.3,
+210.43
+],
+[
+"en|We visited Kyoto last week.",
+1.9,
+212.33
+],
+[
+"ja|「先週」は 最後です。",
+1.81,
+214.83
+],
+[
+"en|He didn't finish his homework.",
+1.61,
+217.24
+],
+[
+"en|Did you listen to music last night?",
+2.02,
+219.46
+],
+[
+"ja|たずねる 文なので、did から 始めます。",
+2.71,
+222.08
+],
+[
+"en|Where did you use this bag?",
+1.46,
+225.39
+],
+[
+"ja|where の 後ろに did you を 続けます。",
+2.36,
+227.45
+],
+[
+"en|Who closed the door?",
+1.25,
+230.41
+],
+[
+"ja|「だれが」を 聞くので、did は いりません。",
+2.97,
+232.26
+],
+[
+"en|My sister started this job two years ago.",
+2.66,
+235.83
+],
+[
+"ja|「始めた、この仕事を、2年前に」の 順です。",
+3.8,
+239.09
+],
+[
+"en|The rain stopped yesterday.",
+1.67,
+243.49
+],
+[
+"ja|「やむ」は stop です。",
+1.62,
+245.77
+],
+[
+"en|She carried the box.",
+1.36,
+247.98
+],
+[
+"en|I didn't call him.",
+1.23,
+249.94
+],
+[
+"en|Did they enjoy the party?",
+1.6,
+251.78
+],
+[
+"en|Who opened the window?",
+1.43,
+253.98
+],
+[
+"en|I cleaned my room yesterday.",
+1.8,
+256.0
+],
+[
+"en|He didn't study last night.",
+1.63,
+258.4
+],
+[
+"en|What did you cook?",
+1.11,
+260.63
+],
+[
+"en|My mother helped me yesterday.",
+1.81,
+262.34
+],
+[
+"en|Did you finish your homework?",
+1.6,
+264.75
+],
+[
+"en|No, I didn't. I helped my father yesterday.",
+3.04,
+266.95
+],
+[
+"en|What did you do?",
+1.07,
+270.58
+],
+[
+"en|We cleaned the house and washed the car.",
+2.07,
+272.26
+],
+[
+"en|Wow. You worked a lot!",
+1.65,
+274.93
+]
+]

@@ -1,0 +1,497 @@
+[
+[
+"ja|can や will の なかまを、助動詞と いいます。動詞の 前に 置いて、「できる」「しなければ ならない」などの 意味を 足します。",
+7.98,
+0.0
+],
+[
+"ja|助動詞の きまりは 1つだけ。後ろは もとの 形で、s は どこにも つきません。",
+5.49,
+8.58
+],
+[
+"en|can, may, must, should.",
+1.37,
+14.67
+],
+[
+"ja|must を 入れると、studies は study に もどります。",
+3.35,
+16.64
+],
+[
+"en|He must study English.",
+1.48,
+20.6
+],
+[
+"ja|have to も、must と ほとんど 同じ 意味です。ただし、he や she の ときは has to に かわります。",
+6.35,
+22.67
+],
+[
+"en|I have to go now. She has to go now.",
+2.42,
+29.62
+],
+[
+"ja|ここが いちばん 大事です。must not は「しては いけない」。don't have to は「しなくて よい」。まったく ちがう 意味に なります。",
+8.27,
+32.64
+],
+[
+"en|You must not run here. You don't have to run.",
+2.62,
+41.51
+],
+[
+"ja|have to の 文は、「する」の 文と 同じように、do や does を 使って たずねます。",
+5.58,
+44.73
+],
+[
+"en|Do I have to wait? No, you don't.",
+2.18,
+50.9
+],
+[
+"ja|should は、「〜した ほうが いいですよ」という アドバイスです。must より やさしい 言い方です。",
+5.82,
+53.69
+],
+[
+"en|You should see a doctor.",
+1.42,
+60.11
+],
+[
+"ja|「できた」は could か was able to。「しなければ ならなかった」は had to です。must には 過去形が ないので、had to を 使います。",
+8.84,
+62.13
+],
+[
+"en|I could swim. I was able to swim. I had to go.",
+3.21,
+71.57
+],
+[
+"ja|助動詞は 2つ 並べられません。「できるように なる」は will be able to と 言います。",
+5.71,
+75.38
+],
+[
+"en|I will be able to swim soon.",
+1.7,
+81.69
+],
+[
+"en|It may rain tonight.",
+1.32,
+83.99
+],
+[
+"en|We must clean this room.",
+1.42,
+85.91
+],
+[
+"en|He doesn't have to get up early.",
+1.79,
+87.94
+],
+[
+"en|You must not take pictures here.",
+1.9,
+90.33
+],
+[
+"en|You shouldn't eat too much.",
+1.54,
+92.83
+],
+[
+"en|I had to walk home yesterday.",
+1.83,
+94.97
+],
+[
+"ja|助動詞の 後ろは もとの 形です。",
+2.16,
+97.39
+],
+[
+"ja|s は つけません。",
+1.18,
+100.16
+],
+[
+"ja|ing は つけません。",
+1.65,
+101.93
+],
+[
+"en|She can play the piano.",
+1.54,
+104.18
+],
+[
+"ja|may の 後ろに not です。",
+1.51,
+106.33
+],
+[
+"ja|not は 助動詞の 後ろです。",
+1.81,
+108.44
+],
+[
+"ja|「来ては いけない」に なります。",
+1.94,
+110.85
+],
+[
+"en|He may not come today.",
+1.49,
+113.39
+],
+[
+"ja|「しなくて よい」です。",
+1.67,
+115.48
+],
+[
+"ja|「急いでは いけない」に なります。",
+2.14,
+117.75
+],
+[
+"ja|この 形では「よい」に なりません。",
+3.0,
+120.49
+],
+[
+"en|You don't have to hurry.",
+1.4,
+124.09
+],
+[
+"ja|my brother は 1人なので has to です。",
+2.36,
+126.09
+],
+[
+"ja|1人なので has です。",
+1.35,
+129.06
+],
+[
+"ja|must に s は つきません。",
+1.62,
+131.01
+],
+[
+"en|My brother has to get up at five tomorrow.",
+2.45,
+133.23
+],
+[
+"ja|have to の 文は do で たずねます。",
+2.02,
+136.27
+],
+[
+"ja|have が あるので be動詞は 使いません。",
+2.39,
+138.9
+],
+[
+"ja|must と have to は いっしょに 使いません。",
+2.34,
+141.89
+],
+[
+"en|Do you have to work today?",
+1.5,
+144.83
+],
+[
+"ja|should は おすすめです。",
+1.43,
+146.93
+],
+[
+"ja|may は「〜してもよい・かもしれない」です。",
+3.42,
+148.96
+],
+[
+"ja|can は「〜できる」です。",
+1.94,
+152.98
+],
+[
+"en|You should sleep more.",
+1.29,
+155.52
+],
+[
+"ja|Last night なので had to です。",
+1.86,
+157.41
+],
+[
+"ja|must の 後ろに to は つきません。",
+2.04,
+159.87
+],
+[
+"ja|過去の ことなので had です。",
+1.6,
+162.51
+],
+[
+"en|Last night I had to finish my report.",
+2.37,
+164.71
+],
+[
+"ja|will と can は 並べられないので be able to です。",
+3.04,
+167.69
+],
+[
+"ja|助動詞は 2つ 並べられません。",
+2.05,
+171.32
+],
+[
+"ja|be が ぬけています。",
+1.21,
+173.97
+],
+[
+"en|He will be able to speak English well.",
+2.01,
+175.78
+],
+[
+"ja|図書館では「話しては いけない」です。",
+2.95,
+178.39
+],
+[
+"ja|「話さなくても よい」では 弱すぎます。",
+2.8,
+181.94
+],
+[
+"ja|「話さなければ ならない」に なります。",
+2.47,
+185.34
+],
+[
+"en|You must not talk here.",
+1.47,
+188.41
+],
+[
+"ja|昔の ことなので can の 過去形です。",
+2.29,
+190.48
+],
+[
+"ja|was が あるので 過去の ことです。",
+1.81,
+193.38
+],
+[
+"ja|「泳いでは いけない」に なります。",
+2.16,
+195.78
+],
+[
+"en|When I was five, I couldn't swim.",
+1.92,
+198.55
+],
+[
+"ja|「行かなくて いいですよ」と 答えます。",
+2.4,
+201.07
+],
+[
+"ja|「行っては いけない」に なります。",
+2.09,
+204.06
+],
+[
+"ja|be動詞の 質問では ありません。",
+2.08,
+206.76
+],
+[
+"en|No, you don't have to.",
+1.51,
+209.44
+],
+[
+"ja|may の 後ろは もとの 形の be です。",
+2.28,
+211.54
+],
+[
+"ja|is を もとの 形に します。",
+1.71,
+214.42
+],
+[
+"ja|may が 先です。",
+1.02,
+216.73
+],
+[
+"en|The story may be true.",
+1.48,
+218.35
+],
+[
+"en|I have to do my homework today.",
+1.93,
+220.43
+],
+[
+"ja|have to の 後ろに do を 置きます。",
+2.01,
+222.97
+],
+[
+"en|She doesn't have to make lunch.",
+1.63,
+225.58
+],
+[
+"ja|「しなくて よい」は don't / doesn't have to です。",
+3.7,
+227.8
+],
+[
+"en|You must not swim here.",
+1.42,
+232.1
+],
+[
+"ja|「あなたは」から 始めます。",
+1.84,
+234.12
+],
+[
+"en|You should read this book.",
+1.44,
+236.56
+],
+[
+"ja|should の 後ろは もとの 形です。",
+2.07,
+238.6
+],
+[
+"en|We had to wait for three hours.",
+1.86,
+241.27
+],
+[
+"ja|had to の 後ろは もとの 形です。",
+2.12,
+243.73
+],
+[
+"en|He was able to answer the question.",
+1.98,
+246.45
+],
+[
+"ja|able の 前に was を 置きます。",
+1.97,
+249.03
+],
+[
+"en|Do I have to take off my shoes?",
+1.96,
+251.6
+],
+[
+"ja|do から 始めます。take off で「ぬぐ」です。",
+3.88,
+254.16
+],
+[
+"en|It may snow tonight.",
+1.37,
+258.64
+],
+[
+"en|He has to go.",
+1.11,
+260.6
+],
+[
+"en|You don't have to come.",
+1.32,
+262.32
+],
+[
+"en|I had to work yesterday.",
+1.63,
+264.24
+],
+[
+"en|You should go to bed early.",
+1.55,
+266.47
+],
+[
+"en|You must not eat here.",
+1.4,
+268.62
+],
+[
+"en|Do I have to go now?",
+1.38,
+270.62
+],
+[
+"en|I could swim when I was five.",
+1.74,
+272.61
+],
+[
+"en|She will be able to speak English.",
+1.8,
+274.95
+],
+[
+"en|You look tired. Are you OK?",
+2.1,
+277.35
+],
+[
+"en|I have a cold, but I have to finish this work.",
+2.83,
+280.05
+],
+[
+"en|You don't have to do it today. You should go home.",
+2.77,
+283.48
+],
+[
+"en|But I must give it to Ms. Green tomorrow.",
+2.98,
+286.85
+],
+[
+"en|I can help you. Let's do it together.",
+2.34,
+290.43
+]
+]

@@ -1,0 +1,477 @@
+[
+[
+"ja|同じ 名詞を 何度も 言わない ために、代わりに 使う ことばが 代名詞です。I や my に 続いて、便利な 代名詞を 学びます。",
+8.6,
+0.0
+],
+[
+"ja|one は、「ペンという 種類の どれか 1つ」です。pen を くり返さずに すみます。2つ以上なら ones です。",
+7.45,
+9.2
+],
+[
+"en|I lost my pen. I need a new one.",
+2.49,
+17.26
+],
+[
+"ja|こちらは、なくした そのペンの ことなので it です。「その もの」なら it、「別の 1つ」なら one です。",
+7.28,
+20.34
+],
+[
+"en|I found my pen. It was under the bed.",
+2.51,
+28.23
+],
+[
+"ja|「いくつかの」は、ふつうの 文では some、疑問の 文では any です。not と any で、「1つも ない」に なります。",
+8.18,
+31.34
+],
+[
+"en|I have some friends in Canada. Do you have any friends there? I don't have any.",
+4.52,
+40.12
+],
+[
+"ja|some や any に、thing を つけると もの、one を つけると 人の ことに なります。",
+5.14,
+45.24
+],
+[
+"en|something, anything, nothing. someone, anyone, no one.",
+3.65,
+50.98
+],
+[
+"ja|この 2つは 同じ 意味です。nothing には「ない」が 入って いるので、not を 重ねません。",
+6.71,
+55.23
+],
+[
+"en|I don't know anything. I know nothing.",
+2.23,
+62.54
+],
+[
+"ja|each は「それぞれ」。1人ずつ 見て いるので、後ろの 名詞も 動詞も、1人の 形です。all は まとめて 見るので、2人以上の 形に なります。",
+10.17,
+65.37
+],
+[
+"en|Each student has a desk. All the students have desks.",
+3.36,
+76.15
+],
+[
+"ja|「〜の うちの」は of で つなぎます。of の 後ろの 代名詞は、us や them の 形です。",
+5.67,
+80.11
+],
+[
+"en|both of us, one of them, some of them, another.",
+2.61,
+86.38
+],
+[
+"en|This bag is small. Show me a big one.",
+2.48,
+89.59
+],
+[
+"en|I want something to eat.",
+1.57,
+92.67
+],
+[
+"en|There is nothing in the box.",
+1.67,
+94.83
+],
+[
+"en|Both of my parents work.",
+1.69,
+97.11
+],
+[
+"en|One of them is my brother.",
+1.82,
+99.39
+],
+[
+"en|Would you like another cup?",
+1.48,
+101.81
+],
+[
+"ja|「帽子という 種類の 1つ」なので one です。",
+2.78,
+103.89
+],
+[
+"ja|it は「その もの」なので that と いっしょに 使えません。",
+3.83,
+107.27
+],
+[
+"ja|1つなので one です。",
+1.37,
+111.7
+],
+[
+"en|Show me that one.",
+1.13,
+113.67
+],
+[
+"ja|「あなたの その 時計」なので it です。",
+2.54,
+115.39
+],
+[
+"ja|どれでも よい 1つでは ありません。",
+2.0,
+118.53
+],
+[
+"ja|時計は 1つです。",
+1.22,
+121.13
+],
+[
+"en|I saw it on the table.",
+1.51,
+122.96
+],
+[
+"ja|疑問の 文なので any です。",
+1.77,
+125.07
+],
+[
+"ja|brothers は 複数です。",
+1.48,
+127.44
+],
+[
+"ja|each の 後ろは 1人の 形です。",
+2.11,
+129.53
+],
+[
+"en|Do you have any brothers?",
+1.39,
+132.24
+],
+[
+"ja|not ＋ anything で「何も 〜ない」です。",
+3.13,
+134.23
+],
+[
+"ja|not と nothing は 重ねません。",
+2.03,
+137.96
+],
+[
+"ja|not の 文では anything です。",
+1.96,
+140.58
+],
+[
+"en|He didn't eat anything yesterday.",
+2.1,
+143.15
+],
+[
+"ja|each は 1人あつかいなので has です。",
+2.31,
+145.84
+],
+[
+"ja|each は 1人あつかいです。",
+1.71,
+148.75
+],
+[
+"ja|「持っている」では ありません。",
+2.04,
+151.06
+],
+[
+"en|Each boy has a ball.",
+1.47,
+153.71
+],
+[
+"ja|「2人とも」は both です。",
+1.84,
+155.77
+],
+[
+"ja|each は「それぞれ」で 1人あつかいです。",
+3.05,
+158.21
+],
+[
+"ja|one では「1人」に なります。",
+2.35,
+161.86
+],
+[
+"en|Both of us are thirteen.",
+1.72,
+164.81
+],
+[
+"ja|is なので 1人です。",
+1.33,
+167.13
+],
+[
+"ja|all なら are に なります。",
+1.49,
+169.06
+],
+[
+"ja|both なら are に なります。",
+1.52,
+171.15
+],
+[
+"en|One of the girls is from Canada.",
+2.0,
+173.27
+],
+[
+"ja|ドアの ところに「だれか」います。",
+2.51,
+175.87
+],
+[
+"ja|ものでは なく 人です。",
+1.37,
+178.99
+],
+[
+"ja|「だれも いない」なら 開ける 必要が ありません。",
+2.98,
+180.95
+],
+[
+"en|There is someone at the door.",
+1.56,
+184.53
+],
+[
+"ja|「わたしの もの」は mine です。",
+2.01,
+186.69
+],
+[
+"ja|my の 後ろには 名詞が 必要です。",
+2.28,
+189.31
+],
+[
+"ja|me は「わたしを」です。",
+2.03,
+192.19
+],
+[
+"en|Mine is blue.",
+1.13,
+194.83
+],
+[
+"ja|「何も 知らないので 教えて」です。",
+2.43,
+196.56
+],
+[
+"ja|not が ないので 使えません。",
+1.8,
+199.59
+],
+[
+"ja|知って いるなら 聞く 必要が ありません。",
+2.3,
+201.99
+],
+[
+"en|I know nothing about it.",
+1.56,
+204.89
+],
+[
+"ja|「もう 1つの」は another です。",
+2.04,
+207.05
+],
+[
+"ja|1つの ときは an が 必要です。",
+2.04,
+209.69
+],
+[
+"ja|「それぞれの」に なります。",
+1.83,
+212.33
+],
+[
+"en|I have another question.",
+1.51,
+214.76
+],
+[
+"ja|each other で「おたがい」です。",
+2.4,
+216.87
+],
+[
+"ja|both other とは 言いません。",
+1.56,
+219.87
+],
+[
+"ja|all other とは 言いません。",
+1.53,
+222.04
+],
+[
+"en|They looked at each other.",
+1.43,
+224.16
+],
+[
+"en|Do you have a small one?",
+1.35,
+226.19
+],
+[
+"ja|one は shirt の 代わりです。",
+1.66,
+228.14
+],
+[
+"en|I didn't buy anything yesterday.",
+1.97,
+230.4
+],
+[
+"ja|not と anything で「何も 〜ない」です。",
+3.13,
+232.98
+],
+[
+"en|Each student has a dictionary.",
+1.79,
+236.7
+],
+[
+"en|Both of them are kind.",
+1.59,
+239.1
+],
+[
+"ja|「2人とも」は both of them です。",
+2.39,
+241.29
+],
+[
+"en|Is there anyone near here?",
+1.65,
+244.27
+],
+[
+"ja|たずねる 文なので anyone です。",
+1.91,
+246.53
+],
+[
+"en|One of my friends lives in Osaka.",
+2.43,
+249.04
+],
+[
+"ja|one が「だれが」なので lives です。",
+2.57,
+252.06
+],
+[
+"en|We helped each other.",
+1.29,
+255.23
+],
+[
+"ja|「おたがい」は each other です。",
+2.14,
+257.12
+],
+[
+"en|I want a new one.",
+1.19,
+259.86
+],
+[
+"en|Do you have any questions?",
+1.49,
+261.65
+],
+[
+"en|I don't know anything.",
+1.29,
+263.74
+],
+[
+"en|Both of us are students.",
+1.64,
+265.63
+],
+[
+"en|Each room has a window.",
+1.5,
+267.87
+],
+[
+"en|One of them is a teacher.",
+1.73,
+269.97
+],
+[
+"en|I want new ones.",
+1.2,
+272.3
+],
+[
+"en|All the students know him.",
+1.54,
+274.11
+],
+[
+"en|Are you looking for something?",
+1.52,
+276.24
+],
+[
+"en|Yes. I'd like a bag. This one is nice, but it's too big.",
+3.72,
+278.36
+],
+[
+"en|How about this one? It is small and light.",
+2.72,
+282.68
+],
+[
+"en|Do you have any other colors?",
+1.59,
+286.01
+],
+[
+"en|Yes. We have a red one and a blue one.",
+2.29,
+288.2
+]
+]

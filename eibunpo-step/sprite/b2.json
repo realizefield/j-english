@@ -1,0 +1,472 @@
+[
+[
+"ja|不規則動詞の 復習です。数が 多く 見えますが、なかまに 分けると、ずっと 少なく なります。",
+6.67,
+0.0
+],
+[
+"ja|1つ目は、真ん中の 音が かわる なかまです。いちばん 数が 多いです。",
+4.79,
+7.27
+],
+[
+"en|come, came. give, gave. write, wrote. take, took.",
+3.13,
+12.66
+],
+[
+"ja|2つ目は、最後が ト の 音に なる なかまです。",
+3.04,
+16.39
+],
+[
+"en|leave, left. send, sent. feel, felt. lose, lost.",
+4.13,
+20.03
+],
+[
+"ja|3つ目は、最後が ド の 音に なる なかまです。ed に 近いので、おぼえやすいです。",
+5.91,
+24.76
+],
+[
+"en|say, said. tell, told. hear, heard. make, made.",
+2.84,
+31.26
+],
+[
+"ja|4つ目は、形が かわらない なかまです。he や she の 文で、s が なければ 過去形だと 分かります。",
+6.81,
+34.7
+],
+[
+"en|put, cut, hit.",
+1.15,
+42.11
+],
+[
+"ja|打ち消す 文と たずねる 文では、もとの 形に もどします。もとの 形が 思い出せないと ここで 止まるので、いつも セットで おぼえましょう。",
+8.57,
+43.86
+],
+[
+"en|She didn't take the bus.",
+1.44,
+53.03
+],
+[
+"ja|質問では もとの 形、答えでは 過去形です。leave と left の 行き来に なれましょう。",
+5.58,
+55.07
+],
+[
+"en|What time did he leave home? He left home at eight.",
+3.05,
+61.25
+],
+[
+"ja|今の 形か 過去形かは、時の ことばで 決めます。every day なら 今の 形。yesterday や last、ago なら 過去形です。",
+8.32,
+64.9
+],
+[
+"en|I get up at six every day. I got up at nine yesterday.",
+3.87,
+73.82
+],
+[
+"en|Many people came to the festival.",
+2.0,
+78.3
+],
+[
+"en|He gave me a present.",
+1.42,
+80.89
+],
+[
+"en|I lost my key this morning.",
+1.72,
+82.91
+],
+[
+"en|She said goodbye.",
+1.22,
+85.23
+],
+[
+"en|I didn't sleep well last night.",
+1.77,
+87.04
+],
+[
+"en|Did you write this letter?",
+1.42,
+89.41
+],
+[
+"ja|take、took と おぼえます。",
+1.96,
+91.43
+],
+[
+"ja|taked という 形は ありません。",
+2.0,
+93.99
+],
+[
+"ja|taken は 中3で 習う 別の 形です。",
+2.59,
+96.59
+],
+[
+"en|I took a picture.",
+1.23,
+99.78
+],
+[
+"ja|write の 過去形は wrote です。",
+1.75,
+101.62
+],
+[
+"ja|writed という 形は ありません。",
+2.0,
+103.97
+],
+[
+"ja|last week が あるので 過去形です。",
+2.17,
+106.57
+],
+[
+"en|He wrote a letter to his grandmother last week.",
+2.56,
+109.33
+],
+[
+"ja|lose の 過去形は lost です。",
+1.88,
+112.49
+],
+[
+"ja|losed という 形は ありません。",
+2.04,
+114.97
+],
+[
+"ja|left は「去った・置いてきた」です。",
+2.96,
+117.61
+],
+[
+"en|I lost my wallet.",
+1.39,
+121.17
+],
+[
+"ja|didn't の 後ろは もとの 形です。",
+2.14,
+123.16
+],
+[
+"ja|came は もとの 形の come に もどします。",
+2.43,
+125.9
+],
+[
+"ja|s は つけません。",
+1.18,
+128.94
+],
+[
+"en|Yuta didn't come to the game.",
+1.76,
+130.71
+],
+[
+"ja|答えが did なので Did です。",
+1.69,
+133.07
+],
+[
+"ja|答えが did なので 過去の 文です。",
+2.03,
+135.36
+],
+[
+"ja|hear が あるので Were は 使いません。",
+2.1,
+137.99
+],
+[
+"en|Did you hear that sound?",
+1.38,
+140.68
+],
+[
+"ja|say の 過去形は said です。",
+1.72,
+142.67
+],
+[
+"ja|答えの 文では 過去形に します。",
+2.04,
+144.98
+],
+[
+"ja|told の 後ろには「だれに」が 必要です。",
+3.22,
+147.63
+],
+[
+"en|She said good luck.",
+1.24,
+151.44
+],
+[
+"ja|every morning なので 今の 形です。",
+2.42,
+153.28
+],
+[
+"ja|毎朝の ことなので 過去形では ありません。",
+2.62,
+156.31
+],
+[
+"ja|He なので s が 必要です。",
+1.84,
+159.52
+],
+[
+"en|My father leaves home at seven every morning.",
+2.7,
+161.97
+],
+[
+"ja|She なのに s が ないので 過去形です。",
+2.33,
+165.27
+],
+[
+"ja|毎日の ことなら reads に なります。",
+2.15,
+168.21
+],
+[
+"ja|今の ことなら is reading です。",
+2.01,
+170.96
+],
+[
+"en|She read the book.",
+1.14,
+173.57
+],
+[
+"ja|have の 過去形は had です。",
+1.64,
+175.31
+],
+[
+"ja|終わった ことなので 過去形です。",
+1.91,
+177.54
+],
+[
+"ja|were では「わたしたち ＝ 時間」に なります。",
+4.19,
+180.05
+],
+[
+"en|We had a good time.",
+1.33,
+184.84
+],
+[
+"ja|「だれが」の ときは、すぐ 過去形です。",
+2.65,
+186.77
+],
+[
+"ja|「だれが」の ときは did を 使いません。",
+2.31,
+190.02
+],
+[
+"en|Who broke the window?",
+1.36,
+192.94
+],
+[
+"ja|tell の 過去形で、後ろに「だれに」が あります。",
+3.85,
+194.9
+],
+[
+"ja|telled という 形は ありません。",
+1.89,
+199.35
+],
+[
+"ja|said の 後ろに すぐ「人」は 置けません。",
+3.12,
+201.84
+],
+[
+"en|I told him about the test yesterday.",
+2.19,
+205.56
+],
+[
+"ja|put は 過去形も put です。",
+1.75,
+208.35
+],
+[
+"ja|sat が 過去形なので、そろえます。",
+2.48,
+210.7
+],
+[
+"ja|putted という 形は ありません。",
+1.98,
+213.78
+],
+[
+"en|He put his bag on the chair and sat down.",
+2.31,
+216.36
+],
+[
+"en|I sent a letter to my grandmother yesterday.",
+2.76,
+219.28
+],
+[
+"ja|「手紙を」、「祖母に」、「昨日」の 順です。",
+3.04,
+222.63
+],
+[
+"en|She left home at seven.",
+1.55,
+226.27
+],
+[
+"ja|leave の 過去形を 使います。",
+1.83,
+228.42
+],
+[
+"en|We didn't hear the story.",
+1.44,
+230.85
+],
+[
+"en|Where did he take the picture?",
+1.66,
+232.89
+],
+[
+"ja|where の 後ろに did he を 続けます。",
+2.36,
+235.15
+],
+[
+"en|My brother got up early this morning.",
+2.01,
+238.11
+],
+[
+"ja|「早く」、「今朝」の 順です。",
+2.29,
+240.72
+],
+[
+"en|Who gave you this watch?",
+1.45,
+243.61
+],
+[
+"ja|「だれが」を 聞くので、did は いりません。",
+2.97,
+245.66
+],
+[
+"en|She didn't say anything.",
+1.45,
+249.23
+],
+[
+"ja|「何も」は anything です。",
+1.98,
+251.28
+],
+[
+"en|He gave me a book.",
+1.28,
+253.86
+],
+[
+"en|I felt very tired.",
+1.47,
+255.74
+],
+[
+"en|I get up at six every day.",
+1.78,
+257.81
+],
+[
+"en|I lost my key yesterday.",
+1.73,
+260.19
+],
+[
+"en|Did she write this letter?",
+1.47,
+262.52
+],
+[
+"en|Tom left home at eight.",
+1.61,
+264.59
+],
+[
+"en|My mother said good night.",
+1.59,
+266.79
+],
+[
+"en|He didn't come to school yesterday.",
+1.91,
+268.98
+],
+[
+"en|I lost my bike key yesterday.",
+2.0,
+271.49
+],
+[
+"en|Oh no! Where did you go?",
+1.68,
+274.09
+],
+[
+"en|I went to the library and then came home.",
+2.57,
+276.37
+],
+[
+"en|Did you tell the police?",
+1.42,
+279.54
+],
+[
+"en|Yes, I did. They found it this morning!",
+2.57,
+281.57
+]
+]

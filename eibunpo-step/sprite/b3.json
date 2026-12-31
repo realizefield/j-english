@@ -1,0 +1,472 @@
+[
+[
+"ja|単元3では、「昨日は 暑かった」「家に いました」のように、「です」の 文を 過去に します。",
+6.77,
+0.0
+],
+[
+"ja|am と is は was に、are は were に かわります。",
+3.13,
+7.37
+],
+[
+"en|It was hot yesterday.",
+1.5,
+11.1
+],
+[
+"ja|過去形は 2つだけです。you と、2人以上なら were。それ以外は was です。",
+5.78,
+13.2
+],
+[
+"en|I was, he was, you were, they were.",
+2.04,
+19.59
+],
+[
+"ja|後ろに 場所が 来ると、「〜に いました」という 意味に なります。",
+3.89,
+22.23
+],
+[
+"en|We were at home last night.",
+1.56,
+26.72
+],
+[
+"ja|打ち消すときは、not を 後ろに 足します。短い 形は wasn't と weren't です。",
+5.31,
+28.88
+],
+[
+"en|I wasn't busy. They weren't at school.",
+2.24,
+34.79
+],
+[
+"ja|たずねるときは、was や were を 前に 出します。you で 聞かれたら、I was で 答えます。",
+5.84,
+37.63
+],
+[
+"en|Were you tired? Yes, I was. No, I wasn't.",
+2.92,
+44.06
+],
+[
+"ja|「どこに いましたか」は Where were you です。答えは I was に 場所を 続けます。",
+5.18,
+47.59
+],
+[
+"en|Where were you yesterday? I was in the library.",
+2.84,
+53.37
+],
+[
+"ja|tired は 様子の ことばで、動詞では ありません。だから didn't では なく wasn't を 使います。",
+6.18,
+56.81
+],
+[
+"ja|上は「いました」の 文なので Were。下は stay という 動詞が あるので Did。文の 中の 動詞を さがしましょう。",
+7.61,
+63.59
+],
+[
+"en|Were you at home? Did you stay home?",
+2.16,
+71.8
+],
+[
+"en|My grandfather was a teacher.",
+1.86,
+74.56
+],
+[
+"en|The questions were easy.",
+1.61,
+77.03
+],
+[
+"en|Emi and I were in the same class last year.",
+2.79,
+79.23
+],
+[
+"en|The movie wasn't interesting.",
+1.77,
+82.63
+],
+[
+"en|Was he late this morning?",
+1.5,
+85.0
+],
+[
+"en|How was your trip?",
+1.3,
+87.09
+],
+[
+"ja|I の 過去は was です。",
+1.4,
+88.99
+],
+[
+"ja|were は you と 2人以上の ときです。",
+2.19,
+90.99
+],
+[
+"ja|last week が あるので 過去形です。",
+2.17,
+93.78
+],
+[
+"en|I was sick last week.",
+1.48,
+96.55
+],
+[
+"ja|2人以上なので were です。",
+1.68,
+98.63
+],
+[
+"ja|was は 1人の ときです。",
+1.48,
+100.91
+],
+[
+"ja|last summer が あるので 過去形です。",
+2.04,
+103.0
+],
+[
+"en|They were in Hokkaido last summer.",
+1.8,
+105.64
+],
+[
+"ja|「です」の 文で 1つなので wasn't です。",
+2.71,
+108.04
+],
+[
+"ja|動詞が ないので didn't は 使えません。",
+2.4,
+111.35
+],
+[
+"ja|テストは 1つなので wasn't です。",
+2.09,
+114.35
+],
+[
+"en|The test wasn't difficult.",
+1.69,
+117.04
+],
+[
+"ja|両親は 2人なので Were です。",
+1.98,
+119.33
+],
+[
+"ja|2人なので Was では ありません。",
+1.92,
+121.91
+],
+[
+"ja|「する」の ことばが ないので Did は 使いません。",
+2.9,
+124.43
+],
+[
+"en|Were your parents at home?",
+1.46,
+127.93
+],
+[
+"ja|Were you には I was で 答えるので wasn't です。",
+2.97,
+129.99
+],
+[
+"ja|I の ときは was の 形です。",
+1.89,
+133.56
+],
+[
+"ja|Did で 聞かれた ときの 答えです。",
+1.95,
+136.04
+],
+[
+"en|No, I wasn't.",
+1.11,
+138.59
+],
+[
+"ja|play が あるので Did です。",
+1.52,
+140.3
+],
+[
+"ja|play が あるので Were は 使いません。",
+2.13,
+142.43
+],
+[
+"ja|play が あるので Was は 使いません。",
+2.11,
+145.15
+],
+[
+"en|Did you play soccer yesterday?",
+1.8,
+147.87
+],
+[
+"ja|hungry は 様子の ことばなので wasn't です。",
+2.71,
+150.27
+],
+[
+"ja|動詞が ないので don't は 使えません。",
+2.27,
+153.58
+],
+[
+"en|I wasn't hungry yesterday.",
+1.72,
+156.45
+],
+[
+"ja|天気は 1つなので was です。",
+1.85,
+158.77
+],
+[
+"ja|weather は 1つの ものです。",
+1.5,
+161.22
+],
+[
+"ja|「する」の ことばが ありません。",
+1.97,
+163.33
+],
+[
+"en|How was the weather in Okinawa yesterday?",
+2.66,
+165.9
+],
+[
+"ja|now が あるので 今の 形です。",
+1.96,
+169.16
+],
+[
+"ja|今の ことなので is です。",
+1.56,
+171.72
+],
+[
+"ja|母は 1人で、今の ことです。",
+2.32,
+173.89
+],
+[
+"en|My mother is at the hospital now.",
+1.99,
+176.81
+],
+[
+"ja|「する」の 文では ありません。",
+1.99,
+179.39
+],
+[
+"en|They were famous singers.",
+1.44,
+181.98
+],
+[
+"ja|前の 文に 合わせて 過去形です。",
+2.04,
+184.02
+],
+[
+"ja|海は 1つなので was です。",
+1.75,
+186.66
+],
+[
+"ja|前の 文が 過去なので そろえます。",
+2.04,
+189.01
+],
+[
+"en|There was no wind, and the sea was quiet.",
+2.55,
+191.66
+],
+[
+"ja|答えが was なので、質問も was です。",
+2.81,
+194.81
+],
+[
+"ja|答えが was なので did では ありません。",
+2.3,
+198.22
+],
+[
+"ja|Who は 1人と 考えます。",
+1.7,
+201.13
+],
+[
+"en|Who was in the kitchen?",
+1.45,
+203.43
+],
+[
+"en|It was very cold yesterday.",
+1.84,
+205.48
+],
+[
+"ja|天気は it から 始めます。",
+1.78,
+207.93
+],
+[
+"en|We were in the same class last year.",
+2.04,
+210.3
+],
+[
+"en|He wasn't at school this morning.",
+1.83,
+212.94
+],
+[
+"ja|「いませんでした」は wasn't です。",
+2.2,
+215.37
+],
+[
+"en|Were you tired last night?",
+1.63,
+218.17
+],
+[
+"ja|たずねる 文なので、were から 始めます。",
+2.72,
+220.4
+],
+[
+"en|How was your new teacher?",
+1.48,
+223.72
+],
+[
+"ja|how の 次は was です。",
+1.45,
+225.81
+],
+[
+"en|The book was not expensive.",
+1.78,
+227.85
+],
+[
+"ja|not は was の 後ろです。",
+1.58,
+230.24
+],
+[
+"en|Where were Tom and Ken?",
+1.38,
+232.42
+],
+[
+"ja|2人なので were です。",
+1.36,
+234.4
+],
+[
+"en|I was busy yesterday.",
+1.59,
+236.36
+],
+[
+"en|They were in the park.",
+1.28,
+238.55
+],
+[
+"en|The movie wasn't long.",
+1.44,
+240.43
+],
+[
+"en|Did you watch TV yesterday?",
+1.96,
+242.47
+],
+[
+"en|I was at home last night.",
+1.56,
+245.03
+],
+[
+"en|It was sunny yesterday.",
+1.49,
+247.19
+],
+[
+"en|Were you tired?",
+1.06,
+249.28
+],
+[
+"en|Was she sick? — No, she wasn't.",
+2.17,
+250.95
+],
+[
+"en|The test wasn't easy.",
+1.55,
+253.72
+],
+[
+"en|You were not at school yesterday. Where were you?",
+2.85,
+255.87
+],
+[
+"en|I was at home. I was sick.",
+1.81,
+259.32
+],
+[
+"en|Are you OK now?",
+1.21,
+261.73
+],
+[
+"en|Yes. I'm fine. How was the math test?",
+2.5,
+263.54
+],
+[
+"en|It wasn't easy!",
+1.17,
+266.63
+]
+]

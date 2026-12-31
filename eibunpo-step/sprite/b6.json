@@ -1,0 +1,472 @@
+[
+[
+"ja|未来を 表す もう 1つの 言い方が will です。can と 同じ なかまなので、使い方は とても かんたんです。",
+6.84,
+0.0
+],
+[
+"ja|will の 後ろは、いつも もとの 形です。is の もとの 形は be なので、will be に なります。",
+6.28,
+7.44
+],
+[
+"en|It will be sunny tomorrow.",
+1.58,
+14.32
+],
+[
+"ja|he や she の ときも、will に s は つきません。後ろの 動詞も もとの 形です。",
+5.39,
+16.5
+],
+[
+"en|He will come.",
+0.96,
+22.49
+],
+[
+"ja|会話では、ほとんど 短い 形を 使います。I will は「アイル」と 言います。",
+5.83,
+24.05
+],
+[
+"en|I'll, you'll, he'll, it'll.",
+1.47,
+30.49
+],
+[
+"ja|打ち消す 形は will not。短くすると won't です。発音は「ウォウント」。たずねるときは Will を 前に 出します。",
+8.03,
+32.55
+],
+[
+"en|She won't come today. Will she come today?",
+2.63,
+41.19
+],
+[
+"ja|答えも will を 使います。はい なら it will、いいえ なら it won't です。",
+4.98,
+44.41
+],
+[
+"en|Will it rain tomorrow? No, it won't.",
+2.39,
+50.0
+],
+[
+"ja|その場で「じゃあ、そうする」と 決めた ときは will です。",
+4.2,
+52.99
+],
+[
+"en|The phone is ringing. OK. I'll answer it.",
+2.86,
+57.79
+],
+[
+"ja|前から 予定して いた ことは、be going to です。迷ったら、「前から」か「今」かを 考えましょう。",
+8.18,
+61.25
+],
+[
+"en|I'm going to meet Ken tonight.",
+1.86,
+70.02
+],
+[
+"en|You will be a good doctor.",
+1.49,
+72.49
+],
+[
+"en|I'll help you.",
+0.97,
+74.58
+],
+[
+"en|They will arrive soon.",
+1.33,
+76.15
+],
+[
+"en|He won't be late.",
+1.23,
+78.08
+],
+[
+"en|Will you be free tomorrow?",
+1.61,
+79.91
+],
+[
+"en|What time will the game start?",
+1.66,
+82.12
+],
+[
+"ja|will の 後ろは もとの 形の be です。",
+2.25,
+84.38
+],
+[
+"ja|is は もとの 形の be に します。",
+2.07,
+87.23
+],
+[
+"ja|will に s は つきません。",
+1.5,
+89.9
+],
+[
+"en|It will be cold tomorrow.",
+1.58,
+92.0
+],
+[
+"ja|will の 後ろは もとの 形です。",
+1.9,
+94.18
+],
+[
+"ja|is を もとの 形に します。",
+1.71,
+96.68
+],
+[
+"ja|ing は つけません。",
+1.65,
+98.98
+],
+[
+"en|My sister will be twenty next month.",
+2.24,
+101.23
+],
+[
+"ja|will not の 短い 形です。",
+1.92,
+104.07
+],
+[
+"ja|この 形は ありません。",
+1.46,
+106.59
+],
+[
+"ja|will の 文に does は 使いません。",
+1.89,
+108.64
+],
+[
+"en|He won't come today.",
+1.43,
+111.13
+],
+[
+"ja|Will には will で 答えます。",
+1.6,
+113.16
+],
+[
+"ja|Do で 聞かれた ときの 答えです。",
+1.94,
+115.36
+],
+[
+"ja|Are で 聞かれた ときの 答えです。",
+1.96,
+117.9
+],
+[
+"en|Yes, they will.",
+1.17,
+120.45
+],
+[
+"ja|後ろに be が あるので Will です。",
+1.89,
+122.22
+],
+[
+"ja|be と is は いっしょに 使えません。",
+2.0,
+124.71
+],
+[
+"ja|be の 文に Does は 使いません。",
+1.87,
+127.31
+],
+[
+"en|Will Emi be at home tomorrow?",
+1.86,
+129.78
+],
+[
+"ja|その場で 決めた ことなので will です。",
+2.07,
+132.23
+],
+[
+"ja|まだ 閉めて いません。",
+1.2,
+134.91
+],
+[
+"ja|毎日の ことでは ありません。",
+1.8,
+136.7
+],
+[
+"en|I'll close the window.",
+1.33,
+139.11
+],
+[
+"ja|前から 決めた 予定なので be going to です。",
+3.03,
+141.03
+],
+[
+"ja|will と going to は いっしょに 使いません。",
+2.54,
+144.66
+],
+[
+"ja|これからの ことです。",
+1.21,
+147.8
+],
+[
+"en|I am going to study abroad next year.",
+2.4,
+149.61
+],
+[
+"ja|yesterday なので 過去形です。",
+1.82,
+152.61
+],
+[
+"ja|終わった ことに will は 使いません。",
+2.02,
+155.03
+],
+[
+"ja|yesterday が あるので 過去形です。",
+2.03,
+157.65
+],
+[
+"en|We had dinner at six yesterday.",
+1.96,
+160.28
+],
+[
+"ja|will で 聞かれたので will で 答えます。",
+2.11,
+162.84
+],
+[
+"ja|明日の ことです。",
+1.12,
+165.56
+],
+[
+"ja|明日の ことで、I に s は つきません。",
+2.68,
+167.27
+],
+[
+"en|I will clean my room.",
+1.43,
+170.56
+],
+[
+"ja|疑問詞の 後ろは will she です。",
+1.93,
+172.58
+],
+[
+"ja|たずねる 文なので will が 先です。",
+2.03,
+175.11
+],
+[
+"ja|もとの 形に します。",
+1.36,
+177.74
+],
+[
+"en|When will she come back to Japan?",
+1.98,
+179.71
+],
+[
+"ja|「もう おくれません」という 約束です。",
+2.55,
+182.29
+],
+[
+"ja|後ろが be なので won't です。",
+1.96,
+185.44
+],
+[
+"en|I won't be late again.",
+1.44,
+188.0
+],
+[
+"ja|will で 聞かれたので will です。",
+1.65,
+190.05
+],
+[
+"ja|Who will なので will で 答えます。",
+1.93,
+192.3
+],
+[
+"ja|be動詞の 質問では ありません。",
+2.08,
+194.83
+],
+[
+"en|I will.",
+0.78,
+197.51
+],
+[
+"en|It will be cloudy tomorrow.",
+1.61,
+198.89
+],
+[
+"ja|天気は it から 始めます。",
+1.78,
+201.1
+],
+[
+"en|I'll carry your bag.",
+1.27,
+203.48
+],
+[
+"ja|I'll の 後ろは もとの 形です。",
+2.02,
+205.34
+],
+[
+"en|They won't help with the work.",
+1.63,
+207.97
+],
+[
+"ja|help with で「〜を 手伝う」です。",
+2.52,
+210.19
+],
+[
+"en|Will you be at home next Sunday?",
+1.72,
+213.31
+],
+[
+"ja|will you be の 順です。",
+1.45,
+215.63
+],
+[
+"en|What time will the bus arrive here?",
+1.92,
+217.67
+],
+[
+"ja|what time の 後ろに will を 置きます。",
+2.25,
+220.19
+],
+[
+"en|He will win the next game.",
+1.49,
+223.04
+],
+[
+"ja|next は game の 前です。",
+1.77,
+225.13
+],
+[
+"en|I won't forget your kindness.",
+1.67,
+227.49
+],
+[
+"ja|won't の 後ろは もとの 形です。",
+2.14,
+229.76
+],
+[
+"en|She won't come.",
+1.01,
+232.5
+],
+[
+"en|Will they be late?",
+1.26,
+234.12
+],
+[
+"en|He will be a good teacher.",
+1.45,
+235.98
+],
+[
+"en|I will call you tonight.",
+1.44,
+238.03
+],
+[
+"en|Will it rain tomorrow?",
+1.37,
+240.07
+],
+[
+"en|I am going to see my grandmother tomorrow.",
+2.61,
+242.04
+],
+[
+"en|The train will arrive soon.",
+1.63,
+245.25
+],
+[
+"en|Will it be sunny tomorrow?",
+1.62,
+247.47
+],
+[
+"en|No, it won't. It will rain all day.",
+2.41,
+249.69
+],
+[
+"en|Oh no. We're going to have a picnic tomorrow.",
+2.69,
+252.71
+],
+[
+"en|Don't worry. We'll have lunch at my house.",
+2.33,
+256.0
+],
+[
+"en|Great! I'll bring some sandwiches.",
+2.09,
+258.92
+]
+]

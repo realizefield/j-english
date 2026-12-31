@@ -1,0 +1,472 @@
+[
+[
+"ja|単元22では、昨日や 先週など、もう 終わった ことを 言う 文を 学びます。過去形と いいます。",
+6.79,
+0.0
+],
+[
+"ja|動詞の 後ろに ed を つけると、「〜した」という 意味に なります。",
+4.44,
+7.39
+],
+[
+"en|I played tennis yesterday.",
+1.68,
+12.44
+],
+[
+"ja|うれしい ことに、過去形は、he でも they でも 同じ 形です。s を つけるか 考えなくて かまいません。",
+6.89,
+14.72
+],
+[
+"en|He played tennis. They played tennis.",
+2.37,
+22.21
+],
+[
+"ja|yesterday、last、ago が あったら、過去形の 合図です。文の 最後に 置きます。",
+6.08,
+25.18
+],
+[
+"en|yesterday, last night, last week, three days ago.",
+3.17,
+31.86
+],
+[
+"ja|e で 終わる ことばは d だけ。study は y を i に かえて ed。stop は 最後の 文字を 重ねて ed を つけます。",
+7.77,
+35.63
+],
+[
+"en|liked, studied, stopped.",
+1.61,
+44.0
+],
+[
+"ja|打ち消すときは、do の 過去形 did を 使って、didn't と 言います。動詞は もとの 形に もどります。",
+6.61,
+46.21
+],
+[
+"en|I didn't play tennis.",
+1.39,
+53.42
+],
+[
+"ja|didn't が もう 過去形なので、動詞に ed は つけません。does の ときの s と、同じ 考え方です。",
+7.08,
+55.42
+],
+[
+"ja|たずねるときは、Did を 前に 置きます。答えも did を 使います。",
+4.28,
+63.1
+],
+[
+"en|Did you play tennis? Yes, I did. No, I didn't.",
+3.28,
+67.98
+],
+[
+"ja|「何を」と 聞くときは、What did you です。答える 文では、また ed を つけます。",
+5.95,
+71.86
+],
+[
+"en|What did you cook last night? I cooked curry.",
+2.68,
+78.41
+],
+[
+"en|We visited Nara last month.",
+1.86,
+81.69
+],
+[
+"en|She used this computer.",
+1.51,
+84.15
+],
+[
+"en|My father washed the car two days ago.",
+2.26,
+86.25
+],
+[
+"en|I didn't watch TV yesterday.",
+2.02,
+89.12
+],
+[
+"en|Did he call you?",
+1.1,
+91.74
+],
+[
+"en|When did you arrive?",
+1.29,
+93.43
+],
+[
+"ja|昨日の ことなので ed を つけます。",
+2.25,
+95.33
+],
+[
+"ja|yesterday が あるので 過去形に します。",
+2.28,
+98.17
+],
+[
+"ja|I に s は つけません。",
+1.5,
+101.05
+],
+[
+"en|I visited my grandmother yesterday.",
+2.27,
+103.15
+],
+[
+"ja|過去形は he でも 同じ 形です。",
+2.2,
+106.02
+],
+[
+"ja|last night が あるので 過去形に します。",
+2.33,
+108.82
+],
+[
+"ja|last night が あるので ed を つけます。",
+2.47,
+111.75
+],
+[
+"en|He cooked dinner last night.",
+1.61,
+114.82
+],
+[
+"ja|y を i に かえて ed です。",
+1.93,
+117.03
+],
+[
+"ja|y を i に かえます。",
+1.43,
+119.56
+],
+[
+"ja|i が ぬけています。",
+1.24,
+121.59
+],
+[
+"en|I studied math.",
+1.21,
+123.43
+],
+[
+"ja|p を 重ねて ed です。",
+1.64,
+125.24
+],
+[
+"ja|p を 重ねます。",
+1.13,
+127.49
+],
+[
+"ja|ied に するのは y で 終わる ことばです。",
+2.72,
+129.22
+],
+[
+"en|The bus stopped.",
+1.07,
+132.54
+],
+[
+"ja|didn't の 後ろは もとの 形です。",
+2.14,
+134.21
+],
+[
+"ja|過去の しるしは 1回だけです。",
+2.28,
+136.95
+],
+[
+"ja|もとの 形に もどします。",
+1.58,
+139.83
+],
+[
+"en|She didn't study English yesterday.",
+2.05,
+142.01
+],
+[
+"ja|last Sunday が あるので Did です。",
+2.03,
+144.66
+],
+[
+"ja|過去の ことなので did に します。",
+1.81,
+147.29
+],
+[
+"ja|clean が あるので be動詞は 使いません。",
+2.56,
+149.7
+],
+[
+"en|Did you clean your room last Sunday?",
+1.81,
+152.86
+],
+[
+"ja|Did には did で 答えます。",
+1.62,
+155.27
+],
+[
+"ja|Does で 聞かれた ときの 答えです。",
+1.93,
+157.49
+],
+[
+"ja|短く he did と 答えます。",
+1.84,
+160.02
+],
+[
+"en|Yes, he did.",
+1.16,
+162.47
+],
+[
+"ja|every day は ふだんの ことです。",
+1.78,
+164.22
+],
+[
+"ja|終わった ことでは ありません。",
+1.64,
+166.6
+],
+[
+"ja|am と practice を いっしょに 使って います。",
+2.5,
+168.85
+],
+[
+"en|I practice music every day.",
+1.9,
+171.94
+],
+[
+"ja|did you の 後ろに「する」の do が あります。",
+3.27,
+174.45
+],
+[
+"ja|did を 前に 出し、動詞は もとの 形です。",
+2.93,
+178.31
+],
+[
+"ja|「する」の do が ぬけています。",
+2.02,
+181.84
+],
+[
+"en|What did you do yesterday?",
+1.51,
+184.46
+],
+[
+"ja|先週の ことなので 過去形です。",
+2.07,
+186.57
+],
+[
+"ja|last week が あるので 過去形に します。",
+2.41,
+189.24
+],
+[
+"ja|be動詞が ないので ing は 使えません。",
+2.84,
+192.25
+],
+[
+"en|It rained a lot last week.",
+1.74,
+195.7
+],
+[
+"ja|now なので 進行形です。",
+1.76,
+198.03
+],
+[
+"ja|今の ことなので 過去形は 使いません。",
+2.34,
+200.4
+],
+[
+"ja|don't の 後ろに ed は つけません。",
+2.26,
+203.34
+],
+[
+"en|We aren't watching TV now.",
+1.83,
+206.2
+],
+[
+"ja|ago が あるので 過去形です。",
+1.77,
+208.63
+],
+[
+"ja|ago が あるので 過去形に します。",
+2.03,
+211.0
+],
+[
+"en|I lived in Kyoto three years ago.",
+2.15,
+213.63
+],
+[
+"en|I practiced the guitar yesterday.",
+2.08,
+216.38
+],
+[
+"ja|「昨日」は 最後です。",
+1.66,
+219.07
+],
+[
+"en|She watched TV last night.",
+1.92,
+221.32
+],
+[
+"ja|「昨夜」は last night です。",
+2.05,
+223.84
+],
+[
+"en|We didn't play soccer last week.",
+1.88,
+226.49
+],
+[
+"en|Did you clean your room?",
+1.38,
+228.96
+],
+[
+"ja|たずねる 文なので、did から 始めます。",
+2.71,
+230.95
+],
+[
+"en|When did he arrive in Japan?",
+1.75,
+234.26
+],
+[
+"ja|when の 後ろに did he を 続けます。",
+2.33,
+236.61
+],
+[
+"en|My mother baked a cake two days ago.",
+2.12,
+239.54
+],
+[
+"ja|「2日前に」は two days ago です。",
+2.63,
+242.26
+],
+[
+"en|What did you study yesterday?",
+1.7,
+245.49
+],
+[
+"ja|what の 後ろに did you を 続けます。",
+2.3,
+247.79
+],
+[
+"en|He used this book.",
+1.29,
+250.69
+],
+[
+"en|I didn't study last night.",
+1.59,
+252.58
+],
+[
+"en|Did she help you?",
+1.18,
+254.78
+],
+[
+"en|I cooked yesterday.",
+1.33,
+256.56
+],
+[
+"en|He didn't watch TV.",
+1.54,
+258.49
+],
+[
+"en|Did you study English yesterday?",
+1.94,
+260.63
+],
+[
+"en|We visited Kyoto last week.",
+1.9,
+263.17
+],
+[
+"en|Did you enjoy the weekend?",
+1.65,
+265.67
+],
+[
+"en|Yes, I did. I visited my uncle in Nagoya.",
+3.32,
+267.91
+],
+[
+"en|What did you do there?",
+1.24,
+271.83
+],
+[
+"en|We cooked dinner and played games.",
+2.0,
+273.67
+],
+[
+"en|I didn't play. I studied for the test!",
+2.41,
+276.27
+]
+]

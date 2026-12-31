@@ -1,0 +1,467 @@
+[
+[
+"ja|相手に「〜しなさい」と 言う 文です。目の 前の 相手に 言うので、You を 言いません。",
+6.11,
+0.0
+],
+[
+"ja|You を 取るだけです。動詞は、いつも もとの 形です。",
+3.72,
+6.71
+],
+[
+"en|Open the door.",
+1.17,
+11.03
+],
+[
+"ja|be動詞の 文なら、もとの 形の Be で 始めます。kind や quiet は 動詞では ないので、Be が 必要です。",
+7.61,
+12.8
+],
+[
+"en|Be quiet.",
+0.92,
+21.0
+],
+[
+"ja|please を つけると、「〜して ください」に なります。後ろに 置くときは、前に コンマを つけます。",
+6.52,
+22.52
+],
+[
+"en|Please sit here. Sit here, please.",
+2.32,
+29.64
+],
+[
+"ja|「〜するな」は Don't を 前に 置きます。be動詞の 文でも Don't be です。",
+4.76,
+32.56
+],
+[
+"en|Don't run here. Don't be late.",
+1.85,
+37.92
+],
+[
+"ja|late や shy、afraid は 様子の ことばです。Don't の 後ろに be を わすれないように しましょう。",
+6.0,
+40.37
+],
+[
+"ja|「〜しましょう」と さそうときは Let's です。答えは Yes, let's. か、No, let's not. です。",
+8.11,
+46.97
+],
+[
+"en|Let's have lunch. Yes, let's. No, let's not.",
+3.1,
+55.68
+],
+[
+"ja|道案内や 料理の 説明でも、命令文を 使います。えらそうな 感じには なりません。",
+6.11,
+59.37
+],
+[
+"en|Go straight. Turn left at the bank. Take the next bus.",
+3.58,
+66.08
+],
+[
+"en|Wash your hands.",
+1.16,
+70.26
+],
+[
+"en|Be careful.",
+0.94,
+72.02
+],
+[
+"en|Please call me later.",
+1.28,
+73.57
+],
+[
+"en|Don't open this box.",
+1.52,
+75.45
+],
+[
+"en|Don't be afraid.",
+1.16,
+77.57
+],
+[
+"en|Let's take a break.",
+1.31,
+79.33
+],
+[
+"ja|もとの 形で 始めます。",
+1.59,
+81.23
+],
+[
+"ja|s は つけません。",
+1.18,
+83.42
+],
+[
+"ja|命令文では You を 言いません。",
+2.04,
+85.2
+],
+[
+"en|Speak English.",
+1.12,
+87.84
+],
+[
+"ja|kind は 様子の ことばなので Be です。",
+2.41,
+89.55
+],
+[
+"ja|kind は 動詞では ありません。",
+1.89,
+92.56
+],
+[
+"ja|もとの 形の Be に します。",
+1.7,
+95.05
+],
+[
+"en|Be kind to old people.",
+1.56,
+97.35
+],
+[
+"ja|「泳ぐな」は Don't です。",
+1.84,
+99.51
+],
+[
+"ja|相手は you なので Don't です。",
+1.81,
+101.94
+],
+[
+"ja|swim が あるので Don't です。",
+1.74,
+104.36
+],
+[
+"en|Don't swim in this river.",
+1.56,
+106.7
+],
+[
+"ja|worry は 動詞なので そのままです。",
+2.11,
+108.87
+],
+[
+"ja|worry は 動詞なので be は いりません。",
+2.6,
+111.58
+],
+[
+"ja|Don't が 必要です。",
+1.31,
+114.78
+],
+[
+"en|Don't worry.",
+0.94,
+116.69
+],
+[
+"ja|Let's の 後ろは もとの 形です。",
+2.05,
+118.23
+],
+[
+"ja|ing は つけません。",
+1.65,
+120.87
+],
+[
+"en|Let's go to the beach.",
+1.41,
+123.12
+],
+[
+"ja|Let's には let's で 答えます。",
+1.81,
+125.13
+],
+[
+"ja|Do の 質問では ありません。",
+1.81,
+127.55
+],
+[
+"ja|「あなたが 歌って」に なります。",
+2.09,
+129.95
+],
+[
+"en|Yes, let's.",
+1.04,
+132.65
+],
+[
+"ja|命令文では なく たずねる 文です。",
+2.26,
+134.28
+],
+[
+"ja|your sister は 1人なので Does です。",
+2.03,
+137.14
+],
+[
+"ja|cook が あるので Does です。",
+1.53,
+139.77
+],
+[
+"en|Does your sister cook every day?",
+1.96,
+141.9
+],
+[
+"ja|Please ＋ Be 〜 です。",
+1.19,
+144.46
+],
+[
+"ja|be が ぬけています。",
+1.21,
+146.25
+],
+[
+"ja|quiet は 動詞では ありません。",
+2.06,
+148.06
+],
+[
+"en|Please be quiet in the classroom.",
+1.92,
+150.73
+],
+[
+"ja|「さわるな」という 意味です。",
+1.83,
+153.25
+],
+[
+"ja|反対の 意味です。",
+1.2,
+155.68
+],
+[
+"ja|「さわらなくて よい」に なります。",
+2.19,
+157.48
+],
+[
+"en|Don't touch this.",
+1.13,
+160.28
+],
+[
+"ja|道案内は もとの 形で 始めます。",
+2.43,
+162.0
+],
+[
+"ja|もとの 形に します。",
+1.36,
+165.03
+],
+[
+"ja|You も ing も いりません。",
+1.92,
+167.0
+],
+[
+"en|Turn right at the second corner.",
+1.82,
+169.51
+],
+[
+"ja|Ken と よびかけた 後の 命令文です。",
+2.4,
+171.94
+],
+[
+"ja|Ken は よびかけなので s は つきません。",
+2.36,
+174.93
+],
+[
+"ja|今 しなさい、と 言っています。",
+2.02,
+177.89
+],
+[
+"en|Ken, do your homework now.",
+1.81,
+180.5
+],
+[
+"ja|「いっしょに おどりましょう」です。",
+1.98,
+182.92
+],
+[
+"ja|「おどって ください」に なります。",
+2.04,
+185.5
+],
+[
+"ja|「おどりなさい」に なります。",
+1.8,
+188.14
+],
+[
+"en|Let's dance.",
+1.03,
+190.54
+],
+[
+"en|Take this medicine every day.",
+1.96,
+192.17
+],
+[
+"ja|薬を「飲む」は take です。",
+2.29,
+194.73
+],
+[
+"en|Be kind to animals.",
+1.51,
+197.62
+],
+[
+"ja|kind は 様子なので be で 始めます。",
+2.43,
+199.74
+],
+[
+"en|Please don't take pictures in this room.",
+2.27,
+202.77
+],
+[
+"ja|please の 後ろに don't を 置きます。",
+2.1,
+205.64
+],
+[
+"en|Don't be late for school.",
+1.45,
+208.34
+],
+[
+"ja|don't の 後ろに be が 必要です。",
+2.09,
+210.39
+],
+[
+"en|Let's go fishing next Saturday.",
+1.97,
+213.08
+],
+[
+"ja|let's の 後ろは もとの 形です。",
+2.05,
+215.64
+],
+[
+"en|Go straight and turn left at the bank.",
+2.34,
+218.29
+],
+[
+"ja|and で 2つの 命令文を つなぎます。",
+2.51,
+221.24
+],
+[
+"en|Don't give up and try again.",
+1.7,
+224.34
+],
+[
+"ja|give up で「あきらめる」です。",
+2.48,
+226.64
+],
+[
+"en|Close the window.",
+1.18,
+229.73
+],
+[
+"en|Don't eat here.",
+1.09,
+231.5
+],
+[
+"en|Let's play soccer.",
+1.37,
+233.19
+],
+[
+"en|Please wash your hands.",
+1.44,
+235.16
+],
+[
+"en|Don't be late.",
+1.09,
+237.19
+],
+[
+"en|Let's go to the library.",
+1.57,
+238.89
+],
+[
+"en|Turn right at the next corner.",
+1.69,
+241.06
+],
+[
+"en|Excuse me. How can I get to the museum?",
+2.69,
+243.35
+],
+[
+"en|Go straight and turn right at the second corner.",
+2.73,
+246.64
+],
+[
+"en|Turn right at the second corner. OK.",
+2.73,
+249.97
+],
+[
+"en|You'll see it on your left. Don't worry. It's easy to find.",
+3.72,
+253.3
+],
+[
+"en|Thank you. You are very kind.",
+1.9,
+257.62
+]
+]

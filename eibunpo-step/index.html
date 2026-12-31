@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>英文法ステップ</title>
-<meta name="claude:search" content="中学英文法の学習ページ。音声つきの説明スライド、色分けした例文、確認問題、単語の並べかえ、書く練習、会話、赤シートで隠せるまとめで1単元を学ぶ。I am / You are、否定と疑問、一般動詞の3単元。">
+<meta name="claude:search" content="中学英文法の学習ページ。音声つきの説明スライド、色分けした例文、確認問題、単語の並べかえ、書く練習、会話、まとめテストで中学英語の文法を1単元ずつ学ぶ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -48,11 +48,15 @@ main{padding:18px 16px 120px}
 .pop .jp{text-align:center;color:var(--sub)}
 .pop .big{text-align:center;font-size:clamp(30px,8vw,46px);font-weight:700;color:var(--main)}
 .pop .bad{position:relative;opacity:.8}.pop .bad::after{content:"✕";position:absolute;inset:-14px 0;display:grid;place-items:center;color:var(--ng);font-size:80px;font-weight:700;pointer-events:none}
-.tbl{display:grid;gap:8px;justify-content:center}
-.tbl div{display:grid;grid-template-columns:minmax(0,12em) 2em 4em;align-items:center;font-size:clamp(18px,4.5vw,24px);font-family:system-ui,sans-serif}
-.tbl span:first-child{text-align:right;font-weight:700;color:var(--s)}.tbl span:nth-child(2){text-align:center;color:var(--sub)}
-.tbl b{background:var(--b);color:#fff;border-radius:8px;text-align:center;padding:2px 0;transition:transform .2s}
-.tbl b.lit{transform:scale(1.2);box-shadow:0 0 0 4px #ffd43b}
+.tbl{display:grid;gap:8px 0;justify-content:center;align-items:center;grid-template-columns:fit-content(48%) 1.8em minmax(4em,auto);font-size:clamp(14px,4.4vw,24px);font-family:system-ui,sans-serif}
+.tbl div{display:contents}
+.tbl span:first-child{word-break:keep-all;overflow-wrap:break-word;text-align:right;font-weight:700;color:var(--s)}.tbl span:nth-child(2){text-align:center;color:var(--sub)}
+.tbl b{background:var(--b);color:#fff;border-radius:8px;text-align:center;padding:3px 10px;line-height:1.35;overflow-wrap:break-word;min-width:0;transition:transform .2s}
+.tbl b.lit{transform:scale(1.05);box-shadow:0 0 0 4px #ffd43b}
+.tb3{border-collapse:separate;border-spacing:4px;margin:0 auto;font-size:clamp(11.5px,3.7vw,20px);line-height:1.35;word-break:keep-all;font-family:system-ui,sans-serif}
+.tb3 td{padding:6px clamp(3px,1.5vw,8px);border-radius:8px;text-align:center;transition:box-shadow .2s}
+.tb3 .th{color:var(--sub);font-weight:700;font-size:.9em}.tb3 .ja{color:var(--s);font-weight:700}.tb3 .en{background:var(--b);color:#fff;font-weight:700}
+.tb3 .lit{box-shadow:0 0 0 4px #ffd43b}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .three>div{border-radius:12px;padding:10px 6px;text-align:center;color:#fff;transition:transform .2s}
 .three>div.lit{transform:scale(1.06);box-shadow:0 0 0 4px #ffd43b}
@@ -200,7 +204,7 @@ nav button{padding:10px 4px}nav i{font-style:normal}@media(max-width:560px){nav 
 .lnk{border:0;background:none;color:var(--main);font-weight:700;text-decoration:underline;padding:8px 4px;min-height:44px}
 .win{width:100%;border:2px solid var(--main);background:var(--bg);color:inherit;border-radius:12px;padding:10px 14px;font:20px/1.4 system-ui,sans-serif}.dr .en{font:700 20px/1.6 system-ui,sans-serif;margin:6px 0 10px}
 .gap{display:inline-block;min-width:2.6em;border-bottom:3px solid var(--main)}.dr .fb:empty{display:none}.dr .fb{border-radius:10px;padding:10px 12px;margin-top:12px;border:2px solid var(--ok)}.dr .fb.ng{border-color:var(--ng)}.dr .fb .e{font:700 20px/1.5 system-ui,sans-serif}
-.acts{flex-wrap:wrap}
+.acts{flex-wrap:wrap}.tcard{border-style:dashed;border-color:var(--main)}.res .ucard{text-align:left}
 </style>
 </head>
 <body>
@@ -213,22 +217,26 @@ nav button{padding:10px 4px}nav i{font-style:normal}@media(max-width:560px){nav 
 <div class="sheet" id="sheet"></div><div class="wpop" id="wpop"></div>
 <footer class="wrap">音声：VOICEVOX:四国めたん ／ 英語音声：Kokoro（af_heart）</footer>
 <script src="units.js"></script>
+<script src="units/1a.js"></script><script src="units/1b.js"></script><script src="units/1c.js"></script><script src="units/1d.js"></script><script src="units/2a.js"></script><script src="units/2b.js"></script><script src="units/2c.js"></script><script src="units/2d.js"></script><script src="units/2e.js"></script><script src="units/3a.js"></script><script src="units/3b.js"></script><script src="units/3c.js"></script><script src="units/3d.js"></script><script src="units/3e.js"></script><script src="units/9words.js"></script><!--units-->
 <script src="audio.js"></script>
 <script>
-const DATA={units:UNITS,dict:{},parts:[...new Set(UNITS.map(u=>u.part))]};
-{ // 音声の 場所を つなぐ（audio.js は tools/gen-audio.py が 作る）
-  const A=(v,t)=>AUDIO[v+'|'+t]||null;
-  for(const w in WORDS)DATA.dict[w]={w:{i:'I',tv:'TV',japan:'Japan',canada:'Canada',china:'China',sundays:'Sundays'}[w]||w,t:WORDS[w],c:A('en',w)};
-  DATA.good=A('ja','よくできました！');DATA.score=['とても良いです。','良いです。','あと少し。もう一度、言ってみましょう。'].map(t=>A('ja',t));
-  for(const u of UNITS){u.key=u.id;u.talk.forEach(k=>k.say.forEach(x=>x.c=A(x.v,x.t)));u.ex.forEach(e=>e.c=A('en',e.en));
-    u.quiz.forEach(q=>{q.wc=q.why.map(w=>A('ja',w));q.c_en=A('en',q.en)});u.drill.forEach(d=>{d.c=A('en',d.en);d.hc=A('ja',d.hint)});
+const PLACE=new Set('japan canada china brazil australia america sundays saturdays london france india africa italy korea spain germany mr ms'.split(' '));
+const GN={s:1,b:2,c:3},DATA={dict:{}};
+{ // 学年・番号順に ならべ、音声の 場所を つなぐ（audio.js は tools/build-audio.js が 作る）
+  UNITS.forEach(u=>{u.key=u.id;u.gr=GN[u.id[0]];u.no=+u.id.slice(1)});DATA.units=UNITS.sort((a,b)=>a.gr-b.gr||a.no-b.no);
+  const f=c=>c?[c[0]+'.mp3',c[1],c[2]]:null,W=(v,t)=>f(WORDAUDIO[v+'|'+t]);
+  for(const w in WORDS){const cap=/^(i|tv|english|japanese|chinese|french|american)$/.test(w)||/曜日$|\(名\)\d+月$/.test(WORDS[w])||PLACE.has(w);DATA.dict[w]={w:w==='tv'?'TV':cap?w[0].toUpperCase()+w.slice(1):w,t:WORDS[w],c:W('en',w)}}
+  DATA.good=W('ja','よくできました！');DATA.score=['とても良いです。','良いです。','あと少し。もう一度、言ってみましょう。'].map(t=>W('ja',t));
+  for(const u of UNITS){const a=AUDIO[u.id],m={};if(a)clipsOf(u).forEach((k,i)=>m[k]=[u.id+'.mp3',a[i*2],a[i*2+1]]);const A=(v,t)=>m[v+'|'+t]||null;
+    u.talk.forEach(k=>k.say.forEach(x=>x.c=A(x.v,x.t)));u.ex.forEach(e=>e.c=A('en',e.en));
+    u.quiz.forEach(q=>{q.u=u;q.wc=q.why.map(w=>A('ja',w));q.c_en=A('en',q.en)});u.drill.forEach(d=>{d.c=A('en',d.en);d.hc=A('ja',d.hint)});
     u.write.forEach(d=>{d.c=A('en',full(d))});u.dlg.lines.forEach(l=>l[3]=A('en',l[1]))}}
-function full(d){if(d.t==='W')return d.a[0];if(d.t==='S')return '';const w=d.a[0].split(' ');let k=0;return d.q.replace(/ ―「.*?」/g,'').replace(/＿/g,()=>w[k++])}
+function full(d){return fullOf(d)}
 {
 const $=s=>document.querySelector(s),core=a=>a.filter(x=>!x.more),more=a=>a.filter(x=>x.more);
 const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const LBL={s:'だれが',v:'する',o:'何を',b:'be動詞',n:'何',a:'どんな',p:'どこ',t:'否定',d:'do',m:'助動詞',q:'疑問詞',k:'くわしく',c:'接続詞',h:'have / has',y:'だれによって',f:'だれにとって',r:'だれに',w:'いつ',z:'文',j:'',x:''};
+const LBL={s:'だれが',v:'する',o:'何を',b:'be動詞',n:'何',a:'どんな',p:'どこ',t:'否定',d:'お手伝い',m:'助動詞',q:'疑問詞',k:'くわしく',c:'接続詞',h:'have / has',y:'だれによって',f:'だれにとって',r:'だれに',w:'いつ',z:'文',j:'',x:''};
 const TABS=['説明','例文','確認','実践','書く','会話','まとめ'];
 const MIC='<svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>';
 const SPK='<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
@@ -260,7 +268,9 @@ function popHTML(p){let h='';
   if(p.ng)h+=`<div class="ngs">✕ <s>${esc(p.ng)}</s></div>`;
   if(p.rows)h+=p.rows.map(r=>`<div class="${p.bad?'bad':''}">${blocks(r)}</div>`).join('');
   if(p.morph)h+=`<div class="morph" data-a="${esc(p.morph[0])}" data-b="${esc(p.morph[1])}"><div class="row"></div><button class="btn mre">もう一度 動かす</button></div>`;
-  if(p.table)h+='<div class="tbl">'+p.table.map(r=>`<div><span>${esc(r[0])}</span><span>→</span><b data-say="${esc(r[1])}">${esc(r[1])}</b></div>`).join('')+'</div>';
+  if(p.table&&p.table[0].length>2){const hd=!p.table[0][0]||p.table[0][0]==='もとの 形';const td=(c,j,i)=>{const en=/^[A-Za-z]/.test(c)&&!/[ぁ-んァ-ヶ一-龥]/.test(c)&&!(hd&&!i);return `<td class="${hd&&!i?'th':en?'en':'ja'}"${en?` data-say="${esc(c)}"`:''}>${esc(c)}</td>`};
+    h+='<table class="tb3">'+p.table.map((r,i)=>'<tr>'+r.map((c,j)=>td(c,j,i)).join('')+'</tr>').join('')+'</table>'}
+  else if(p.table)h+='<div class="tbl">'+p.table.map(r=>`<div><span>${esc(r[0])}</span><span>→</span><b data-say="${esc(r[1])}">${esc(r[1])}</b></div>`).join('')+'</div>';
   if(p.kinds)h+='<div class="three">'+[['何','var(--n)','a student<br>my friend'],['どんな','var(--a)','cute<br>13 years old'],['どこ','var(--p)','in Tokyo<br>at school']].map(k=>`<div style="background:${k[1]}"><h3>${k[0]}</h3><p>${k[2]}</p></div>`).join('')+'</div>';
   if(p.prep)h+='<div class="three">'+[['in','中','in Tokyo<br>in the kitchen'],['at','地点','at school<br>at home'],['from','出身','from<br>Australia']].map(k=>`<div style="background:var(--p)" data-say="${k[0]}">${ICON[k[0]]}<h3>${k[0]}＝${k[1]}</h3><p>${k[2]}</p></div>`).join('')+'</div>';
   if(p.jp)h+=`<div class="jp">${esc(p.jp)}</div>`;
@@ -339,7 +349,7 @@ function sheet(ok,title,text,en,next){const s=$('#sheet');if(ok)petals();
   s.classList.add('on');return s}
 function closeSheet(){$('#sheet').classList.remove('on');stop()}
 function vQuiz(list,mode){closeSheet();score=0;let done=0;const all=!list;list=list||core(U.quiz);const wrong=[];
-  const N=U.segs.length,hd=g=>g>N?'まぜて とく（どの 形を 使うか、自分で 決めよう）':g+' '+U.segs[g-1];let g0=0;
+  const N=U?U.segs.length:0,hd=g=>g>N?'まぜて とく（どの 形を 使うか、自分で 決めよう）':g+' '+U.segs[g-1];let g0=0;
   $('#main').innerHTML=`<p style="color:var(--sub);margin-top:0">${mode||''}${list.length}問 あります。答えを えらぶと、すぐに 解説が 出ます。</p>`+list.map((q,n)=>{let h='';if(all&&q.g!==g0){g0=q.g;h=`<h2 class="sech">${esc(hd(q.g))}</h2>`}
     return h+`<div class="qb" data-n="${n}"><div class="qno">確認 ${n+1} / ${list.length}</div><div class="qq">${esc(q.q)}</div>`+mix(q.c.map((c,i)=>i)).map(i=>`<button class="ch" data-i="${i}">${esc(q.c[i])}</button>`).join('')+`<div class="qr"></div></div>`}).join('')+`<div id="qres"></div>`;
   document.querySelectorAll('.qb').forEach(box=>{const q=list[+box.dataset.n];
@@ -347,16 +357,17 @@ function vQuiz(list,mode){closeSheet();score=0;let done=0;const all=!list;list=l
       box.querySelectorAll('.ch').forEach(x=>x.disabled=true);
       box.querySelector(`.ch[data-i="${q.ans}"]`).classList.add('ok');if(!ok)b.classList.add('ng');if(ok)petals();
       const cl=[q.wc[i],...(ok?[]:[q.wc[q.ans]]),q.c_en];
-      box.querySelector('.qr').innerHTML=`<div class="qrb ${ok?'ok':'ng'}"><b>${ok?'○ せいかい！':'✕ おしい'}</b>　${esc(q.why[i])}${ok?'':`<br>正しくは：${esc(q.why[q.ans])}`}<div class="qen">${esc(q.en)} <button class="qa">🔊 もう一度 聞く</button></div>${!ok&&q.g<=N?`<button class="lnk">この所の 説明に もどる</button>`:''}</div>`;
+      box.querySelector('.qr').innerHTML=`<div class="qrb ${ok?'ok':'ng'}"><b>${ok?'○ せいかい！':'✕ おしい'}</b>　${esc(q.why[i])}${ok?'':`<br>正しくは：${esc(q.why[q.ans])}`}<div class="qen">${esc(q.en)} <button class="qa">🔊 もう一度 聞く</button></div>${!ok&&U&&q.g<=N?`<button class="lnk">この所の 説明に もどる</button>`:''}</div>`;
       box.querySelector('.qa').onclick=()=>playList(cl);const lk=box.querySelector('.lnk');if(lk)lk.onclick=()=>toSeg(q.g);playList(cl);
-      if(done===list.length){if(all)prog(U.key,'quiz',score);const mo=more(U.quiz);
+      if(done===list.length){if(!U)return testEnd(list,wrong,score);if(all)prog(U.key,'quiz',score);const mo=more(U.quiz);
         $('#qres').innerHTML=`<div class="res"><div>${list.length}問中</div><b>${score}問 正解</b><div class="acts" style="justify-content:center;margin-top:20px">${wrong.length?`<button class="go" id="rw">まちがえた ${wrong.length}問を もう一度</button>`:''}${all&&mo.length?`<button id="mo">もっと 練習（${mo.length}問）</button>`:''}<button id="re">はじめから</button><button ${wrong.length?'':'class="go"'} id="gonext">実践へ進む</button></div></div>`;
         const top=()=>window.scrollTo(0,0);if($('#rw'))$('#rw').onclick=()=>{vQuiz(wrong,'もう一度。');top()};if($('#mo'))$('#mo').onclick=()=>{vQuiz(mo,'追加の 問題。');top()};
         $('#re').onclick=()=>{vQuiz();top()};$('#gonext').onclick=()=>go(3)}})})}
 
 /* ---- 実践（並べかえ） ---- */
-const NAMES=new Set('I TV Aya Japan Fukuoka Australia Canada'.split(' '));
-const dtoks=d=>{const w=d.en.replace(/[.?]$/,'').split(' ');if(!NAMES.has(w[0]))w[0]=w[0][0].toLowerCase()+w[0].slice(1);return w};
+const dtoks=d=>{const w=d.en.replace(/[.?!]$/,'').split(' '),e=DATA.dict[w[0].toLowerCase()];if(e&&e.w===w[0].toLowerCase()&&!/^I'/.test(w[0]))w[0]=w[0][0].toLowerCase()+w[0].slice(1);return w};
+const TIME=/^(.+?) (every (?:day|week|month|year|morning|night|sunday)|yesterday|tomorrow|now|today|tonight|last \w+|next \w+|on (?:sun|mon|tues|wednes|thurs|fri|satur)days?|(?:\w+ )?(?:days|years|weeks|months|hours) ago|in (?:spring|summer|fall|winter))$/i;
+const front=a=>{const m=a.match(TIME);return m?m[2]+' '+m[1]:a};  // 時を 表す ことばを 前に 出した 形も 正解
 function moreBtn(id,n,f){$('#main').insertAdjacentHTML('beforeend',`<div class="acts" style="justify-content:center"><button id="${id}">もっと 練習する（あと ${n}問）</button></div>`);$('#'+id).onclick=f}
 function vDrill(open){closeSheet();const L=open?U.drill:core(U.drill);
   $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">日本語に 合うように、単語を タップして ならべましょう。</p>'+L.map((d,i)=>`<div class="dr" id="dr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.x.length?'<div style="font-size:14px;color:var(--sub)">使わない 単語が 1つ まざって います。</div>':''}<div class="slot"></div><div class="bank"></div><div class="acts"><button class="go chk">答え合わせ</button><button class="clr">やり直す</button></div></div>`).join('');
@@ -366,13 +377,13 @@ function vDrill(open){closeSheet();const L=open?U.drill:core(U.drill);
     const reset=()=>{slot.innerHTML='';el.classList.remove('done');bank.innerHTML=order.map(k=>`<button class="w">${esc(all[k])}</button>`).join('');
       bank.querySelectorAll('.w').forEach(b=>b.onclick=()=>{b.disabled=true;const s=document.createElement('button');s.className='w';s.textContent=b.textContent;s.onclick=()=>{s.remove();b.disabled=false};slot.appendChild(s)})};
     reset();el.querySelector('.clr').onclick=reset;
-    el.querySelector('.chk').onclick=()=>{const got=[...slot.children].map(b=>b.textContent).join(' ');if(!got)return;const a=ws.join(' '),alt=/ every day$/.test(a)&&end==='.'?'every day '+a.replace(/ every day$/,''):a;
-      if(got===a||got===alt){el.classList.add('done');prog(U.key,'d'+k0,1);const list=[DATA.good,d.c];sheet(true,'○ よくできました！','',d.en,i+1<L.length?'次の問題へ':'「書く」へ進む');
+    el.querySelector('.chk').onclick=()=>{const got=[...slot.children].map(b=>b.textContent).join(' ');if(!got)return;const a=ws.join(' '),alt=end==='.'?front(a):a,lc=x=>x.toLowerCase().replace(/,/g,'');
+      if([a,alt,...(d.alt||[])].some(x=>lc(x)===lc(got))){el.classList.add('done');prog(U.key,'d'+k0,1);const list=[DATA.good,d.c];sheet(true,'○ よくできました！','',d.en,i+1<L.length?'次の問題へ':'「書く」へ進む');
         $('#snext').onclick=()=>{closeSheet();if(i+1<L.length)$('#dr'+(i+1)).scrollIntoView({behavior:'smooth'});else go(4)};$('#sagain').onclick=()=>playList(list);playList(list)}
       else{const list=[d.hc];sheet(false,'✕ おしい！',d.hint,'','もう一度ならべる');$('#snext').onclick=closeSheet;$('#sagain').onclick=()=>playList(list);playList(list)}}})}
 
 /* ---- 書く ---- */
-const wnorm=s=>(' '+String(s).normalize('NFKC').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?。、？！]/g,' ')+' ').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/\byou're\b/g,'you are').replace(/\s+/g,' ').trim();
+const wnorm=s=>(' '+String(s).normalize('NFKC').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?。、？！]/g,' ')+' ').replace(/\bcannot\b|\bcan't\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/\blet's\b/g,'let us').replace(/'re\b/g,' are').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g,'$1 is').replace(/\b(i|you|he|she|we|they)'d\b/g,'$1 would').replace(/\s+/g,' ').trim();
 const QH={F:'空いている所を 書こう',W:'英文を 全部 書こう',S:'自分のことを 書こう'};
 function vWrite(open){closeSheet();const L=open?U.write:core(U.write);let t0='';
   $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">キーボードで 書きます。まちがえても、何回でも 直せます。</p>'+L.map((d,i)=>{const h=d.t!==t0?`<h2 class="sech">${QH[d.t]}</h2>`:'';t0=d.t;const n=d.t==='F'?d.a[0].split(' ').length:0;
@@ -381,7 +392,7 @@ function vWrite(open){closeSheet();const L=open?U.write:core(U.write);let t0='';
   L.forEach((d,i)=>{const el=$('#wr'+i),inp=el.querySelector('input'),fb=el.querySelector('.fb'),k0=U.write.indexOf(d);let miss=0;
     el.onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();
       if(d.t==='S'){prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`例：<div class="e">${esc(d.ex)}</div>答えは 人によって ちがいます。ならび方が 例と 同じか、確かめましょう。`;return}
-      const ok=d.a.some(a=>wnorm(a)===wnorm(v))||d.t==='F'&&wnorm(full(d))===wnorm(v);
+      const ok=d.a.some(a=>wnorm(a)===wnorm(v)||d.t==='W'&&a.slice(-1)==='.'&&front(wnorm(a))===wnorm(v))||d.t==='F'&&wnorm(full(d))===wnorm(v);
       if(ok){const a=d.a[0],nt=[];if(/^[A-Z]/.test(a)&&!/^[A-Z]/.test(v))nt.push('文の 最初は 大文字');if(d.t==='W'&&!v.normalize('NFKC').endsWith(a.slice(-1)))nt.push(`最後に「${a.slice(-1)}」`);if(d.t==='W'&&/\bi\b/.test(v))nt.push('「わたし」の I は 大文字');
         prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`<b>○ せいかい！</b><div class="e">${esc(full(d))} <button type="button" class="qa">🔊 聞く</button></div>${esc(d.why)}${nt.length?`<div style="color:var(--sub)">次は ここも：${esc([...new Set(nt)].join('、'))}。</div>`:''}`;
         fb.querySelector('.qa').onclick=()=>playList([d.c]);petals();playList([DATA.good,d.c])}
@@ -517,23 +528,38 @@ async function check(btn,target,box){stop();if(btn.classList.contains('on'))retu
 const PRN=!/claude/.test(location.hostname);  // 見本ページでは プリントを 開けない
 function ustat(u){const q=(LS.get('prog',{})[u.key])||{};const dn=u.drill.filter((d,i)=>!d.more&&q['d'+i]).length,wn=u.write.filter((d,i)=>!d.more&&q['w'+i]).length;
   const p=[!!q.talk,(q.quiz||0)>=Math.ceil(core(u.quiz).length*.8),dn>=2,wn>=3];return{q,dn,wn,talk:p[0],n:p.filter(Boolean).length,done:p.every(Boolean)}}
-function vIndex(){stop();closeSheet();U=null;
-  $('#units').innerHTML='';$('#ttl').innerHTML='<small>江原予備校　英文法ステップ</small>中学英語を 一歩ずつ';$('#tabs').innerHTML='';
-  const st=DATA.units.map(ustat),done=st.filter(x=>x.done).length;
-  $('#main').innerHTML=`<div class="prog"><div class="big">${done}<small> / ${st.length} 単元 完了</small></div>
+let GR=LS.get('gr',1);
+const partsOf=g=>[...new Set(DATA.units.filter(u=>u.gr===g).map(u=>u.part))];
+function vIndex(){stop();closeSheet();U=null;const grs=[...new Set(DATA.units.map(u=>u.gr))];if(!grs.includes(GR))GR=grs[0];
+  $('#units').innerHTML='';$('#ttl').innerHTML='<small>江原予備校　英文法ステップ</small>中学英語を 一歩ずつ';$('#tabs').innerHTML=grs.length>1?grs.map(g=>`<button class="${g===GR?'on':''}" data-g="${g}">中${g}</button>`).join(''):'';
+  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{GR=+b.dataset.g;LS.set('gr',GR);vIndex()});
+  const us0=DATA.units.filter(u=>u.gr===GR),st=us0.map(ustat),done=st.filter(x=>x.done).length;
+  $('#main').innerHTML=`<div class="prog"><div class="big">${done}<small> / ${st.length} 単元 完了（中${GR}）</small></div>
   <div style="color:var(--sub);font-size:15px;margin-top:8px">覚えた単語 <b style="color:var(--ink)">${learned().length}</b> 語　／　覚えたい単語 <b style="color:var(--ink)">${vocab().length}</b> 語</div>
   <div style="font-size:14px;color:var(--sub);margin-top:6px">説明を 最後まで 聞く・確認で 8割 正解・実践 2問・書く 3問で「完了」です。順番は かえても かまいません。</div></div>`+
-  DATA.parts.map(part=>{const us=DATA.units.filter(u=>u.part===part);return `<div class="parth">${esc(part)}</div>`+us.map(u=>{const s=ustat(u),mk=s.done?'完了 ✓':s.n?`${s.n} / 4`:'未';
-    return `<div class="urow"><a class="ucard ${s.done?'done':''}" href="#${u.id}"><span class="no">${u.lb}</span><span class="tt">${esc(u.title)}<span class="st">説明 ${s.talk?'✓':'－'}　確認 ${s.q.quiz!=null?s.q.quiz+'/'+core(u.quiz).length:'－'}　実践 ${s.dn}/${core(u.drill).length}　書く ${s.wn}/${core(u.write).length}</span></span><span class="mk">${mk}</span></a>${PRN?`<a class="upr" href="${prn(u)}" target="_blank" rel="noopener" aria-label="単元${u.lb}の プリント">🖨<span>印刷</span></a>`:''}</div>`}).join('')}).join('');
+  partsOf(GR).map((part,pi)=>{const us=us0.filter(u=>u.part===part),ts=LS.get('test',{})[GR+'-'+pi];return `<div class="parth">${esc(part)}</div>`+us.map(u=>{const s=ustat(u),mk=s.done?'完了 ✓':s.n?`${s.n} / 4`:'未';
+    return `<div class="urow"><a class="ucard ${s.done?'done':''}" href="#${u.id}"><span class="no">${u.lb}</span><span class="tt">${esc(u.title)}<span class="st">説明 ${s.talk?'✓':'－'}　確認 ${s.q.quiz!=null?s.q.quiz+'/'+core(u.quiz).length:'－'}　実践 ${s.dn}/${core(u.drill).length}　書く ${s.wn}/${core(u.write).length}</span></span><span class="mk">${mk}</span></a>${PRN?`<a class="upr" href="${prn(u)}" target="_blank" rel="noopener" aria-label="単元${u.lb}の プリント">🖨<span>印刷</span></a>`:''}</div>`}).join('')+
+    `<a class="ucard tcard" href="#test-${GR}-${pi}"><span class="tt">まとめテスト（単元${us[0].lb}〜${us[us.length-1].lb}）<span class="st">10問。どの 単元の 問題かは 出ません。</span></span><span class="mk" style="display:block">${ts!=null?'最高 '+ts+'点':'まだ'}</span></a>`}).join('');
   window.scrollTo(0,0)}
 
-const prn=u=>'pdf/'+u.pdf+'.pdf';
+/* ---- まとめテスト：部の 単元から 10問を まぜて 出す ---- */
+let TK='';
+function vPart(g,pi){stop();closeSheet();U=null;const part=partsOf(g)[pi];if(!part)return vIndex();TK=g+'-'+pi;const us=DATA.units.filter(u=>u.gr===g&&u.part===part);
+  const box=us.map(u=>mix(u.quiz));let L=[];for(let k=0;L.length<10;k++)for(const b of mix(box))if(b[k]&&L.length<10)L.push(b[k]);
+  $('#units').innerHTML='<a href="#top">目次</a>';$('#tabs').innerHTML='';$('#ttl').innerHTML=`<small>中${g}　${esc(part)}</small>まとめテスト（単元${us[0].lb}〜${us[us.length-1].lb}）`;
+  vQuiz(mix(L),'開くたびに 問題が かわります。');window.scrollTo(0,0)}
+function testEnd(list,wrong,score){const pt=Math.round(score/list.length*100),t=LS.get('test',{});if(list.length===10){t[TK]=Math.max(t[TK]||0,pt);LS.set('test',t)}
+  const back=[...new Set(wrong.map(q=>q.u))].sort((a,b)=>a.no-b.no);
+  $('#qres').innerHTML=`<div class="res"><div>${list.length}問中 ${score}問 正解</div><b>${pt}点</b>${back.length?`<div style="margin-top:14px">もう一度 見て おきたい 単元</div>`+back.map(u=>`<a class="ucard" style="margin-top:8px" href="#${u.id}"><span class="no">${u.lb}</span><span class="tt">${esc(u.title)}</span></a>`).join(''):'<div style="margin-top:10px">全部 正解です。すばらしい！</div>'}<div class="acts" style="justify-content:center;margin-top:20px">${wrong.length?`<button class="go" id="rw">まちがえた ${wrong.length}問を もう一度</button>`:''}<button id="re">別の 10問を とく</button></div></div>`;
+  if($('#rw'))$('#rw').onclick=()=>{vQuiz(wrong,'もう一度。');window.scrollTo(0,0)};$('#re').onclick=()=>{const [g,p]=TK.split('-');vPart(+g,+p)}}
+
+const prn=u=>'print.html?u='+u.id;
 const VIEWS=[()=>vTalk(),vEx,()=>vQuiz(),()=>vDrill(),()=>vWrite(),vDlg,vPts];
 function go(t){stop();closeSheet();tab=t;document.querySelectorAll('#tabs button').forEach((b,i)=>b.classList.toggle('on',i===t));VIEWS[t]();window.scrollTo(0,0)}
-function load(){const id=location.hash.slice(1);U=DATA.units.find(u=>u.id===id);if(!U){vcount();return vIndex()}step=0;qi=0;score=0;
-  const ix=DATA.units.indexOf(U),pv=DATA.units[ix-1],nx=DATA.units[ix+1];$('#units').innerHTML=`<a href="#top">目次</a>${pv?`<a href="#${pv.id}">◀ 単元${pv.lb}</a>`:''}${nx?`<a href="#${nx.id}">単元${nx.lb} ▶</a>`:''}`;
+function load(){const id=location.hash.slice(1);U=DATA.units.find(u=>u.id===id);if(!U){vcount();const m=id.match(/^test-(\d)-(\d+)$/);return m?vPart(+m[1],+m[2]):vIndex()}GR=U.gr;LS.set('gr',GR);step=0;qi=0;score=0;
+  const ix=DATA.units.indexOf(U),sg=x=>x&&x.gr===U.gr?x:null,pv=sg(DATA.units[ix-1]),nx=sg(DATA.units[ix+1]);$('#units').innerHTML=`<a href="#top">目次</a>${pv?`<a href="#${pv.id}">◀ 単元${pv.lb}</a>`:''}${nx?`<a href="#${nx.id}">単元${nx.lb} ▶</a>`:''}`;
   $('#wpop').classList.remove('on');
-  $('#ttl').innerHTML=`<small>${esc(U.part)}　単元${U.lb}</small>${esc(U.title)}`+`<div class="hbtns">`+(PRN?`<a class="prb" href="${prn(U)}" target="_blank" rel="noopener">🖨 プリント 閲覧・印刷</a>`:'')+(U.deep&&U.deep.length?'<button class="deepb" id="deepb">📖 くわしく知る</button>':'')+'</div>';
+  $('#ttl').innerHTML=`<small>中${U.gr}　${esc(U.part)}　単元${U.lb}</small>${esc(U.title)}`+`<div class="hbtns">`+(PRN?`<a class="prb" href="${prn(U)}" target="_blank" rel="noopener">🖨 プリント 閲覧・印刷</a>`:'')+(U.deep&&U.deep.length?'<button class="deepb" id="deepb">📖 くわしく知る</button>':'')+'</div>';
   if($('#deepb'))$('#deepb').onclick=deepPop;
   $('#tabs').innerHTML=TABS.map((t,i)=>`<button><i>${i+1} </i>${t}</button>`).join('');
   document.querySelectorAll('#tabs button').forEach((b,i)=>b.onclick=()=>go(i));vcount();go(0)}
