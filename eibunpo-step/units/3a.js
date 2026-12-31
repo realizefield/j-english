@@ -24,7 +24,7 @@ quiz:[
 Q(1,'My brother (　) in Osaka.',['lives','is live','live'],['1人なので lives です。','is と live は 並べません。','s が 必要です。'],'My brother lives in Osaka.'),
 Q(1,'(　) your parents busy? — Yes, they are.',['Are','Do','Is'],['busy は 様子なので be動詞、2人なので Are です。','動詞が ないので Do は 使いません。','2人なので Are です。'],'Are your parents busy?'),
 Q(2,'I (　) my homework at eight last night.',['was doing','am doing','do'],['昨夜 8時の 最中なので 過去進行形です。','last night が あるので 過去です。','毎日の ことでは ありません。'],'I was doing my homework at eight last night.'),
-Q(2,'Emma usually (　) breakfast at seven.',['has','is having','had'],['usually なので 今の 形です。','いつもの ことなので 進行形に しません。','終わった ことでは ありません。'],'Emma usually has breakfast at seven.'),
+Q(2,'「エマは たいてい 7時に 朝食を 食べます。」 Emma usually (　) breakfast at seven.',['has','is having','had'],['usually なので 今の 形です。','いつもの ことなので 進行形に しません。','終わった ことでは ありません。'],'Emma usually has breakfast at seven.'),
 Q(2,'She (　) the bus this morning and was late.',['missed','misses','is missing'],['今朝 終わった ことです。','was に 合わせて 過去形に します。','今 している ことでは ありません。'],'She missed the bus this morning and was late.'),
 Q(3,'There (　) three cats on the roof yesterday.',['were','was','are'],['3びきで 昨日なので were です。','3びきなので were です。','昨日の ことです。'],'There were three cats on the roof yesterday.'),
 Q(4,"He didn't (　) anything.",['say','said','says'],["didn't の 後ろは もとの 形です。",'もとの 形に もどします。','s は つけません。'],"He didn't say anything."),

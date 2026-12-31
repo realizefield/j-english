@@ -40,7 +40,7 @@ D('彼は 3人の 中で いちばん 速く 泳ぎます。','He swims the fast
 D('この 質問は あの 質問より かんたんです。','This question is easier than that one.','easier の 後ろに than です。',{x:['easy']}),
 D('世界で いちばん 小さい 国は 何ですか。','What is the smallest country in the world?','what is の 後ろに the smallest country です。',{x:['of']}),
 D('トムと ケンでは どちらが 年上ですか。','Who is older, Tom or Ken?','人なので who です。',{more:1}),
-D('明日は 今日より 寒いでしょう。','It will be colder than today tomorrow.','天気は it から 始めます。',{more:1,alt:['Tomorrow it will be colder than today.']})],
+D('明日は 今日より 寒いでしょう。','It will be colder tomorrow than today.','天気は it から 始めます。',{more:1,alt:['Tomorrow it will be colder than today.']})],
 write:[
 F(1,'この 犬は わたしの 犬より 大きいです。（big）','This dog is ＿ ＿ my dog.','bigger than','g を 重ねて er。'),
 F(2,'彼は クラスで いちばん 背が 高いです。（tall）','He is ＿ ＿ ＿ his class.','the tallest in','クラスは グループなので in。'),

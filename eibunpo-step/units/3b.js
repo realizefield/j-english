@@ -143,7 +143,7 @@ X('何回','How many times:q|have:h|you:s|been there?:p','そこに 何回 行�
 quiz:[
 Q(1,'I (　) this song before.',['have heard','heard have','am heard'],['「聞いた ことが ある」です。','have が 先です。','「聞かれる」では ありません。'],'I have heard this song before.'),
 Q(1,'She has visited Kyoto (　).',['three times','three time','third times'],['3回は three times です。','複数なので times です。','third は「3番目」です。'],'She has visited Kyoto three times.'),
-Q(2,'Have you (　) climbed Mt. Fuji?',['ever','never','before'],['「今までに」は ever です。','never は「一度も ない」です。','before は 文の 最後です。'],'Have you ever climbed Mt. Fuji?'),
+Q(2,'「今までに 富士山に 登った ことが ありますか。」 Have you (　) climbed Mt. Fuji?',['ever','ago','before'],['「今までに」は ever です。','ago は「〜前に」です。過去形と いっしょに 使います。','before は 文の 最後です。'],'Have you ever climbed Mt. Fuji?'),
 Q(2,'「わたしは 一度も 飛行機に 乗った ことが ありません。」 I (　) taken a plane.',['have never',"haven't never",'never have not'],['have never ＋ 過去分詞です。','not と never は 重ねません。','not は いりません。'],'I have never taken a plane.'),
 Q(2,'(　) have you seen the movie? — Twice.',['How many times','How long','When'],['回数を 答えて います。','長さでは ありません。','When と 現在完了は いっしょに 使いません。'],'How many times have you seen the movie?'),
 Q(3,'I have (　) to Canada twice.',['been','gone','went'],['「行った ことが ある」は been to です。','gone は「行って しまった」です。','went は 過去形です。'],'I have been to Canada twice.'),
@@ -203,7 +203,7 @@ X('結果','Spring:s|has come.:h','春が 来ました（今は 春です）。'
 quiz:[
 Q(1,'I have (　) finished my homework. I can play now.',['just','yet','ever'],['「ちょうど 終えた ところ」です。','yet は 文の 最後です。','「今までに」では ありません。'],'I have just finished my homework.'),
 Q(1,'He (　) already read the book.',['has','is','did'],['has ＋ already ＋ 過去分詞です。','「読まれる」では ありません。','did の 後ろは もとの 形です。'],'He has already read the book.'),
-Q(2,'「あなたは もう 手を 洗いましたか。」 Have you washed your hands (　)?',['yet','already','just'],['疑問の「もう」は yet です。','already は ふつうの 文に 使います。','「ちょうど」では ありません。'],'Have you washed your hands yet?'),
+Q(2,'「あなたは もう 手を 洗いましたか。」 Have you washed your hands (　)?',['yet','ever','just'],['疑問の「もう」は yet です。','ever は「今までに」です。','「ちょうど」では ありません。'],'Have you washed your hands yet?'),
 Q(2,"She hasn't called me (　).",['yet','already','just'],['否定の「まだ」は yet です。','already は 否定では 使いません。','「ちょうど」では ありません。'],"She hasn't called me yet."),
 Q(2,'Have you had lunch yet? — No, (　).',['not yet','not already','yet not'],['「まだです」は Not yet. です。','already は 使いません。','順番が ちがいます。'],'No, not yet.'),
 Q(3,'I (　) the work an hour ago.',['finished','have finished','finish'],['an hour ago が あるので 過去形です。','ago と 現在完了は いっしょに 使えません。','終わった ことです。'],'I finished the work an hour ago.'),
