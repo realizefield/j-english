@@ -19,7 +19,7 @@ from voicevox_core.blocking import Onnxruntime,OpenJtalk,Synthesizer,VoiceModelF
 sy=Synthesizer(Onnxruntime.load_once(filename=K+'/ort/lib/libvoicevox_onnxruntime.so'),OpenJtalk(glob.glob(K+'/v/lib/python*/site-packages/pyopenjtalk/open_jtalk_dic*')[0]),cpu_num_threads=1)
 with VoiceModelFile.open(K+'/0.vvm') as m:sy.load_voice_model(m)
 EN=[('I read a','I red a'),('Ms. ','Miz ')]
-PH=[('tˈækjuːmi','tɑːkˈuːmi'),('kaɪˈoʊɾoʊ','kjˈoʊtoʊ')]
+PH=[('ˈeɪɑːi','ɑːˈoʊi'),('ɹˈaɪoʊ','ɹiˈoʊ'),('ʃˈʌn','ʃˈuːn'),('tˈækjuːmi','tɑːkˈuːmi'),('kaɪˈoʊɾoʊ','kjˈoʊtoʊ')]
 JA=[('木の下','きのした'),('合う絵','あうえ'),('空所','くうしょ'),('モウスト','モースト'),('そのまま答え','そのまま、答え'),('絵','え'),('上は','うえは'),('後ろ','うしろ')]
 def yomi(t):
     for a,b in JA:t=t.replace(a,b)
