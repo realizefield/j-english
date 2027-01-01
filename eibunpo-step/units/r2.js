@@ -2,7 +2,7 @@
 Object.assign(READ,{
 b1:[`# 「〜しました」に する
 日本語は「そうじします」の 最後を「ました」に かえます。英語も 動詞の 最後を かえます。ed を つけるだけです。
-1) ふつうの 文を 作ります。We clean the park.
+1) まず ふつうの 文を 作ります。We clean the park. に なります。
 2) clean に ed を つけます。
 3) 「昨日」を 最後に 置きます。
 = We:s|cleaned:v|the park:o|yesterday.:w // わたしたちは 昨日 公園を そうじしました。
@@ -96,8 +96,8 @@ x He leave home at eight.（答え） // 昨日などの 終わった ことな�
 | 今・ふだん | every day・usually・always |
 | 終わった こと | yesterday・last night・three days ago |
 1) 時の ことばを さがします。
-2) ふだんの ことなら 今の 形。he や she なら s。
-3) 終わった ことなら 過去の 形。s は つけない。
+2) ふだんの ことなら、今の 形に します。he や she の ときは s を つけます。
+3) 終わった ことなら、過去の 形に します。この ときは、s を つけません。
 = I:s|get up:v|at six:w|every day.:w // わたしは 毎日 6時に 起きます。
 = I:s|got up:v|at nine:w|yesterday.:w // わたしは 昨日 9時に 起きました。
 ~ She goes to the library on Sundays. // 彼女は 日曜日に 図書館へ 行きます。
@@ -147,11 +147,11 @@ x I didn't busy. // busy は 様子なので wasn't です。
 x Yes, I were. // I の ときは was です。
 ? わたしは おくれませんでした。 | I [wasn't/didn't/weren't] late.
 ? あなたは つかれて いましたか。 | [Were] you tired?
-? 彼は 学校に いましたか。 | [Was he at] school?`,
+? 彼は 学校に いましたか。 | [Was he at=Was he in] school?`,
 `# was・were か、did か
 過去の 質問は 2種類 あります。まよったら、答えの 文に 動きの ことばが あるか 見ます。
-1) 「家に いた」「つかれて いた」「先生だった」は、様子や 場所。was・were を 使います。
-2) 「行った」「食べた」「勉強した」は、動き。did を 使います。
+1) 「家に いた」「つかれて いた」「先生だった」は、様子や 場所を 表します。was か were を 使います。
+2) 「行った」「食べた」「勉強した」は、動きを 表します。did を 使います。
 = Were:b|you:s|at home?:p // あなたは 家に いましたか。
 = Did:d|you:s|stay:v|home?:p // あなたは 家で すごしましたか。
 | 後ろに 動詞が ない | Were you 〜? |
@@ -187,8 +187,8 @@ x I was study then. // ing が ぬけて います。
 be動詞が あるので、do や did は 使いません。
 = She:s|wasn't:t|sleeping.:v // 彼女は 眠って いませんでした。
 = Was:b|she:s|sleeping?:v // 彼女は 眠って いましたか。
-1) 打ち消すなら、was・were の 後ろに not。
-2) たずねるなら、was・were を 前に。
+1) 打ち消すときは、was・were の 後ろに not を 置きます。
+2) たずねるときは、was・were を 前に 出します。
 | はい | Yes, she was. |
 | いいえ | No, she wasn't. |
 # そのとき 何を して いましたか
@@ -202,7 +202,7 @@ x What were you do? // doing に します。
 ? あなたは 勉強して いましたか。 | [Were] you studying?
 ? あなたは 何を して いましたか。 | [What were you] doing?`,
 `# 「した」と「していた」の ちがい
-映画を 例に します。見始めて、見終わった。この 全体を 1つの できごとと して 言うなら「見た」です。9時という 1つの 時に、まだ 見て いる 途中だったなら「見て いた」です。
+映画を 例に して 考えましょう。見始めてから 見終わるまでを、1つの できごと として 言うなら「見た」です。9時という 1つの 時に、まだ 見て いる 途中だったなら「見て いた」です。
 = I:s|watched:v|a movie:o|last night.:w // わたしは 昨夜 映画を 見ました。
 = I:s|was watching:v|a movie:o|at nine.:w // わたしは 9時には 映画を 見て いました。
 | 終わった 1つの こと | 過去の 形（watched） |
@@ -219,7 +219,7 @@ x I was knowing him. // know は ing に しません。I knew him. です。
 ? 彼は そのとき テレビを 見て いました。（watch） | He [was watching] TV then.`],
 b5:[`# 「〜する つもりです」
 前から 決めて いる 予定を 言うとき、be going to を 使います。「〜する ほうへ 向かって いる」という 感じです。
-1) 「だれが」に 合う be動詞を 置きます。I なら am。
+1) 「だれが」に 合う be動詞を 置きます。I なら am です。
 2) going to を 置きます。
 3) 動詞の もとの 形を 置きます。
 = I:s|am going to:m|visit:v|Kyoto:o|tomorrow.:w // わたしは 明日 京都を 訪れる つもりです。
@@ -238,8 +238,8 @@ x She is going to buys a bike. // to の 後ろは もとの 形の buy です�
 be動詞が あるので、いつもの やり方です。going to から 後ろは 何も かわりません。
 = He:s|isn't going to:m|come.:v // 彼は 来ない つもりです。
 = Is:b|he:s|going to come?:v // 彼は 来る つもりですか。
-1) 打ち消すなら、be動詞の 後ろに not。
-2) たずねるなら、be動詞を 前に 出す。
+1) 打ち消すときは、be動詞の 後ろに not を 置きます。
+2) たずねるときは、be動詞を 前に 出します。
 | はい | Yes, he is. |
 | いいえ | No, he isn't. |
 # 予定の 中身を 聞く
@@ -261,8 +261,8 @@ x What are you going to? // 最後の do が 必要です。
 | tonight | 今夜 |
 これらの ことばが あったら、be going to か will を 使う 合図です。
 1) 時の ことばを さがします。
-2) next や tomorrow なら、これからの 形。
-3) last や ago なら、過去の 形。
+2) next や tomorrow が あれば、これからの 形に します。
+3) last や ago が あれば、過去の 形に します。
 = We:s|are going to:m|leave:v|next week.:w // わたしたちは 来週 出発する 予定です。
 ~ I visited Nara last month. // わたしは 先月 奈良を 訪れました。
 ~ I'm going to visit Nara next month. // わたしは 来月 奈良を 訪れる つもりです。
@@ -320,8 +320,8 @@ x Do you will come? // Will を 前に 出します。
 今夜 ケンと 会う 約束を して いました。前から 決まって いるので be going to です。
 = I'm going to:m|meet:v|Ken:o|tonight.:w // わたしは 今夜 ケンと 会う 予定です。
 1) 前から 決まって いたか 考えます。
-2) 決まって いたら be going to。
-3) 今 決めた なら will。
+2) 前から 決まって いたなら、be going to を 使います。
+3) 今 決めたなら、will を 使います。
 # だれかの 力では 決められない こと
 天気や 年れいなど、自然に そうなる ことには will を よく 使います。
 ~ My brother will be ten next month. // 弟は 来月 10さいに なります。
@@ -336,7 +336,7 @@ b7:[`# 助動詞は 動詞に 意味を 足す
 | must | 〜しなければ ならない |
 | should | 〜した ほうが いい |
 どれも 使い方は 同じです。
-1) ふつうの 文を 作ります。He studies English.
+1) まず ふつうの 文を 作ります。He studies English. に なります。
 2) 動詞の 前に 助動詞を 置きます。
 3) 動詞を もとの 形に します。studies は study です。
 = He:s|must:m|study:v|English.:o // 彼は 英語を 勉強しなければ なりません。
@@ -382,8 +382,8 @@ must や can は、そのままでは 過去の ことを 言えません。別�
 | 〜しなければ ならないだろう | will have to |
 = I:s|had to:m|go:v|home.:p // わたしは 家に 帰らなければ なりませんでした。
 1) いつの ことか 見ます。
-2) 過去なら had to や could。
-3) これからなら will の 後ろに be able to や have to。
+2) 過去の ことなら、had to や could を 使います。
+3) これからの ことなら、will の 後ろに be able to や have to を 置きます。
 助動詞を 2つ ならべる ことは できません。だから「できるだろう」は will can では なく will be able to です。
 ~ You will be able to swim soon. // あなたは もうすぐ 泳げる ように なるでしょう。
 x I must go home yesterday. // 過去なので had to です。
@@ -409,15 +409,15 @@ Could や Would は 形は 過去でも、意味は「今の ていねいな お
 x Can you use this pen?（自分が 使いたい とき） // 自分が するので Can I です。
 ? この ペンを 使っても いいですか。 | Can [I/you/we] use this pen?
 ? ドアを 開けて くれますか。 | Can [you] open the door?
-? 手伝って くださいませんか。（ていねいに） | [Could you help] me?`,
+? 手伝って くださいませんか。（ていねいに） | [Could you help=Would you help] me?`,
 `# 「〜しましょうか」は 2つ
 日本語では どちらも「しましょうか」ですが、英語では「だれが するのか」で 分けます。
 | Shall I 〜? | わたしが しましょうか（手伝う） |
 | Shall we 〜? | いっしょに しましょうか（さそう） |
 = Shall:m|I:s|carry:v|your bag?:o // わたしが かばんを 運びましょうか。
 = Shall:m|we:s|go:v|out?:p // いっしょに 出かけましょうか。
-1) 自分だけが するなら I。
-2) 2人で するなら we。
+1) 自分だけが するなら、I を 使います。
+2) 2人で いっしょに するなら、we を 使います。
 # 答え方も ちがう
 | Shall I 〜? に | Yes, please. / No, thank you. |
 | Shall we 〜? に | Yes, let's. / No, let's not. |
@@ -452,10 +452,10 @@ x Do you like some tea?（すすめる とき） // すすめる ときは Would
 b9:[`# 「〜が あります」と 紹介する
 相手が まだ 知らない ものが「ある」と 伝える 文です。There is で 始めます。この There には「そこに」という 意味は なく、「これから 何かが ある ことを 言いますよ」という 合図です。
 1) There is を 置きます。
-2) 「何が」を 置きます。a cat。
-3) 「どこに」を 置きます。under the chair。
+2) 「何が」を 置きます。ここでは a cat です。
+3) 「どこに」を 置きます。ここでは under the chair です。
 = There is:b|a cat:s|under the chair.:p // いすの 下に ネコが います。
-日本語は「いすの 下に、ネコが」の 順。英語は「ネコが、いすの 下に」の 順です。
+日本語は「いすの 下に、ネコが」の 順です。英語は「ネコが、いすの 下に」の 順です。
 # is か are か
 すぐ 後ろの ものを 見ます。1つなら is、2つ以上なら are です。
 ~ There are three cats in the box. // 箱の 中に ネコが 3びき います。
@@ -505,7 +505,7 @@ How many の 後ろは 2つ以上の 形なので、いつも are を 使いま�
 聞くときも、場所を 知りたいなら Where を 使います。
 ~ Where is my bag? // わたしの かばんは どこですか。
 x There is my bag on the desk. // my が あるので My bag is です。
-x How many boy is there? // boys are there です。
+x How many boy is there? // 正しくは boys are there です。
 ? 部屋は いくつ ありますか。 | How many rooms [are there/there are/is there]?
 ? 生徒は 何人 いますか。 | How many [students] are there?
 ? わたしの 本は つくえの 上に あります。 | [My book is] on the desk.`],
@@ -516,7 +516,7 @@ b10:[`# 数えられる ものと 数えられない もの
 | 数えない（まとめて 言う） | money・homework・music・furniture |
 # 手順
 1) 数える ものか 考えます。
-2) 数えるなら、1つは a、2つ以上は s。
+2) 数える ものなら、1つの ときは a を、2つ以上の ときは s を つけます。
 3) 数えないなら、a も s も つけません。
 = I:s|have:v|a lot of homework.:o // わたしは 宿題が たくさん あります。
 「たくさんの」の a lot of は、数える ものにも 数えない ものにも 使えて 便利です。
@@ -527,15 +527,15 @@ b10:[`# 数えられる ものと 数えられない もの
 | man → men | woman → women |
 | child → children | foot → feet・tooth → teeth |
 x I have many homeworks. // homework は 数えません。
-x three childs // children です。
+x three childs // 正しくは children です。
 ? わたしは 宿題が たくさん あります。 | I have a lot of [homework/homeworks/a homework].
 ? 子どもが 3人 | three [children]
 ? わたしは 水が 必要です。（some） | I need [some water].`,
 `# 数えない ものを 数える 方法
 水は 数えられませんが、コップは 数えられます。そこで「1ぱいの コップの 水」と 言います。
-1) 入れ物や 形の ことばを 置きます。a glass。
+1) まず、入れ物や 形の ことばを 置きます。ここでは a glass です。
 2) of を 置きます。
-3) 数えない ものを、そのままの 形で 置きます。water。
+3) 最後に、数えない ものを そのままの 形で 置きます。ここでは water です。
 = I:s|drank:v|a glass of water.:o // わたしは 水を コップ 1ぱい 飲みました。
 | a cup of 〜 | 1ぱいの（温かい 飲み物） |
 | a glass of 〜 | 1ぱいの（冷たい 飲み物） |
@@ -556,8 +556,8 @@ x a water // a glass of water と 言います。
 | the | どれの ことか 分かる もの |
 = I:s|have:v|a dog.:o // わたしは 犬を 飼って います。
 = The dog:s|is:b|white.:a // その 犬は 白いです。
-1) はじめて 話に 出るか 考えます。はじめてなら a。
-2) 2回目や、1つしか ない ものなら the。
+1) はじめて 話に 出るか 考えます。はじめてなら、a を つけます。
+2) 2回目に 出る ものや、1つしか ない ものには、the を つけます。
 3) すぐ 後ろが アイウエオの 音なら、a を an に します。
 # いつも the が つく もの
 ~ The sun is big. // 太陽は 大きいです。（1つしか ない）
@@ -577,13 +577,13 @@ b11:[`# one と it の ちがい
 どちらも、前に 出た ことばを くり返さない ために 使います。ちがいは「同じ 種類の 別の もの」か「その もの」かです。
 | one | 同じ 種類の どれか 1つ |
 | it | 前に 言った、まさに その もの |
-ペンを なくして、新しい ペンが ほしい とき。別の ペンなので one です。
+ペンを なくして、新しい ペンが ほしい ときを 考えましょう。ほしいのは 別の ペンなので、one を 使います。
 = I:s|need:v|a new one.:o // わたしは 新しい ものが 必要です。
-なくした ペンが 見つかった とき。その ペンなので it です。
+次に、なくした ペンが 見つかった ときを 考えましょう。同じ その ペンなので、it を 使います。
 ~ I found my pen. It was under the bed. // ペンが 見つかりました。ベッドの 下に ありました。
 1) 前に 出た ものと、同じ 1つの ものか 考えます。
-2) 同じ ものなら it。
-3) 別の ものなら one。2つ以上なら ones。
+2) 同じ ものなら、it を 使います。
+3) 別の ものなら、one を 使います。2つ以上なら、ones を 使います。
 ~ These shoes are old. I want new ones. // この くつは 古いです。新しいのが ほしいです。
 x I lost my pen. I need a new it. // 別の ペンなので one です。
 ? かばんが 古いです。新しいのが ほしいです。 | My bag is old. I want a new [one/it/that].
@@ -603,9 +603,9 @@ x I lost my pen. I need a new it. // 別の ペンなので one です。
 | 何も ない | nothing | だれも いない | no one |
 = I:s|don't know:v|anything.:o // わたしは 何も 知りません。
 = I:s|know:v|nothing.:o // わたしは 何も 知りません。
-1) ふつうの 文なら some の なかま。
-2) 「？」か not が あれば any の なかま。
-3) no の なかまを 使ったら、not は 使わない。
+1) ふつうの 文なら、some の なかまを 使います。
+2) 「？」か not が あれば、any の なかまを 使います。
+3) no の なかまを 使ったら、not は 使いません。
 これらは「だれが」の 場所に 来ると、1人あつかいです。
 ~ Someone is at the door. // ドアの ところに だれか います。
 x I don't know nothing. // not と nothing を 両方 使わない ように します。
@@ -630,7 +630,7 @@ of の 後ろは、2つ以上の 形に します。でも「だれが」は 1�
 # another
 「もう 1つ」は another です。an と other が くっついた ことばなので、前に an は つけません。
 ~ I want another cup of tea. // お茶を もう 1杯 ほしいです。
-x Each students have a desk. // student has です。
+x Each students have a desk. // 正しくは student has です。
 x One of my friend is from China. // friends に します。
 ? それぞれの 生徒が 本を 持って います。 | Each student [has/have/are] a book.
 ? わたしたちは 2人とも 生徒です。 | [Both] of us are students.
@@ -688,8 +688,8 @@ Shall we 〜? と だいたい 同じ 意味です。
 | Turn right. / Turn left. | 右に・左に 曲がって ください |
 | Take the next bus. | 次の バスに 乗って ください |
 | You will see it on your right. | 右側に 見えます |
-1) まず Go straight.
-2) 曲がる 場所を at で 言います。Turn left at the bank.
+1) まず、「まっすぐ 行って ください」と 言います。Go straight. です。
+2) 次に、曲がる 場所を at で 言います。「銀行で 左に」なら Turn left at the bank. です。
 3) 最後に、見える 場所を 言います。
 ~ Go straight and turn left at the bank. // まっすぐ 行って、銀行で 左に 曲がって ください。
 x Let's going home. // もとの 形の go です。
@@ -741,7 +741,7 @@ x How about play tennis? // about の 後ろは 〜ing です。
 文の 最後に、短い 質問を つけます。日本語の「ね」「よね」です。
 # 作り方
 1) 前の 文が ふつうの 文か、打ち消しの 文か 見ます。
-2) ふつうの 文なら、後ろは 打ち消し。打ち消しなら、後ろは ふつう。反対に します。
+2) 前が ふつうの 文なら、後ろは 打ち消しに します。前が 打ち消しの 文なら、後ろは ふつうの 形に します。いつも 反対に なります。
 3) 前の 文が be動詞なら be動詞、一般動詞なら do・does・did、助動詞なら 助動詞を 使います。
 4) 最後に「だれが」を、he や it に かえて 置きます。
 = It:s|is:b|hot,:a|isn't it?:z // 暑いですよね。
@@ -752,7 +752,7 @@ x How about play tennis? // about の 後ろは 〜ing です。
 | They came, | didn't they? |
 | You aren't busy, | are you? |
 # 答え方
-本当に そうなら Yes、そうで ないなら No。聞き方に まどわされず、事実で 答えます。
+本当に そうなら Yes、そうで ないなら No と 答えます。聞き方に まどわされないで、事実だけで 答えましょう。
 ~ You aren't busy, are you? — No, I'm not. // いそがしく ないですよね。— はい、いそがしく ありません。
 x Ken is kind, isn't Ken? // 名前は he に かえます。
 x You like cats, aren't you? // like の 文なので don't you です。
@@ -818,8 +818,8 @@ x To read books are fun. // 「読む こと」は 1つなので is です。
 ? 本を 読む ことは 楽しいです。 | To read books [is] fun.
 ? わたしの 夢は 歌う ことです。（sing） | [My dream is to] sing.`],
 b15:[`# 「何の ために」を 後ろに 足す
-「わたしは 公園に 行きました」。これだけでも 文は 終わって います。そこに「走る ために」を 足すとき、後ろに to run を つけます。
-1) 「だれが 何を した」の 文を 完成させます。I went to the park.
+「わたしは 公園に 行きました」と 言えば、これだけでも 文は 終わって います。そこに「走る ために」を 足すときは、後ろに to run を つけます。
+1) 「だれが 何を した」の 文を 完成させます。I went to the park. に なります。
 2) 「何の ために」を、to ＋ もとの 形で 後ろに 置きます。
 = I:s|went:v|to the park:p|to run.:w // わたしは 走る ために 公園へ 行きました。
 日本語では「走る ために」が 前に 来ますが、英語では 最後に 言います。
@@ -835,7 +835,7 @@ x I went to the park to ran. // to の 後ろは もとの 形です。
 ? わたしは 本を 買う ために 出かけました。（buy） | I went out [to buy] a book.`,
 `# 「〜して うれしい」
 気持ちを 表す ことばの 後ろに to 〜 を 置くと、その 気持ちに なった わけを 言えます。
-1) 気持ちの 文を 作ります。I am glad.
+1) 気持ちの 文を 作ります。I am glad. に なります。
 2) わけを to ＋ もとの 形で 足します。
 = I:s|am:b|glad:a|to see you.:w // わたしは あなたに 会えて うれしいです。
 | glad to・happy to | 〜して うれしい |
@@ -858,8 +858,8 @@ to ＋ もとの 形は、見た目が 同じでも 意味が ちがいます。
 = I:s|came:v|here:p|to study.:w // わたしは 勉強する ために ここへ 来ました。
 # 手順
 1) to から 後ろを かくします。
-2) 残りが「わたしは ほしい」のように、とちゅうなら「〜する こと」。
-3) 残りが「わたしは ここへ 来た」のように、終わって いれば「〜する ために」。
+2) 残りが「わたしは ほしい」のように とちゅうなら、「〜する こと」という 意味です。
+3) 残りが「わたしは ここへ 来た」のように 終わって いれば、「〜する ために」という 意味です。
 | I like／to read books. | とちゅう → 読む こと |
 | I went to the library／to read books. | 終わって いる → 読む ために |
 | I was happy／to read it. | 気持ち → 読んで うれしい |
@@ -896,9 +896,9 @@ something は「何か」です。その 後ろに to drink を つけて「何�
 ~ Do you have anything to read? // 何か 読む ものを 持って いますか。
 # 「冷たい 飲み物」と 言うとき
 様子の ことばは、ふつうは ものの 前に 置きます。でも something だけは 特別で、後ろに 置きます。
-1) something
-2) 様子の ことば cold
-3) to drink
+1) まず something を 置きます。
+2) 次に、様子の ことば cold を 置きます。
+3) 最後に to drink を 置きます。
 = something:o|cold:a|to drink:k // 何か 冷たい 飲み物
 ~ I want something hot to eat. // 何か 温かい 食べ物が ほしいです。
 「何か、冷たい、飲む ための」の 順と おぼえます。
@@ -914,9 +914,9 @@ x something to drink cold // cold は to の 前です。
 | ③ 〜する ための | a book to read |
 # 見分ける 手順
 1) to の すぐ 前を 見ます。
-2) want・like・hope などの 動詞なら ①。
-3) 文が もう 終わって いるか、気持ちの ことばなら ②。
-4) ものや something などの 名前なら ③。ただし「その もの を 〜する」と つながるか 確かめます。
+2) want・like・hope などの 動詞が あれば、①の「〜する こと」です。
+3) 文が もう 終わって いるか、気持ちの ことばが あれば、②の「〜する ために・〜して」です。
+4) ものの 名前や something が あれば、③の「〜する ための」です。ただし、「その もの を 〜する」と つながるか 確かめましょう。
 = I:s|need:v|a pen:o|to write with.:k // わたしは 書く ための ペンが 必要です。（③）
 最後の with は「ペンを 使って 書く」の with です。文を もとに もどすと write with a pen なので、with が 残ります。
 ~ I bought a pen to write a letter. // わたしは 手紙を 書く ために ペンを 買いました。（②）
@@ -931,9 +931,9 @@ b17:[`# ing でも「〜する こと」に なる
 | swimming | 泳ぐ こと |
 = I:s|like:v|swimming.:o // わたしは 泳ぐ ことが 好きです。
 # 置く 場所
-1) 「〜する ことは」なら 文の 最初。
-2) 「〜する ことです」なら be動詞の 後ろ。
-3) 「〜する ことを」なら 動詞の 後ろ。
+1) 「〜する ことは」と 言うときは、文の 最初に 置きます。
+2) 「〜する ことです」と 言うときは、be動詞の 後ろに 置きます。
+3) 「〜する ことを」と 言うときは、動詞の 後ろに 置きます。
 = Playing soccer:s|is:b|fun.:a // サッカーを する ことは 楽しいです。
 ~ My hobby is taking pictures. // わたしの しゅみは 写真を とる ことです。
 最初に 置いた とき、「〜する こと」は 1つなので is を 使います。
@@ -955,8 +955,8 @@ x Playing video games are fun. // 「する こと」は 1つなので is です
 to は「これから する こと」を 指します。want も hope も decide も、まだ して いない ことです。だから to です。
 ing は「もう して いる こと」を 指します。enjoy も finish も stop も、もう して いる ことです。だから ing です。
 1) 前の 動詞を 見ます。
-2) まだ して いない ことなら to。
-3) もう して いる ことなら ing。
+2) まだ して いない ことなら、to を 使います。
+3) もう して いる ことなら、ing を 使います。
 = We:s|enjoyed:v|singing.:o // わたしたちは 歌う ことを 楽しみました。
 = I:s|want:v|to sing.:o // わたしは 歌いたいです。
 ~ He finished eating lunch. // 彼は 昼食を 食べ終えました。
@@ -997,7 +997,7 @@ be動詞の かわりに 使える 動詞が あります。後ろに 様子の 
 2) is を looks に かえます。
 = She:s|looks:v|happy.:a // 彼女は うれしそうに 見えます。
 # look と look at
-後ろに 様子が 来たら「〜に 見える」。look at の 後ろに ものが 来たら「〜を 見る」です。
+look の 後ろに 様子が 来たら、「〜に 見える」という 意味です。look at の 後ろに ものが 来たら、「〜を 見る」という 意味です。
 ~ You look tired. // あなたは つかれて いるように 見えます。
 ~ Look at this picture. // この 絵を 見て ください。
 # become の 後ろ
@@ -1013,8 +1013,8 @@ x She is looks happy. // 動詞は 1つです。is を 取ります。
 `# 「人に ものを あげる」
 give の 後ろには、「人」と「もの」の 2つを 続けて 置けます。順番は「人」が 先です。
 1) I gave を 置きます。
-2) 「だれに」を 置きます。him。
-3) 「何を」を 置きます。a book。
+2) 「だれに」を 置きます。「彼に」なので him です。
+3) 「何を」を 置きます。「本を」なので a book です。
 = I:s|gave:v|him:r|a book.:o // わたしは 彼に 本を あげました。
 日本語の「に」「を」は ありません。ならべる 順番だけで、だれに 何を あげたかが 分かります。
 人は「〜を・〜に」の 形（me・him・her・us・them）に します。
@@ -1033,7 +1033,7 @@ x I gave he a book. // 「彼に」は him です。
 `# ものを 先に 言う 言い方
 「本を、彼に」と、ものを 先に 言う ことも できます。その ときは、人の 前に to か for を 置きます。
 1) I gave を 置きます。
-2) ものを 置きます。a book。
+2) ものを 置きます。ここでは a book です。
 3) to と 人を 置きます。
 = I:s|gave:v|a book:o|to him.:r // わたしは 本を 彼に あげました。
 # to か for か
@@ -1061,9 +1061,9 @@ b19:[`# 2つの 文を ならべて つなぐ
 = I:s|was:b|tired,:a|so:c|I went to bed early.:z // わたしは つかれて いたので、早く ねました。
 # えらび方
 1) 前と 後ろの 関係を 考えます。
-2) 続く 話なら and。
-3) 反対の 話なら but。
-4) 前が 理由、後ろが 結果なら so。
+2) 続く 話なら、and を 使います。
+3) 反対の 話なら、but を 使います。
+4) 前が 理由で、後ろが 結果なら、so を 使います。
 ~ I got up at six and made breakfast. // わたしは 6時に 起きて、朝食を 作りました。
 ~ I ran to the station, but I missed the train. // わたしは 駅まで 走りましたが、電車に 乗りおくれました。
 # so と because は 向きが 反対
@@ -1092,7 +1092,7 @@ when・if・because は、すぐ 後ろの 文と ひとかたまりに なり�
 when や if の かたまりの 中では、これからの ことでも will を 使わずに、今の 形で 言います。
 ~ If it rains tomorrow, I will stay home. // もし 明日 雨なら、家に います。
 x If it will rain tomorrow, I will stay home. // if の 中は rains です。
-x When came he, I was reading. // 「だれが」が 先。when he came です。
+x When came he, I was reading. // 「だれが」を 先に 置きます。when he came が 正しい 順番です。
 ? 彼が 来た とき、わたしは 眠って いました。 | I was sleeping [when/if/because] he came.
 ? もし いそがしいなら、手伝います。 | [If] you are busy, I will help you.
 ? もし 明日 雨なら、家に います。（rain） | [If it rains] tomorrow, I will stay home.`,
@@ -1135,7 +1135,7 @@ something・anything・nothing を 説明するときは、後ろに 置きま�
 「大きい」などの 大きさを 先に、「赤い」などの 色を 後に 置きます。
 ~ a big red bag // 大きい 赤い かばん
 x This is new a bag. // a が 先です。
-x new something // something new です。
+x new something // 正しくは something new です。
 ? これは 新しい かばんです。 | This is [a new/new a/new] bag.
 ? この 本は 古いです。（old） | This book is [old].
 ? 何か 新しい もの | [something new]`,
@@ -1146,10 +1146,10 @@ x new something // something new です。
 | ほとんど ない | few books | little water |
 # えらび方
 1) 後ろの ものに s が ついて いるか 見ます。
-2) ついて いれば many・a few・few。
-3) ついて いなければ much・a little・little。
+2) s が ついて いれば、many・a few・few を 使います。
+3) s が ついて いなければ、much・a little・little を 使います。
 # a が あるか ないかで 反対の 意味
-a が あると「少し ある」。a が ないと「ほとんど ない」。a 1つで 気持ちが 反対に なります。
+a が あると「少し ある」という 意味です。a が ないと「ほとんど ない」という 意味です。a 1つで、気持ちが 反対に なります。
 = I:s|have:v|a few friends.:o // わたしには 友だちが 少し います。
 = I:s|have:v|few friends.:o // わたしには 友だちが ほとんど いません。
 few や little には、もう「ない」の 意味が 入って いるので、not は つけません。
@@ -1169,8 +1169,8 @@ x I don't have few friends. // not は いりません。
 | sometimes | ときどき（3回） |
 | never | 決して 〜ない（0回） |
 # 置く 場所
-1) 動きの 動詞の 文なら、動詞の すぐ 前。
-2) be動詞の 文なら、be動詞の すぐ 後ろ。
+1) 動きの 動詞の 文では、動詞の すぐ 前に 置きます。
+2) be動詞の 文では、be動詞の すぐ 後ろに 置きます。
 = He:s|often:k|plays:v|chess.:o // 彼は よく チェスを します。
 = He:s|is:b|often:k|late.:a // 彼は よく おくれます。
 never には「ない」が 入って いるので、not は 使いません。
@@ -1219,7 +1219,7 @@ est の つけ方は er と 同じです。largest・easiest・biggest と な�
 # in と of の 分け方
 | in ＋ 場所・グループ | in Japan・in my class・in my family |
 | of ＋ 数・all | of the three・of all |
-場所や グループの「中」なら in。「3人の うちの」と 数が あれば of です。
+場所や グループの「中」と 言うときは、in を 使います。「3人の うちの」のように 数が あるときは、of を 使います。
 ~ This is the oldest temple in Japan. // これは 日本で いちばん 古い 寺です。
 ~ Aya is the youngest of the five. // アヤは 5人の 中で いちばん 年下です。
 ~ He runs the fastest in his class. // 彼は クラスで いちばん 速く 走ります。
@@ -1262,7 +1262,7 @@ interesting に er を つけると、長くて 言いにくいです。そこ�
 「ゆっくり」の slowly の ように ly が つく ことばも more です。
 ~ Please speak more slowly. // もっと ゆっくり 話して ください。
 x more taller // more と er は いっしょに 使いません。
-x interestinger // more interesting です。
+x interestinger // 正しくは more interesting です。
 ? この 本は あの 本より おもしろいです。 | This book is [more/most/much] interesting than that one.
 ? 彼は 日本で いちばん 有名です。（famous） | He is the [most] famous in Japan.
 ? この 歌は あの 歌より 人気が あります。（popular） | This song is [more popular than] that one.`,
@@ -1295,13 +1295,13 @@ x as taller as // er は つけません。
 = He:s|sings:v|better:k|than me.:k // 彼は わたしより 上手に 歌います。
 = She:s|is:b|the best:a|singer in our school.:n // 彼女は 学校で いちばん 上手な 歌手です。
 1) もとの ことばが good か well か 見ます。
-2) 2つを くらべるなら better。
-3) いちばんなら best。
+2) 2つを くらべるなら、better を 使います。
+3) いちばんと 言うなら、best を 使います。
 ~ I have more books than my brother. // わたしは 兄より 多くの 本を 持って います。
 ~ This is the worst day of my life. // 今日は 人生で いちばん 悪い 日です。
 more には 2つの 使い方が あります。「もっと 多くの」という 意味と、長い ことばの 前に つける しるしです。
-x gooder・more good // better です。
-x He sings more well. // better です。
+x gooder・more good // 正しくは better です。
+x He sings more well. // 正しくは better です。
 ? 彼は わたしより 上手に 歌います。 | He sings [better/gooder/well] than me.
 ? 彼女は いちばん 上手な 選手です。 | She is the [best] player.
 ? わたしは 兄より 多くの 本を 持って います。 | I have [more books than] my brother.`],
@@ -1311,7 +1311,7 @@ b23:[`# 「〜の ほうが 好き」
 2) better を 置きます。
 3) than cats を 置きます。
 = I:s|like:v|dogs:o|better than:k|cats.:k // わたしは ネコより 犬の ほうが 好きです。
-日本語は「ネコより 犬」の 順。英語は「犬、ネコより」の 順です。than の 後ろが、それほど 好きでは ない ほうです。
+日本語は「ネコより 犬」の 順です。英語は「犬、ネコより」の 順です。than の 後ろに、それほど 好きでは ない ほうを 置きます。
 # 「いちばん 好き」
 better を the best に かえます。
 = I:s|like:v|summer:o|the best:k|of all the seasons.:k // わたしは すべての 季節の 中で 夏が いちばん 好きです。
@@ -1357,7 +1357,7 @@ x Which do you like the best, dogs or cats? // 2つなので better です。
 = It:s|is getting:v|warmer and warmer.:a // だんだん 暖かく なって います。
 長い ことばなら more and more です。
 ~ The song is getting more and more popular. // その 歌は ますます 人気に なって います。
-x one of the oldest city // cities です。
+x one of the oldest city // 正しくは cities です。
 x one of oldest cities // the が 必要です。
 ? 京都は いちばん 古い 町の 1つです。 | Kyoto is one of the oldest [cities/city/a city].
 ? 彼は いちばん 上手な 選手の 1人です。 | He is [one] of the best players.
@@ -1377,8 +1377,8 @@ b24:[`# 時に つける ことば
 | for two weeks | 2週間（数の 長さ） |
 | during the vacation | 休みの 間に（名前の ある 期間） |
 = I:s|stayed:v|there:p|for two weeks.:w // わたしは そこに 2週間 いました。
-1) 「までに」か「までずっと」か 考えます。「ずっと」を 入れて 自然なら until。
-2) 後ろが 数なら for、名前の ある 期間なら during。
+1) 「までに」か「まで ずっと」か 考えます。「ずっと」を 入れて 自然なら、until を 使います。
+2) 後ろが 数なら、for を 使います。名前の ある 期間なら、during を 使います。
 x during two weeks // 数の 長さは for です。
 x Come home until six. // 「までに」なので by です。
 ? 日曜日に | [on/at/in] Sunday
@@ -1403,8 +1403,8 @@ x Come home until six. // 「までに」なので by です。
 | along | 〜に そって |
 | through | 〜を 通りぬけて |
 1) 止まって いるのか、動いて いるのか 考えます。
-2) 止まって いれば in・at・on など。
-3) 動いて いれば to・into・along など。
+2) 止まって いるなら、in・at・on などを 使います。
+3) 動いて いるなら、to・into・along などを 使います。
 ~ He ran into the room. // 彼は 部屋の 中へ 走って 入りました。
 ~ We walked along the river. // わたしたちは 川に そって 歩きました。
 ~ She is standing in front of the door. // 彼女は ドアの 前に 立って います。
@@ -1435,19 +1435,19 @@ x between three friends // 3人以上は among です。
 ~ I was waiting for the bus. // わたしは バスを 待って いました。
 ~ I am interested in music. // わたしは 音楽に 興味が あります。
 「音楽を 聞く」は listen music では ありません。to を わすれない ように しましょう。
-x I listened music. // listened to music です。
-x I am waiting the bus. // waiting for です。
+x I listened music. // 正しくは listened to music です。
+x I am waiting the bus. // 正しくは waiting for です。
 ? 英語で | [in/by/with] English
 ? わたしは かぎを さがして います。 | I am looking [for] my key.
 ? わたしは 音楽に 興味が あります。（interested） | I am [interested in] music.`],
 b25:[`# 「される」側を 主役に する
-「わたしたちは この 部屋を そうじします」を、部屋を 主役に して 言うと「この 部屋は そうじされます」。部屋は 自分では そうじを しません。「される」側です。
+「わたしたちは この 部屋を そうじします」という 文を 考えましょう。部屋を 主役に して 言うと、「この 部屋は そうじされます」に なります。部屋は、自分では そうじを しません。「される」側です。
 | する | We clean this room. |
 | される | This room is cleaned. |
 # 作り方
-1) 「される」ものを 最初に 置きます。This room。
-2) be動詞を 置きます。is。
-3) 動詞の 3つ目の 形を 置きます。cleaned。
+1) 「される」ものを 最初に 置きます。ここでは This room です。
+2) be動詞を 置きます。部屋は 1つなので is です。
+3) 動詞の 3つ目の 形を 置きます。clean の 3つ目の 形は cleaned です。
 = This room:s|is cleaned:v|by us.:y // この 部屋は わたしたちに よって そうじされます。
 # 動詞の 3つ目の 形（過去分詞）
 ed の 動詞は、過去の 形と 同じです。形が かわる 動詞は、3つ セットで おぼえます。
@@ -1463,7 +1463,7 @@ x English is spoke here. // 3つ目の 形の spoken です。
 ? 英語は ここで 話されて います。（speak） | English is [spoken] here.
 ? この 車は 日本で 作られて います。（make） | This car [is made] in Japan.`,
 `# いつの ことかは be動詞で
-「される」の 形は be動詞 ＋ 3つ目の 形。かわるのは be動詞だけです。
+「される」の 形は、be動詞 ＋ 3つ目の 形で 作ります。かわるのは be動詞だけです。
 | 今 | This house is used. |
 | 過去 | This house was built. |
 | これから | A house will be built. |
@@ -1473,8 +1473,8 @@ x English is spoke here. // 3つ目の 形の spoken です。
 be動詞の 文なので、いつもの やり方です。did は 使いません。
 = It:s|isn't used:v|now.:w // それは 今 使われて いません。
 = Is:b|it:s|used:v|now?:w // それは 今 使われて いますか。
-1) 打ち消すなら、be動詞の 後ろに not。
-2) たずねるなら、be動詞を 前に。
+1) 打ち消すときは、be動詞の 後ろに not を 置きます。
+2) たずねるときは、be動詞を 前に 出します。
 3) 3つ目の 形は そのまま 残します。
 ~ When was it built? // それは いつ 建てられましたか。
 ~ It was built ten years ago. // 10年前に 建てられました。

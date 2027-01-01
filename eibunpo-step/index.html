@@ -236,10 +236,10 @@ const GN={s:1,b:2,c:3},DATA={dict:{}};
   const f=c=>c?[c[0]+'.mp3',c[1],c[2]]:null,W=(v,t)=>f(WORDAUDIO[v+'|'+t]);
   for(const w in WORDS){const cap=/^(i|tv|english|japanese|chinese|french|american)$/.test(w)||/曜日$|\(名\)\d+月$/.test(WORDS[w])||PLACE.has(w);DATA.dict[w]={w:w==='tv'?'TV':cap?w[0].toUpperCase()+w.slice(1):w,t:WORDS[w],c:W('en',w)}}
   DATA.good=W('ja','よくできました！');DATA.score=['とても良いです。','良いです。','あと少し。もう一度、言ってみましょう。'].map(t=>W('ja',t));
-  for(const u of UNITS){const a=AUDIO[u.id],m={};if(a)clipsOf(u).forEach((k,i)=>m[k]=[u.id+'.mp3',a[i*2],a[i*2+1]]);const A=(v,t)=>m[v+'|'+t]||null;
+  for(const u of UNITS){const a=AUDIO[u.id],m={};if(a)allClips(u).forEach((k,i)=>{if(a[i*3+1])m[k]=[u.id+(a[i*3]?'r':'')+'.mp3',a[i*3+1],a[i*3+2]]});const A=(v,t)=>m[v+'|'+t]||null;
     u.talk.forEach(k=>k.say.forEach(x=>x.c=A(x.v,x.t)));u.ex.forEach(e=>e.c=A('en',e.en));
     u.quiz.forEach(q=>{q.u=u;q.wc=q.why.map(w=>A('ja',w));q.c_en=A('en',q.en)});u.drill.forEach(d=>{d.c=A('en',d.en);d.hc=A('ja',d.hint)});
-    {const a=AUDIO[u.id+'r'],r=u.rc={};if(a)readClips(u).forEach((k,i)=>r[k]=[u.id+'r.mp3',a[i*2],a[i*2+1]])}
+    u.rc=m;
     u.write.forEach(d=>{d.c=A('en',full(d))});u.dlg.lines.forEach(l=>l[3]=A('en',l[1]))}}
 function full(d){return fullOf(d)}
 {
@@ -329,7 +329,7 @@ function segMarks(){const q=LS.get('prog',{})[U.key]||{};document.querySelectorA
 function vRead(g){const L=readOf(U.id,g-1),Q=L.filter(x=>x.k==='q'),N=U.segs.length,C=s=>U.rc[s[0]+'|'+s[1]]||null,rd=$('#rd');let ok=0;
   rd.innerHTML=`<section class="rd"><div class="rdh"><h2>📖 ステップ${g} くわしい説明</h2><button class="btn" id="rp">▶ 読み上げる</button></div>${readHTML(L,esc,words,blocks)}</section>
   <section class="rd" id="tqs"><div class="rdh"><h2>✏️ やってみよう（3問）</h2></div>`+Q.map((q,i)=>{const n=q.o[0].split(' ').length;return `<form class="tq" data-i="${i}"><div class="jp">${i+1}. ${esc(q.jp)}</div><div class="en">${esc(q.q).replace('＿','<span class="gap">&nbsp;</span>')}</div>`+(q.o.length>1?mix([0,1,2]).map(k=>`<button type="button" class="ch" data-i="${k}">${esc(q.o[k])}</button>`).join(''):`<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':'単語を 1つ 書く'}"><div class="acts"><button class="go">答え合わせ</button></div>`)+`<div class="fb" aria-live="polite"></div></form>`}).join('')+`<div id="tqe"></div></section>`;
-  const el=i=>rd.querySelector(`.ri[data-i="${i}"]`),un=()=>rd.querySelectorAll('.now').forEach(e=>e.classList.remove('now'));let on=false;$('#rp').hidden=!Object.keys(U.rc).length;const rp=$('#rp'),lab=()=>rp.textContent=on?'❚❚ 止める':'▶ 読み上げる';
+  const el=i=>rd.querySelector(`.ri[data-i="${i}"]`),un=()=>rd.querySelectorAll('.now').forEach(e=>e.classList.remove('now'));let on=false;$('#rp').hidden=!L.every(x=>x.k==='q'||readSay(x).every(C));const rp=$('#rp'),lab=()=>rp.textContent=on?'❚❚ 止める':'▶ 読み上げる';
   rp.onclick=async()=>{if(on&&playing){stop();un();on=false;return lab()}stop();const my=tok;on=playing=true;$('#pl').textContent='▶ 図で 聞く';lab();
     for(const [i,x] of L.entries()){if(x.k==='q')break;un();const e=el(i);e.classList.add('now');const r=e.getBoundingClientRect();if(r.bottom>innerHeight-40||r.top<0)scrollTo({top:scrollY+r.top-innerHeight*.25,behavior:'smooth'});
       for(const s of readSay(x)){await play(C(s),my);if(my!==tok){un();on=false;return lab()}}
@@ -345,7 +345,7 @@ function vRead(g){const L=readOf(U.id,g-1),Q=L.filter(x=>x.k==='q'),N=U.segs.len
   rd.querySelectorAll('.tq').forEach(f=>{const q=Q[+f.dataset.i];let miss=0;
     f.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(b.dataset.i==='0'){b.classList.add('ok');good(f,q)}else{b.classList.add('ng');b.disabled=true;bad(f,'もう一度 えらびましょう。')}});
     f.onsubmit=e=>{e.preventDefault();const inp=f.querySelector('input');if(!inp||inp.disabled)return;const v=inp.value.trim();if(!v)return inp.focus();
-      if([q.o[0],q.en].some(a=>wnorm(a)===wnorm(v)))good(f,q);else{miss++;bad(f,miss>1?`答えは <b style="font-family:system-ui,sans-serif">${esc(q.o[0])}</b> です。見ながら 書いて みましょう。`:'直して、もう一度 答え合わせを しましょう。')}}});
+      if([q.o[0],q.en,...q.alt].some(a=>wnorm(a)===wnorm(v)))good(f,q);else{miss++;bad(f,miss>1?`答えは <b style="font-family:system-ui,sans-serif">${esc(q.o[0])}</b> です。見ながら 書いて みましょう。`:'直して、もう一度 答え合わせを しましょう。')}}});
   segMarks()}
 
 /* ---- 例文 ---- */

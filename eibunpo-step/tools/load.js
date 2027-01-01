@@ -1,8 +1,11 @@
 // units.js と units/*.js を まとめて 読む（node tools/load.js で 点検）
 const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.join(__dirname,'..');
 const files=['units.js',...fs.readdirSync(R+'/units').filter(f=>f.endsWith('.js')).sort().map(f=>'units/'+f)];
-const {UNITS,WORDS,full,clipsOf,READ,readOf,readClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,readOf,readClips})',{});
-module.exports={UNITS,WORDS,full,clipsOf,readClips,readOf,files};
+const {UNITS,WORDS,full,clipsOf,READ,readOf,readClips,allClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,readOf,readClips,allClips})',{});
+const clipsIn=id=>{const f=R+'/sprite/'+id+'.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[]};
+// sprite/<単元>r に 入れる 文: sprite/<単元> に まだ ない もの
+const restClips=u=>{const h=new Set(clipsIn(u.id).map(c=>c[0]));return allClips(u).filter(k=>!h.has(k))};
+module.exports={UNITS,WORDS,full,clipsOf,readClips,allClips,clipsIn,restClips,readOf,files};
 if(require.main===module){
   const e=[],miss={},A=process.argv.slice(2),US=UNITS.filter(u=>!A.length||A.includes(u.id));
   const ROLE=/^[svobnaptdmqkchyfrwzjx]$/;

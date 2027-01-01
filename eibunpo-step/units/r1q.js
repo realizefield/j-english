@@ -158,7 +158,7 @@ s16:[`? 7時30分です。 | [It/This/Now] is seven thirty.
 ? わたしは 6時に 起きます。 | I get up [at six].`,
 `? 月曜日です。 | It is [Monday/monday/a Monday].
 ? 今日は 何曜日ですか。 | What [day] is it today?
-? わたしは 日曜日に テニスを します。 | I play tennis [on Sunday].`,
+? わたしは 日曜日に テニスを します。 | I play tennis [on Sunday=on Sundays].`,
 `? 5月5日です。 | It is May [fifth/five/fiveth].
 ? 6月1日です。 | It is June [first].
 ? わたしの たん生日は 5月です。 | My birthday is [in May].`,
@@ -205,8 +205,8 @@ s20:[`? わたしは 泳げます。 | I can [swim/swims/to swim].
 ? 彼は 運転できません。（drive） | He [can't] drive.
 ? 彼女は 料理が できません。（cook） | She [can't cook].`,
 `? あなたは 泳げますか。 | [Can/Do/Are] you swim?
-? この ペンを 使っても いい？ | [Can] I use this pen?
-? わたしを 手伝って くれる？ | [Can you help] me?`],
+? この ペンを 使っても いい？ | [Can=May] I use this pen?
+? わたしを 手伝って くれる？ | [Can you help=Will you help=Could you help] me?`],
 s21:[`? わたしは 本を 読んで います。 | I am [reading/read/reads] a book.
 ? 彼は 走って います。 | He [is] running.
 ? 彼らは 料理を して います。（cook） | They [are cooking].`,
