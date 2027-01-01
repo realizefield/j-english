@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>リスニング得点アップ練習</title>
+<meta name="claude:search" content="高校入試英語のリスニング練習。音声に合わせて英文に印がつき、矢印が聞くポイントを指す。8つの型と質問の聞き方。">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1b1f24,#eef1f4);--sub:light-dark(#5b6470,#a4adb8);
+--line:light-dark(#d5dce5,#39414b);--card:light-dark(#f4f7fb,#1b1f25);--main:light-dark(#1a56a0,#7db2f2);
+--ok:light-dark(#2b8a3e,#69c77c);--ng:light-dark(#d12c2c,#ff8787);--okb:light-dark(#e9f7ec,#17301d);--ngb:light-dark(#fdecec,#381b1b);--tip:light-dark(#fff6d6,#332b10);--mark:light-dark(#ffe066,#7a5d00)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 'BIZ UDPGothic','Hiragino Sans','Meiryo',sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #f59f00;outline-offset:2px}
+header{background:#1a56a0;color:#fff;padding:14px 16px 0}
+.wrap{max-width:760px;margin:0 auto}
+header .top{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:32px;font-size:14px}
+header .top button{background:none;border:2px solid #ffffff90;color:#fff;border-radius:99px;padding:5px 16px;min-height:40px}
+h1{font-size:clamp(22px,5.6vw,30px);line-height:1.3;margin:8px 0 14px;text-wrap:balance}
+h1 small{display:block;font-size:15px;font-weight:400}
+nav{display:flex;gap:4px}
+nav button{flex:1;border:0;background:#ffffff26;color:#fff;padding:9px 4px;border-radius:10px 10px 0 0;font-size:15px;min-height:46px}
+nav button.on{background:var(--bg);color:var(--ink);font-weight:700}
+main{padding:18px 16px 80px}
+h2{font-size:clamp(20px,5vw,25px);line-height:1.4;margin:6px 0 12px;text-wrap:balance}
+p{margin:0 0 10px}
+.goal{background:var(--tip);border-radius:14px;padding:14px 18px;margin:0 0 20px}
+.goal b.n{font-size:30px;line-height:1.2}
+.list{display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.list button{width:100%;text-align:left;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px}
+.list button:hover{border-color:var(--main)}
+.list .no{width:34px;height:34px;border-radius:50%;background:#1a56a0;color:#fff;display:grid;place-items:center;font-weight:700}
+.list b{font-size:18px}.list small{display:block;color:var(--sub);font-size:14px;line-height:1.5}
+.pc{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;font-size:15px;line-height:1.35}.pc.clear{color:var(--ok)}
+.eye{border:2px solid #f59f00;border-radius:14px;margin:0 0 18px;overflow:hidden}
+.eye summary{background:#ffd43b;color:#1b1f24;font-weight:700;padding:8px 16px;cursor:pointer;min-height:44px}
+.eye dl{margin:0;padding:10px 16px;display:grid;grid-template-columns:minmax(6.5em,auto) 1fr;gap:6px 14px;font-size:16px}
+.eye dt{font-weight:700;color:var(--main)}.eye dd{margin:0}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.pills button{min-width:42px;height:42px;padding:0 8px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700}
+.pills .on{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.pills .o{background:var(--okb);color:var(--ok)}.pills .x{background:var(--ngb);color:var(--ng)}
+.src{display:inline-block;background:#c92a2a;color:#fff;font-weight:700;border-radius:8px;padding:3px 12px;margin:0 0 10px;font-size:15px}
+.before{background:var(--tip);border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.before b{display:block}
+.q{font-weight:700}
+.ctl:not([hidden]){display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.btn{border:2px solid var(--main);background:var(--bg);color:var(--main);font-weight:700;border-radius:12px;padding:9px 16px;min-height:48px}
+.btn.p{background:#1a56a0;border-color:#1a56a0;color:#fff}.btn:disabled{opacity:.45;cursor:default}
+.btn.play::before{content:"";display:inline-block;border-left:13px solid;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-right:9px;vertical-align:-2px}
+.btn.play.busy::before{border:0;width:13px;height:14px;background:currentColor}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.pics.n3{grid-template-columns:repeat(3,1fr)}@media(max-width:520px){.pics.n3{grid-template-columns:1fr 1fr}}
+.pic{position:relative;border:3px solid var(--line);border-radius:12px;padding:0;background:#fff;overflow:hidden;display:block;text-align:left}
+svg.f{display:block;width:100%;height:auto;font-family:'BIZ UDPGothic','Hiragino Sans','Meiryo',sans-serif}
+.pic .k{position:absolute;left:0;top:0;background:#1b1f24;color:#fff;font-weight:700;padding:1px 10px;border-radius:0 0 10px 0;z-index:1}
+.pic .num{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;background:#1a56a0;color:#fff;font-weight:700;font-size:20px;display:grid;place-items:center}
+button.pic:hover:not(:disabled){border-color:var(--main)}
+.one{max-width:440px;margin:12px auto;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.chs{display:grid;gap:8px;margin:12px 0}
+.chs.sm{grid-template-columns:repeat(auto-fit,minmax(70px,1fr))}
+.ch{display:flex;gap:10px;align-items:center;flex-wrap:wrap;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;min-height:50px}
+.ch:hover:not(:disabled){border-color:var(--main)}.ch:disabled,.pic:disabled{cursor:default}
+.ch .k{font-weight:700;color:var(--main)}.ch u{text-decoration:none;font-weight:700;border-bottom:3px solid #f59f00}
+.sel{border-color:var(--main)!important;box-shadow:0 0 0 2px var(--main)}
+.good{border-color:var(--ok)!important;box-shadow:0 0 0 2px var(--ok)}.ch.good{background:var(--okb)}
+.bad{border-color:var(--ng)!important}.ch.bad{background:var(--ngb)}
+.good>.k::before{content:"○ "}.bad>.k::before{content:"✕ "}
+.ch.good>.k{color:var(--ok)}.ch.bad>.k{color:var(--ng)}
+.ca{display:none;background:#ffd43b;color:#1b1f24;font-weight:700;font-size:14.500px;border-radius:6px;padding:1px 9px;position:relative;margin-left:14px}
+.ca::before{content:"";position:absolute;left:-14px;top:50%;translate:0 -50%;border-right:14px solid #e03131;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.ca.on{display:inline-block;animation:pop .3s}
+.ar{display:none}.ar.on{display:block;animation:pop .35s;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:none}}
+.en{font-family:system-ui,'Segoe UI',Arial,sans-serif}
+.scr{background:var(--card);border-radius:14px;padding:14px 16px 12px;margin:12px 0}
+.ln{display:flex;gap:10px;align-items:baseline;margin:0 0 6px}
+.who{flex:none;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;background:#1a56a0;color:#fff}.who.F{background:#b8325a}.who.Q{background:#495057}
+.tx{font-size:clamp(18px,4.8vw,22px);line-height:1.5}
+.w{display:inline-block;border-radius:5px;padding:0 2px;margin:0 1px}
+.fo{display:inline-block;vertical-align:bottom;text-align:left}
+.nt{display:block;font:700 13px/1.35 'BIZ UDPGothic','Hiragino Sans','Meiryo',sans-serif;color:#c92a2a;color:light-dark(#c92a2a,#ffa8a8);min-height:1.35em;padding-left:2px}
+.nt:not(:empty)::after{content:"▼";display:block;font-size:11px;line-height:1}
+.fo .w{background:linear-gradient(transparent 55%,var(--mark) 55%);font-weight:700}
+.rev .w:not(.on){color:transparent;background:none;box-shadow:inset 0 -2px var(--line)}
+.rev .fo:not(.hit) .nt{visibility:hidden}.fo.hit .nt{animation:pop .3s}
+.w.now{background:#ffd43b!important;color:#1b1f24!important}
+.jl span.now{font-weight:700;background:linear-gradient(transparent 60%,var(--mark) 60%)}
+.jl span{display:block;margin:0 0 4px}
+.memo{white-space:pre-line;border:2px dashed var(--sub);border-radius:12px;padding:12px 16px;margin:12px 0;font-size:18px}
+.part{margin:14px 0;border-top:1px solid var(--line);padding-top:12px}
+.part .chs{margin:8px 0}
+input[type=text],textarea{width:100%;font-size:19px;padding:10px 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
+.res{border-radius:14px;padding:14px 18px;margin:16px 0}
+.res.o{background:var(--okb)}.res.x{background:var(--ngb)}.res.m{background:var(--card)}
+.res h3{margin:0 0 6px;font-size:21px}.res.o h3{color:var(--ok)}.res.x h3{color:var(--ng)}
+.tp{background:var(--tip);border-radius:12px;padding:10px 14px;margin:10px 0}.tp b{display:block}
+.jp{color:var(--sub);font-size:16px}
+.nx{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.wd{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin:12px 0}
+.wd button{text-align:left;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px}
+.wd .en{font-size:20px;font-weight:700;display:block}.wd small{font-size:15px;color:var(--sub)}.wd .now{background:#ffd43b;color:#1b1f24;border-color:#f59f00}.wd .now small{color:#1b1f24}
+.demo{border-bottom:2px solid var(--line);padding:0 0 22px;margin:0 0 24px}
+.bar{height:22px;border-radius:99px;background:var(--line);position:relative;margin:30px 0 14px}.bar i{display:block;height:100%;border-radius:99px;background:var(--main)}
+.bar::after{content:"目標 8割";position:absolute;left:80%;top:-25px;translate:-50%;font-size:14px;font-weight:700;white-space:nowrap}.bar::before{content:"";position:absolute;left:80%;top:-3px;bottom:-3px;width:3px;background:#e03131}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.chk input{width:24px;height:24px;flex:none;margin-top:2px}
+footer{color:var(--sub);font-size:14px;padding:0 16px 40px}
+#say{position:fixed;left:50%;bottom:20px;translate:-50%;background:#1b1f24;color:#fff;border-radius:12px;padding:10px 18px;max-width:90vw;opacity:0;pointer-events:none;transition:opacity .2s}#say.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="top" id="top"></div><h1 id="h1"></h1><nav id="nav"></nav></div></header>
+<main class="wrap" id="m"></main>
+<footer class="wrap">音声：VOICEVOX:四国めたん（日本語）、Kokoro（英語）　問題・絵はすべて新しく作ったものです。</footer>
+<div id="say" role="status"></div>
+<script src="pics.js"></script>
+<script src="data.js"></script>
+<script src="timing.js"></script>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],KA='アイウエオ';
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const ARR=v=>v==null?[]:Array.isArray(v)?v:[v];
+/* ── 記録 ── */
+let S={};try{S=JSON.parse(localStorage.getItem('lis1'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('lis1',JSON.stringify(S))}catch(e){}};
+const keys=u=>[...u.prac.map((x,i)=>'p'+i),...u.test.items.map((x,i)=>'t'+i)];
+const item=(u,k)=>(k[0]==='p'?u.prac:u.test.items)[+k.slice(1)];
+const size=x=>x.parts?x.parts.length:1;
+const score=u=>{let g=0,n=0,d=0,re=0;for(const k of keys(u)){const r=S[u.id+k];n+=size(item(u,k));if(r){g+=r[0];d++;if(r[1]>1)re=1}}return{g,n,d,all:d===keys(u).length,pc:Math.floor(g/n*100),re}};
+/* ── 音声 ── */
+const au=new Audio();let raf=0,cur=null,run=0;
+function stop(){run++;cancelAnimationFrame(raf);au.pause();if(cur){cur.btn&&cur.btn.classList.remove('busy');const c=cur;cur=null;c.end&&c.end(false)}}
+function play(id,o={}){stop();const r=++run;cur=o;o.btn&&o.btn.classList.add('busy');
+ const fin=ok=>{if(r!==run)return;cancelAnimationFrame(raf);au.pause();cur=null;o.btn&&o.btn.classList.remove('busy');o.end&&o.end(ok)};
+ const src='audio/'+id+'.mp3';if(au.getAttribute('src')!==src)au.src=src;
+ au.onended=()=>fin(true);au.onerror=()=>{if(r===run){say('音声を読みこめませんでした。もう一度おしてください。');fin('err')}};
+ const go=()=>{if(r!==run)return;au.currentTime=o.from||0;au.playbackRate=o.rate||1;au.play().then(()=>{const t=()=>{if(r!==run)return;const c=au.currentTime;o.tick&&o.tick(c);if(o.to&&c>=o.to)return fin(true);raf=requestAnimationFrame(t)};t()}).catch(()=>{if(r===run){say('音声を再生できませんでした。もう一度おしてください。');fin('err')}})};
+ if(au.readyState>0)go();else{au.onloadedmetadata=go;au.load()}}
+let st;function say(t){const e=$('#say');e.textContent=t;e.classList.add('on');clearTimeout(st);st=setTimeout(()=>e.classList.remove('on'),3200)}
+/* ── 英文（印つき） ── */
+const seg=t=>{const o=[];let m;const r=/\{([^|}]*)(?:\|([^}]*))?\}|([^{]+)/g;while(m=r.exec(t))o.push(m[3]!==undefined?{t:m[3]}:{t:m[1],f:1,n:m[2]||''});return o};
+/* 単語の番号は「空白で区切った語」。印の直後の . や ? は前の語につける */
+function script(x){let wi=-1,fi=-1;const many=new Set(x.a.map(l=>l[0])).size>1;
+ return `<div class="scr en" lang="en">${x.a.map(([v,t])=>{let fresh=true,h='';
+  for(const s of seg(t)){let inner='';
+   const ps=s.t.split(/(\s+)/).filter(p=>p!=='');
+   for(const p of ps){if(/^\s+$/.test(p)){inner+=' ';fresh=true;continue}if(fresh){wi++;fresh=false}inner+=`<span class="w" data-w="${wi}">${esc(p)}</span>`}
+   if(s.f){fi++;h+=`<span class="fo" data-f="${fi}"><i class="nt" lang="ja">${esc(s.n)}</i>${inner}</span>`}else h+=inner}
+  return `<div class="ln">${many?`<span class="who ${v}" lang="ja">${{F:'女',M:'男',Q:'質問'}[v]}</span>`:''}<div class="tx">${h.replace(/<\/span><span class="w" data-w="(\d+)">([.,?!"']+)<\/span>/g,'</span><span class="w" data-w="$1" style="padding-left:0;margin-left:-2px">$2</span>')}</div></div>`}).join('')}</div>`}
+/* 音声に合わせて印と矢印を動かす。cue=false なら矢印は出さない */
+function kara(box,id,o={}){const sc=$('.scr',box),ws=$$('.w',sc),fo=$$('.fo',sc),T=TM[id].w;
+ sc.classList.add('rev');ws.forEach(w=>w.classList.remove('on','now'));fo.forEach(f=>f.classList.remove('hit'));if(o.cue)$$('[data-cue]',box).forEach(a=>a.classList.remove('on'));
+ const at=t=>{ws.forEach(w=>{const[a,b]=T[+w.dataset.w];w.classList.toggle('on',t>=a-.06);w.classList.toggle('now',t>=a-.06&&t<b-.04)});
+  fo.forEach(f=>{const a=T[+$('.w',f).dataset.w][0];if(t>=a-.06&&!f.classList.contains('hit')){f.classList.add('hit');if(o.cue)$$(`[data-cue="${f.dataset.f}"]`,box).forEach(e=>e.classList.add('on'))}})};
+ return{tick:at,done(){at(1e9);sc.classList.remove('rev')}}}
+/* ── 絵と矢印 ── */
+function fig(p,ars=[]){const s=p.s||p,w=p.w||200,h=p.h||150,F=w>200?15:17,put=[],tips=ars.filter(a=>!a.r&&!a.b).map(a=>[a.x,a.y]);
+ const dirs=[[0,-1],[.75,-.7],[-.75,-.7],[1,0],[-1,0],[.75,.7],[-.75,.7],[0,1]];
+ const g=ars.map(a=>{const C=`<g class="ar${a.on?' on':''}" ${a.cue!==undefined?`data-cue="${a.cue}"`:'data-look'}>`,hd=(x,y,an)=>`<path d="M0 0L-15 -9V9z" transform="translate(${x} ${y}) rotate(${an.toFixed(1)})" fill="#e03131" stroke="#fff" stroke-width="1.5"/>`;
+  if(a.b)return `${C}<rect x="${a.b[0]}" y="${a.b[1]}" width="${a.b[2]}" height="${a.b[3]}" rx="5" fill="#ffd43b55" stroke="#e03131" stroke-width="3"/></g>`;
+  if(a.r){const q=a.r,e=q[q.length-1],f=q[q.length-2],an=Math.atan2(e[1]-f[1],e[0]-f[0]),d='M'+[...q.slice(0,-1),[e[0]-9*Math.cos(an),e[1]-9*Math.sin(an)]].map(v=>v.join(' ')).join('L');return `${C}<path d="${d}" fill="none" stroke="#e03131" stroke-width="7" stroke-linejoin="round"/>${hd(e[0],e[1],an*180/Math.PI)}</g>`}
+  const bw=[...a.t].reduce((n,c)=>n+(c<'\x7f'?.62:1),0)*F+12,bh=F+8;let best=null;
+  for(const L of a.l?[a.l]:[30,44,22])for(const[dx,dy]of a.d?[a.d]:dirs){const tx=a.x+dx*L,ty=a.y+dy*L;let bx=tx+(dx>.1?0:dx<-.1?-bw:-bw/2),by=ty+(dy>.1?0:dy<-.1?-bh:-bh/2);const ox=bx;bx=Math.max(2,Math.min(w-bw-2,bx));by=by;
+   let c=(by<2||by+bh>h-2?100:0)+Math.abs(ox-bx)*(Math.abs(dx)>.1?1.5:.3);
+   for(const q of put)if(bx<q[0]+q[2]&&bx+bw>q[0]&&by<q[1]+q[3]&&by+bh>q[1])c+=80;
+   for(const q of tips)if(q[0]>bx-4&&q[0]<bx+bw+4&&q[1]>by-4&&q[1]<by+bh+4)c+=40;
+   c+=(a.d?0:dirs.findIndex(d=>d[0]===dx&&d[1]===dy))*1.5+(L===30?0:5);if(!best||c<best.c)best={c,bx,by,tx,ty,dx,dy}}
+  put.push([best.bx,best.by,bw,bh]);const{bx,by,tx,ty}=best,an=Math.atan2(a.y-ty,a.x-tx)*180/Math.PI;
+  return `${C}<path d="M${tx} ${ty}L${a.x-(a.x-tx)*.4} ${a.y-(a.y-ty)*.4}" stroke="#fff" stroke-width="9"/><path d="M${tx} ${ty}L${a.x-(a.x-tx)*.3} ${a.y-(a.y-ty)*.3}" stroke="#e03131" stroke-width="5"/>${hd(a.x,a.y,an)}${a.t?`<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="5" fill="#ffd43b" stroke="#1b1f24" stroke-width="1"/><text x="${bx+bw/2}" y="${by+bh/2+F*.36}" text-anchor="middle" font-size="${F}" font-weight="700" fill="#1b1f24">${a.t}</text>`:''}</g>`}).join('');
+ return `<svg class="f" viewBox="0 0 ${w} ${h}" aria-hidden="true">${s}${g}</svg>`}
+/* x の矢印を、絵 p（1枚だけのときは undefined）か選択肢 c ごとに集める */
+function arrows(x,mode){const o=[];if(mode==='look')(x.look||[]).forEach(a=>o.push({...a,on:1}));else for(const k in x.cue||{})ARR(x.cue[k]).forEach(a=>o.push({...a,cue:k}));return o}
+const diff=t=>esc(t).replace(/\[([^\]]+)\]/g,'<u>$1</u>'),nod=t=>esc(t).replace(/[\[\]]/g,'');
+const isJ=t=>/[ぁ-んァ-ヶ一-龠]/.test(t);
+/* ── 画面 ── */
+let V={};/* {u,step,k} */
+const M=$('#m'),STEP=['ことばと音','コツ','練習','実戦'];
+function head(u){$('#top').innerHTML=u?'<button id="home">単元の一覧</button><span>目標 8割</span>':'<span>高校入試英語</span>';
+ $('#h1').innerHTML=u?`<small>${u.type}</small>${u.name}`:'リスニング得点アップ練習';
+ $('#nav').innerHTML=u?STEP.map((s,i)=>`<button data-s="${i}" class="${V.step===i?'on':''}" ${V.step===i?'aria-current="step"':''}>${s}</button>`).join(''):'';
+ if(u){$('#home').onclick=()=>go({});$$('#nav button').forEach(b=>b.onclick=()=>go({u:u.id,step:+b.dataset.s}))}}
+function go(v,keep){stop();$('#say').classList.remove('on');V=v;const u=D.find(x=>x.id===v.u);if(!keep)try{history.replaceState(null,'',u?'#'+u.id:'#')}catch(e){}head(u);if(!u)home();else[words,demo,()=>quiz(u,'p'),()=>quiz(u,'t'),()=>result(u)][v.step||0](u);scrollTo(0,0)}
+function home(){const all=D.map(score),cl=all.filter(s=>s.all&&s.pc>=80).length;
+ M.innerHTML=`<div class="goal"><p>目標は <b class="n">8割</b> です。</p><p style="margin:0">全部を聞き取らなくてもだいじょうぶです。点になる1か所をねらって聞きます。10問中8問の正解で、その単元は合格です。</p></div>
+ <p>音声に合わせて英文が現れ、聞くポイントに印と矢印が出ます。1番から順番に進むのがおすすめです。${cl?`<b>今、${cl}単元が合格です。</b>`:''}</p>
+ <ol class="list">${D.map((u,i)=>{const s=all[i];return `<li><button data-u="${u.id}"><span class="no">${i+1}</span><span><b>${u.name}</b><small>${u.type}　${u.sub}</small></span><span class="pc ${s.all&&s.pc>=80?'clear':''}">${s.d?s.all?s.pc>=80?'合格<br>'+s.pc+'%':s.pc+'%':s.d+'/'+keys(u).length:''}</span></button></li>`}).join('')}</ol>`;
+ $$('[data-u]',M).forEach(b=>b.onclick=()=>go({u:b.dataset.u,step:0}))}
+const eye=(u,open)=>`<details class="eye" ${open?'open':''}><summary>ここに注意</summary><dl>${u.eye.map(e=>`<dt>${e[0]}</dt><dd>${e[1]}</dd>`).join('')}</dl></details>`;
+function words(u){const id=u.id+'w';M.innerHTML=`<p>${u.goal}</p><h2>まず、よく出ることばの音に慣れます</h2><p>ことばをおすと、音が聞けます。聞いたあとに、声に出してまねをします。</p>
+ <div class="ctl"><button class="btn p play" id="all">全部聞く</button></div><div class="wd">${u.words.map((w,i)=>`<button data-i="${i}"><span class="en" lang="en">${w[0]}</span><small>${w[1]}</small></button>`).join('')}</div><div class="nx"><button class="btn p" id="nx">コツへ進む</button></div>`;
+ const B=$$('.wd button'),L=TM[id].l,cl=()=>B.forEach(b=>b.classList.remove('now'));
+ B.forEach((b,i)=>b.onclick=()=>play(id,{from:Math.max(0,L[i][0]-.03),to:L[i][1]+.05,tick:()=>b.classList.add('now'),end:cl}));
+ $('#all').onclick=e=>cur&&cur.btn?stop():play(id,{btn:e.currentTarget,tick:t=>B.forEach((b,i)=>b.classList.toggle('now',t>=L[i][0]&&t<L[i][1]+.4)),end:cl});
+ $('#nx').onclick=()=>go({u:u.id,step:1})}
+/* 絵・選択肢をまとめて出す */
+function stage(x,mode,tag){const A=arrows(x,mode);let h='';
+ if(x.one)h+=`<div class="one">${fig(x.one,A.filter(a=>a.p===undefined&&a.c===undefined))}</div>`;
+ if(x.pics)h+=`<div class="pics ${x.pics.length===3?'n3':''}">${x.pics.map((p,i)=>`<${tag} class="pic" data-c="${i}" ${tag==='button'?`aria-label="${KA[i]}の絵"`:''}><span class="k">${KA[i]}</span>${fig(p,A.filter(a=>a.p===i))}</${tag}>`).join('')}</div>`;
+ if(x.ch){const sm=x.ch.every(c=>c.length<2);h+=`<div class="chs ${sm?'sm':''}">${x.ch.map((c,i)=>`<${tag} class="ch" data-c="${i}">${sm?'':`<span class="k">${KA[i]}</span>`}<span ${isJ(c)?'':'class="en" lang="en"'}>${sm?`<span class="k">${c}</span>`:mode==='look'?diff(c):nod(c)}</span>${A.filter(a=>a.c===i).map(a=>`<span class="ca${a.on?' on':''}" ${a.cue!==undefined?`data-cue="${a.cue}"`:'data-look'}>${a.t}</span>`).join('')}</${tag}>`).join('')}</div>`}
+ return h}
+function demo(u){M.innerHTML=`<p>${u.goal}</p>${eye(u,1)}${u.demo.map((x,i)=>`<section class="demo" data-d="${i}"><h2>${x.t}</h2>
+ <div class="jl in">${x.intro.map(s=>`<span>${Array.isArray(s)?s[0]:s}</span>`).join('')}</div>
+ <div class="ctl"><button class="btn p play a">見て聞く</button><button class="btn play b">英文だけ聞く</button><button class="btn c">音を出さずに見る</button></div>
+ ${x.q?`<p class="q">${x.q}</p>`:''}${x.memo?`<div class="memo">${esc(x.memo)}</div>`:''}${stage(x,'cue','div')}${script(x).replace('scr en','scr en rev')}
+ <div class="af" hidden><p class="jp">${x.jp}</p><div class="tp"><b>得点のコツ</b><div class="jl pt">${x.point.map(s=>`<span>${Array.isArray(s)?s[0]:s}</span>`).join('')}</div></div></div></section>`).join('')}<div class="nx"><button class="btn p" id="nx">練習へ進む</button></div>`;
+ u.demo.forEach((x,i)=>{const b=$(`[data-d="${i}"]`),id=u.id+'d'+i,af=$('.af',b);
+  const ja=(key,el,btn,next)=>{const sp=$$('span',el),L=TM[id+key].l;el.classList.remove('done');play(id+key,{btn,tick:t=>sp.forEach((s,j)=>s.classList.toggle('now',t>=L[j][0]-.05&&t<L[j][1]+.2)),end:ok=>{sp.forEach(s=>s.classList.remove('now'));el.classList.add('done');ok===true&&next&&next()}})};
+  const ok=()=>{af.hidden=false;if(x.ans!==undefined)$(`[data-c="${x.ans}"]`,b).classList.add('good')};
+  const en=(btn,next)=>{const k=kara(b,id,{cue:1});play(id,{btn,tick:k.tick,end:r=>{k.done();if(r){$$('[data-cue]',b).forEach(e=>e.classList.add('on'));ok()}r===true&&next&&next()}})};
+  const tog=f=>e=>{const t=e.currentTarget;if(t.classList.contains('busy'))return stop();f(t)};
+  $('.a',b).onclick=tog(t=>ja('i',$('.in',b),t,()=>en(t,()=>ja('p',$('.pt',b),t))));
+  $('.b',b).onclick=tog(t=>en(t));
+  $('.c',b).onclick=()=>{stop();kara(b,id,{cue:1}).done();ok()}});
+ $('#nx').onclick=()=>go({u:u.id,step:2})}
+function quiz(u,z){const L=keys(u).filter(k=>k[0]===z);if(!V.k||V.k[0]!==z)V.k=L.find(k=>!S[u.id+k])||L[0];
+ const k=V.k,x=item(u,k),id=u.id+k,t=z==='t',src=x.src||(t?u.test.src:'');let n=0,left=u.test.plays,done=false;
+ M.innerHTML=`<div class="pills">${L.map((q,i)=>{const r=S[u.id+q];return `<button data-k="${q}" class="${q===k?'on':''} ${r?r[0]===size(item(u,q))?'o':'x':''}" aria-label="${i+1}問目">${i+1}</button>`}).join('')}</div>
+ ${t?`<span class="src">【実戦問題】${src}</span>`:eye(u,0)}
+ <div class="before"><b>聞く前に、ここを見ます</b>${t?(x.k==='own'?'最後の質問に答えます。最後の1文を聞きのがさないようにしましょう。':'選択肢や絵のちがいを先に見つけておきましょう。')+(u.test.plays>1?`放送は${u.test.plays}回まで聞けます。`:'放送は1回だけです。'):x.lk}</div>
+ ${x.q?`<p class="q">${x.q}</p>`:''}<div class="ctl"><button class="btn p play" id="pl">聞く${t?`（あと${left}回）`:''}</button>${t?'':'<button class="btn play" id="sl">ゆっくり聞く</button><button class="btn play" id="tx">英文を出しながら聞く</button>'}</div>
+ <div id="live" hidden>${script(x)}</div>${x.memo?`<div class="memo">${esc(x.memo)}</div>`:''}<div id="rs"></div><div id="sg">${stage(x,t?'':'look','button')}</div><div id="pt"></div><div id="af"></div>`;
+ $$('.pills button').forEach(b=>b.onclick=()=>go({...V,k:b.dataset.k},1));
+ const tog=f=>e=>{const b=e.currentTarget;if(b.classList.contains('busy')&&!t)return stop();if(b.classList.contains('busy'))return;f(b)};
+ const unlook=()=>$$('[data-look]',M).forEach(a=>a.classList.remove('on'));
+ const heard=()=>{n++;unlook()};
+ $('#pl').onclick=tog(b=>{if(t){if(!left)return;left--;b.textContent=left?`聞く（あと${left}回）`:'聞き終わりました'}heard();play(id,{btn:b,end:r=>{if(r==='err'&&t){left++;b.textContent=`聞く（あと${left}回）`}if(t&&!left)b.disabled=true}})});
+ if(!t){$('#sl').onclick=tog(b=>{heard();play(id,{btn:b,rate:.75})});$('#tx').onclick=tog(b=>{heard();$('#live').hidden=false;const q=kara($('#live'),id);play(id,{btn:b,tick:q.tick,end:()=>q.done()})})}
+ const ready=()=>{if(n)return true;say('まず「聞く」をおして、音声を聞きましょう。');return false};
+ function fin(got,total,body){if(done)return;done=true;stop();const r=S[id];S[id]=[got,(r?r[1]:0)+1];save();unlook();
+  $('#live').innerHTML='';$('#live').hidden=true;$$('#sg button,#pt button,#pt input,#pt textarea').forEach(b=>b.disabled=true);
+  const pi=$('.pills .on');pi.classList.remove('o','x');pi.classList.add(got===total?'o':'x');
+  const g=$('#sg'),mk=$$('.good,.bad',g).map(e=>[e.dataset.c,e.classList.contains('good')?'good':'bad']),nu=$$('.num',g).map(e=>[e.parentNode.dataset.c,e.textContent]);
+  /* 矢印（答え合わせ用）に差しかえる */
+  g.innerHTML=stage(x,'cue','div');mk.forEach(([c,m])=>$(`[data-c="${c}"]`,g).classList.add(m));nu.forEach(([c,q])=>$(`[data-c="${c}"]`,g).insertAdjacentHTML('beforeend',`<span class="num">${q}</span>`));
+  $$('.before,.ctl,.eye',M).forEach(e=>e.hidden=true);
+  $('#rs').innerHTML=`${x.k==='own'?'':`<div class="res ${got===total?'o':'x'}"><h3>${got===total?'○ 正解です':total>1?`${total}問中 ${got}問 正解です`:'✕ おしいです'}</h3>${total===1&&x.ans!==undefined&&typeof x.ans==='number'?`<p style="margin:0">答えは <b>${KA[x.ans]}</b> です。</p>`:''}${x.k==='order'?`<p style="margin:0">正しい順番は <b>${x.ans.map(i=>KA[i]).join(' → ')}</b> です。</p>`:''}</div>`}${body||''}`;
+  $('#af').innerHTML=`${x.tip?`<div class="tp"><b>得点のコツ</b>${x.tip}</div>`:''}<div class="ctl"><button class="btn p play" id="ag">印と矢印を見ながら、もう一度聞く</button></div><div id="sc">${script(x)}</div><p class="jp">${x.jp}</p>
+  <div class="nx"><button class="btn" id="re">この問題をやり直す</button><button class="btn p" id="nx">${k===L[L.length-1]?t?'結果を見る':'実戦へ進む':'次の問題へ'}</button></div>`;
+  $('#ag').onclick=e=>{const b=e.currentTarget;if(b.classList.contains('busy'))return stop();const q=kara(M,id,{cue:1}),top=$('#sg').getBoundingClientRect();if((x.one||x.pics)&&top.top<0)$('#sg').scrollIntoView({block:'start'});play(id,{btn:b,tick:q.tick,end:()=>{q.done();$$('[data-cue]',M).forEach(a=>a.classList.add('on'))}})};
+  /* 絵のある問題は、絵のすぐ下で英文が見えるように、英文を絵の下へ移す */
+  if(x.one||x.pics){$('#sg').append($('#sc'));$('#sg').append($('#ag').parentNode)}
+  $('#re').onclick=()=>go({...V,k},1);$('#nx').onclick=()=>{const q=L[L.indexOf(k)+1];q?go({...V,k:q},1):t?go({u:u.id,step:4}):go({u:u.id,step:3})};
+  if(x.parts||x.k==='own')$('#rs').scrollIntoView({block:'nearest'});else scrollTo(0,0)}
+ if(x.k==='pic'||x.k==='txt')$$('#sg [data-c]').forEach(b=>b.onclick=()=>{if(!ready())return;const c=+b.dataset.c;$(`#sg [data-c="${x.ans}"]`).classList.add('good');if(c!==x.ans)b.classList.add('bad');fin(c===x.ans?1:0,1)});
+ if(x.k==='order'){let o=[];const B=$$('#sg [data-c]'),p=$('#pt');p.innerHTML='<div class="ctl"><button class="btn" id="cl">番号を消す</button><button class="btn p" id="ok" disabled>答え合わせ</button></div>';
+  const d=()=>{B.forEach((b,i)=>{$('.num',b)&&$('.num',b).remove();const j=o.indexOf(i);if(j>=0)b.insertAdjacentHTML('beforeend',`<span class="num">${j+1}</span>`)});$('#ok').disabled=o.length<B.length};
+  B.forEach((b,i)=>b.onclick=()=>{if(!ready())return;o.includes(i)?o=o.filter(j=>j!==i):o.push(i);d()});$('#cl').onclick=()=>{o=[];d()};
+  $('#ok').onclick=()=>{const g=o.every((v,i)=>v===x.ans[i]);p.innerHTML='';fin(g?1:0,1)}}
+ if(x.parts){const A=x.parts.map(()=>null),p=$('#pt');
+  p.innerHTML=x.parts.map((q,i)=>`<div class="part" data-i="${i}"><b ${q.q&&!isJ(q.q)?'class="en" lang="en"':''}>${q.q?(/^[①-⑨\d]/.test(q.q)?'':`${i+1}. `)+diff(q.q):`No. ${i+1}`}</b>${q.ty==='in'?`<input type="text" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="${q.q}に入る英語">`:`<div class="chs">${q.ch.map((c,j)=>`<button class="ch" data-j="${j}"><span class="k">${KA[j]}</span><span ${isJ(c)?'':'class="en" lang="en"'}>${esc(c)}</span></button>`).join('')}</div>`}<div class="ex"></div></div>`).join('')+'<div class="ctl"><button class="btn p" id="ok" disabled>答え合わせ</button></div>';
+  const chk=()=>$('#ok').disabled=A.some(a=>a===null||a==='');
+  $$('.part',p).forEach((e,i)=>{$$('.ch',e).forEach(b=>b.onclick=()=>{$$('.ch',e).forEach(c=>c.classList.remove('sel'));b.classList.add('sel');A[i]=+b.dataset.j;chk()});const I=$('input',e);if(I)I.oninput=()=>{A[i]=I.value.trim();chk()}});
+  $('#ok').onclick=()=>{if(!ready())return;let g=0;$$('.part',p).forEach((e,i)=>{const q=x.parts[i],ok=q.ty==='in'?q.ans.includes(A[i].toLowerCase().replace(/[.\s]+$/,'')):A[i]===q.ans;g+=ok;
+    if(q.ty==='in')$('input',e).classList.add(ok?'good':'bad');else{$$('.ch',e).forEach(c=>c.classList.remove('sel'));$(`[data-j="${q.ans}"]`,e).classList.add('good');if(!ok)$(`[data-j="${A[i]}"]`,e).classList.add('bad')}
+    $('.ex',e).innerHTML=`<div class="tp"><b style="color:var(${ok?'--ok':'--ng'})">${ok?'○ 正解です':'✕ 答えは '+(q.ty==='in'?q.ans[0]:KA[q.ans])+' です'}</b>${q.h?`<span class="en" lang="en">質問：${q.h}</span><br>`:''}${q.tip}</div>`});
+   $('#ok').parentNode.remove();fin(g,x.parts.length)}}
+ if(x.k==='own'){const p=$('#pt');p.innerHTML=`<textarea rows="3" lang="en" autocapitalize="off" spellcheck="false" aria-label="自分の答え">${x.start}</textarea><div class="ctl"><button class="btn p" id="ok">書けました。答えの例を見る</button></div>`;
+  $('#ok').onclick=()=>{if(!ready())return;const v=$('textarea',p).value.trim();if(v.split(/\s+/).length<3||v===x.start.trim())return say('3語より多い英文を書いてみましょう。');
+   stop();$('#ok').parentNode.remove();$('textarea',p).readOnly=true;
+   p.insertAdjacentHTML('beforeend',`<div class="res m"><b>答えの例</b>${x.ex.map(e=>`<p class="en" lang="en" style="margin:2px 0;font-size:19px">${e}</p>`).join('')}<p style="margin:12px 0 0"><b>自分の答えを確かめます。できていたら印をつけます。</b></p>${x.ck.map(c=>`<label class="chk"><input type="checkbox"><span>${c}</span></label>`).join('')}<button class="btn p" id="ck">確かめました</button></div>`);
+   $('#ck').onclick=()=>{const g=$$('.chk input',p).every(c=>c.checked);$('#ck').remove();fin(g?1:0,1,g?'':'<div class="res x"><h3>もう少しです</h3><p style="margin:0">印がつかなかったところを直してから、もう一度書いてみましょう。</p></div>')}}}
+}
+function result(u){const s=score(u),K=keys(u),bad=K.filter(k=>!S[u.id+k]||S[u.id+k][0]<size(item(u,k))),i=D.indexOf(u),nu=D[i+1];
+ M.innerHTML=`<h2>「${u.name}」の結果</h2><div class="res ${s.all&&s.pc>=80?'o':'m'}"><h3>${s.n}問中 ${s.g}問 正解です（${s.pc}%）</h3><p style="margin:0">${!s.all?`まだ終わっていない問題が${K.length-s.d}つあります。`:s.pc>=80?'目標の8割に届きました。この単元は合格です。':`目標の8割まで、あと${Math.ceil(s.n*.8)-s.g}問です。できなかった問題をもう一度やってみましょう。`}${s.re?'やり直した分もふくんでいます。':''}</p><div class="bar"><i style="width:${s.pc}%"></i></div></div>
+ ${bad.length?`<p>もう一度やる問題です。番号をおすと、その問題へ行きます。</p><div class="pills">${bad.map(k=>`<button data-k="${k}">${k[0]==='p'?'練習':'実戦'}${+k.slice(1)+1}</button>`).join('')}</div>`:''}${eye(u,1)}
+ <div class="nx"><button class="btn" id="hm">単元の一覧へ</button>${nu?`<button class="btn p" id="nu">次の単元「${nu.name}」へ</button>`:''}</div>`;
+ $$('.pills button').forEach(b=>b.onclick=()=>go({u:u.id,step:b.dataset.k[0]==='p'?2:3,k:b.dataset.k}));$('#hm').onclick=()=>go({});if(nu)$('#nu').onclick=()=>go({u:nu.id,step:0})}
+window.claude?.hot?.snapshot?.(()=>V);
+const h0=location.hash.slice(1),H=window.claude?.hot?.data;
+go(H&&H.u?H:D.some(u=>u.id===h0)?{u:h0,step:0}:{},1);
+</script>
+</body>
+</html>

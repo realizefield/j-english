@@ -1,0 +1,68 @@
+/* 絵の部品。どれも 200×150 の中に置く。座標は左上が 0,0。 */
+const P=(()=>{
+const SK='#f3c9a5',HB='#3b2a20',LN='#2b3440';
+const C={boy:'#2f74c8',girl:'#d9486e'};
+const bg=(a='#dff0fb',b='#cfe6b8',h=112)=>`<rect width="200" height="150" fill="${a}"/><rect y="${h}" width="200" height="${150-h}" fill="${b}"/>`;
+const room=()=>bg('#fbf1dd','#e3c79d',112);
+const head=(g,x,y)=>g==='girl'
+ ?`<path d="M${x-15} ${y+17}V${y-2}a15 16 0 0 1 30 0V${y+17}z" fill="${HB}"/><circle cx="${x}" cy="${y}" r="11.5" fill="${SK}"/><path d="M${x-12} ${y-1}a12 13 0 0 1 24 0q-12 -3 -15 -7q-3 5 -9 7z" fill="${HB}"/>`
+ :`<circle cx="${x}" cy="${y}" r="11.5" fill="${SK}"/><path d="M${x-12.5} ${y}a12.5 13 0 0 1 25 0l-3 -5h-19z" fill="${HB}"/>`;
+const face=(x,y,z)=>z?`<path d="M${x-7} ${y+2}h5M${x+2} ${y+2}h5" stroke="${LN}" stroke-width="1.6" fill="none"/>`:`<circle cx="${x-4}" cy="${y+2}" r="1.5" fill="${LN}"/><circle cx="${x+4}" cy="${y+2}" r="1.5" fill="${LN}"/><path d="M${x-3} ${y+6}q3 2.5 6 0" stroke="#b5533c" stroke-width="1.4" fill="none"/>`;
+const limb=(d,c,w=7)=>`<path d="${d}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`;
+/* 立つ（足もとが x,y） */
+const stand=(g,x,y,up)=>limb(`M${x-5} ${y-26}V${y-3}M${x+5} ${y-26}V${y-3}`,g==='girl'?SK:'#3c4656')
+ +limb(up?`M${x-9} ${y-50}L${x-20} ${y-62}M${x+9} ${y-50}L${x+20} ${y-62}`:`M${x-9} ${y-50}L${x-15} ${y-32}M${x+9} ${y-50}L${x+15} ${y-32}`,SK,6)
+ +(g==='girl'?`<path d="M${x-9} ${y-56}h18l6 34h-30z" fill="${C.girl}"/>`:`<rect x="${x-11}" y="${y-56}" width="22" height="32" rx="5" fill="${C.boy}"/>`)
+ +head(g,x,y-67)+face(x,y-67);
+const run=(g,x,y)=>limb(`M${x-3} ${y-26}L${x-20} ${y-14}L${x-30} ${y-20}M${x+4} ${y-26}L${x+18} ${y-16}L${x+13} ${y-3}`,g==='girl'?SK:'#3c4656')
+ +limb(`M${x-6} ${y-50}L${x-20} ${y-44}L${x-24} ${y-54}M${x+8} ${y-50}L${x+18} ${y-40}L${x+27} ${y-48}`,SK,6)
+ +(g==='girl'?`<path d="M${x-7} ${y-56}h17l2 34h-28z" fill="${C.girl}"/>`:`<path d="M${x-7} ${y-56}h20l-5 33h-20z" fill="${C.boy}"/>`)
+ +head(g,x+6,y-67)+face(x+8,y-67);
+/* すわる（こしが x,y） */
+const sit=(g,x,y)=>limb(`M${x-5} ${y-3}L${x-8} ${y+1}V${y+24}M${x+6} ${y-3}L${x+9} ${y+1}V${y+24}`,g==='girl'?SK:'#3c4656',8)
+ +(g==='girl'?`<path d="M${x-9} ${y-32}h18l5 34h-28z" fill="${C.girl}"/>`:`<rect x="${x-11}" y="${y-32}" width="22" height="34" rx="5" fill="${C.boy}"/>`)
+ +head(g,x,y-43)+face(x,y-43);
+/* 地面にすわって本を読む・ねる */
+const floor=(g,x,y)=>limb(`M${x-6} ${y-8}L${x-20} ${y-3}L${x+2} ${y-3}M${x+6} ${y-8}L${x+20} ${y-3}L${x+2} ${y-3}`,g==='girl'?SK:'#3c4656',8)
+ +(g==='girl'?`<path d="M${x-9} ${y-38}h18l4 32h-26z" fill="${C.girl}"/>`:`<rect x="${x-11}" y="${y-38}" width="22" height="33" rx="5" fill="${C.boy}"/>`)
+ +head(g,x,y-49)+face(x,y-49);
+const book=(x,y)=>limb(`M${x-13} ${y-6}L${x-8} ${y+4}M${x+13} ${y-6}L${x+8} ${y+4}`,SK,5)+`<path d="M${x} ${y-6}L${x-15} ${y-9}V${y+6}L${x} ${y+9}L${x+15} ${y+6}V${y-9}z" fill="#e8a13a" stroke="#9a6212" stroke-width="1.5"/><path d="M${x} ${y-6}V${y+9}" stroke="#9a6212" stroke-width="1.5"/>`;
+const sleep=(g,x,y)=>limb(`M${x+14} ${y-8}H${x+46}`,g==='girl'?SK:'#3c4656',11)+`<rect x="${x-8}" y="${y-18}" width="34" height="18" rx="7" fill="${C[g]}"/>`+`<g transform="rotate(-90 ${x-18} ${y-10})">${head(g,x-18,y-10)}</g>`+`<path d="M${x-23} ${y-11}q2 2 4 0M${x-16} ${y-11}q2 2 4 0" stroke="${LN}" stroke-width="1.5" fill="none"/><text x="${x-6}" y="${y-28}" font-size="13" font-weight="700" fill="#4a5a75">z</text><text x="${x+4}" y="${y-38}" font-size="17" font-weight="700" fill="#4a5a75">Z</text>`;
+const guitar=(x,y)=>`<g transform="rotate(-24 ${x} ${y})"><rect x="${x+8}" y="${y-3}" width="38" height="6" fill="#7a4a1e"/><rect x="${x+44}" y="${y-5}" width="9" height="10" rx="2" fill="#4a2c10"/><circle cx="${x-9}" cy="${y}" r="13" fill="#d98a2b"/><circle cx="${x+6}" cy="${y}" r="10" fill="#d98a2b"/><circle cx="${x}" cy="${y}" r="4.5" fill="#4a2c10"/></g>`+limb(`M${x-10} ${y-12}L${x-6} ${y-1}M${x+10} ${y-12}L${x+24} ${y-9}`,SK,5);
+const tree=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-7 0L-5 -48H5L7 0z" fill="#8a5a33"/><circle cx="-20" cy="-60" r="24" fill="#4f9d45"/><circle cx="20" cy="-60" r="24" fill="#4f9d45"/><circle cx="0" cy="-80" r="27" fill="#5db052"/><circle cx="0" cy="-54" r="22" fill="#5db052"/></g>`;
+const bird=(x,y,c='#e2483d')=>`<path d="M${x+9} ${y-3}l7 2.5l-7 2.5z" fill="#f2a516"/><path d="M${x-18} ${y-5}l11 2v6z" fill="${c}"/><ellipse cx="${x}" cy="${y}" rx="10" ry="7.5" fill="${c}"/><path d="M${x-5} ${y-2}q5 7 9 0z" fill="#fff" opacity=".55"/><circle cx="${x+5}" cy="${y-2.5}" r="1.5" fill="#1b1f24"/><path d="M${x-2} ${y+7}v4M${x+2} ${y+7}v4" stroke="#8a5a1a" stroke-width="1.4"/>`;
+/* 犬・ねこ（足もとの中央が x,y） */
+const dog=(x,y,c='#c98d4b')=>`<path d="M${x-17} ${y-17}q-9 -4 -8 -13" stroke="${c}" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="${x-18}" y="${y-21}" width="31" height="13" rx="6" fill="${c}"/>${limb(`M${x-13} ${y-10}V${y-2}M${x-7} ${y-10}V${y-2}M${x+4} ${y-10}V${y-2}M${x+10} ${y-10}V${y-2}`,c,4.5)}<circle cx="${x+15}" cy="${y-25}" r="9" fill="${c}"/><ellipse cx="${x+23}" cy="${y-22}" rx="6" ry="4.5" fill="#f0d3ab"/><circle cx="${x+28}" cy="${y-24}" r="2" fill="#1b1f24"/><ellipse cx="${x+10}" cy="${y-25}" rx="4" ry="8" fill="#7d4f22"/><circle cx="${x+18}" cy="${y-28}" r="1.5" fill="#1b1f24"/>`;
+const cat=(x,y,c='#6b7480')=>`<path d="M${x-11} ${y-5}q-15 0 -11 -16" stroke="${c}" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M${x-12} ${y}q-2 -24 12 -24q14 0 12 24z" fill="${c}"/><path d="M${x-10} ${y-38}l2 10h16l2 -10l-7 5h-6z" fill="${c}"/><circle cx="${x}" cy="${y-27}" r="10" fill="${c}"/><circle cx="${x-4}" cy="${y-28}" r="1.7" fill="#ffe066"/><circle cx="${x+4}" cy="${y-28}" r="1.7" fill="#ffe066"/><path d="M${x-2} ${y-24}h4l-2 2.5z" fill="#f3a3a3"/><path d="M${x-15} ${y-25}h6M${x+9} ${y-25}h6" stroke="#fff" stroke-width="1"/>`;
+const chair=(x,y)=>`<rect x="${x-20}" y="${y-76}" width="7" height="76" fill="#9b6330"/><rect x="${x-20}" y="${y-38}" width="44" height="7" fill="#b87a3f"/><rect x="${x+17}" y="${y-32}" width="7" height="32" fill="#9b6330"/><rect x="${x-20}" y="${y-76}" width="7" height="30" fill="#b87a3f"/>`;
+const table=(x,y,w=84)=>`<rect x="${x-w/2}" y="${y-44}" width="${w}" height="8" rx="2" fill="#b87a3f"/><path d="M${x-w/2+7} ${y-36}V${y}M${x+w/2-7} ${y-36}V${y}" stroke="#9b6330" stroke-width="7"/>`;
+const bench=(x,y)=>`<rect x="${x-48}" y="${y-44}" width="96" height="7" rx="2" fill="#b87a3f"/><rect x="${x-48}" y="${y-28}" width="96" height="7" rx="2" fill="#a56a33"/><path d="M${x-40} ${y-44}V${y}M${x+40} ${y-44}V${y}" stroke="#5c677d" stroke-width="5"/>`;
+const ball=(x,y,r=10)=>`<circle cx="${x}" cy="${y-r}" r="${r}" fill="#f2f4f7" stroke="${LN}" stroke-width="1.6"/><path d="M${x} ${y-r-4}l4 3l-1.5 5h-5l-1.500 -5z" fill="${LN}"/>`;
+const box=(x,y,b='')=>`${b}<path d="M${x-22} ${y-28}h44v28h-44z" fill="#cf9a5c" stroke="#8f6330" stroke-width="2"/><path d="M${x-22} ${y-28}l-8 -9M${x+22} ${y-28}l8 -9" stroke="#8f6330" stroke-width="4"/>`;
+const sofa=(x,y)=>`<rect x="${x-58}" y="${y-58}" width="116" height="40" rx="10" fill="#7aa6c8"/><rect x="${x-58}" y="${y-30}" width="116" height="24" rx="6" fill="#5e8fb5"/><rect x="${x-66}" y="${y-44}" width="15" height="40" rx="7" fill="#5e8fb5"/><rect x="${x+51}" y="${y-44}" width="15" height="40" rx="7" fill="#5e8fb5"/>`;
+const flower=(x,y,c='#f06595')=>`<path d="M${x} ${y}V${y+24}" stroke="#3f8f3a" stroke-width="3"/>${[0,72,144,216,288].map(a=>`<circle cx="${(x+6*Math.cos(a*Math.PI/180)).toFixed(1)}" cy="${(y+6*Math.sin(a*Math.PI/180)).toFixed(1)}" r="5" fill="${c}"/>`).join('')}<circle cx="${x}" cy="${y}" r="4" fill="#ffd43b"/>`;
+const umb=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -4V46q0 8 8 8t8 -8" stroke="#7a4a1e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-42 0a42 38 0 0 1 84 0q-7 -7 -14 0q-7 -7 -14 0q-7 -7 -14 0q-7 -7 -14 0q-7 -7 -14 0q-7 -7 -14 0z" fill="#3f78c9"/></g>`;
+const cup=(x,y)=>`<path d="M${x+22} ${y-32}q20 0 18 15q-2 12 -20 11" stroke="#d9486e" stroke-width="7" fill="none"/><path d="M${x-26} ${y-44}h50l-5 44h-40z" fill="#d9486e"/><ellipse cx="${x-1}" cy="${y-44}" rx="25" ry="6" fill="#8a4b2a"/>`;
+const pencil=(x,y)=>`<g transform="rotate(-38 ${x} ${y})"><rect x="${x-46}" y="${y-8}" width="76" height="16" fill="#f2b01e"/><path d="M${x+30} ${y-8}l20 8l-20 8z" fill="#f3d3ae"/><path d="M${x+43} ${y-3}l7 3l-7 3z" fill="#1b1f24"/><rect x="${x-58}" y="${y-8}" width="13" height="16" rx="3" fill="#ea8fa3"/></g>`;
+const scis=(x,y)=>`<g stroke-linecap="round" fill="none"><path d="M${x-14} ${y+20}L${x+22} ${y-44}M${x+14} ${y+20}L${x-22} ${y-44}" stroke="#8b97a5" stroke-width="8"/><circle cx="${x-20}" cy="${y+30}" r="12" stroke="#d9486e" stroke-width="7"/><circle cx="${x+20}" cy="${y+30}" r="12" stroke="#d9486e" stroke-width="7"/></g><circle cx="${x}" cy="${y-5}" r="3" fill="${LN}"/>`;
+const clock=(x,y,h,m,r=44)=>{const t=(a,l)=>`${(x+l*Math.sin(a)).toFixed(1)} ${(y-l*Math.cos(a)).toFixed(1)}`,q=Math.PI*2;
+ return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${LN}" stroke-width="5"/>${[...Array(12)].map((_,i)=>`<path d="M${t(q*i/12,r-5)}L${t(q*i/12,r-(i%3?9:13))}" stroke="${LN}" stroke-width="2"/>`).join('')}<path d="M${x} ${y}L${t(q*(h%12+m/60)/12,r*.48)}" stroke="${LN}" stroke-width="6" stroke-linecap="round"/><path d="M${x} ${y}L${t(q*m/60,r*.74)}" stroke="#c92a2a" stroke-width="4" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="4" fill="${LN}"/>`};
+const sun=(x,y)=>`${[...Array(8)].map((_,i)=>`<path d="M${(x+24*Math.cos(i*.785)).toFixed(1)} ${(y+24*Math.sin(i*.785)).toFixed(1)}L${(x+33*Math.cos(i*.785)).toFixed(1)} ${(y+33*Math.sin(i*.785)).toFixed(1)}" stroke="#f59f00" stroke-width="5" stroke-linecap="round"/>`).join('')}<circle cx="${x}" cy="${y}" r="18" fill="#fcc419"/>`;
+const cloud=(x,y,c='#aab4c0')=>`<circle cx="${x-15}" cy="${y+4}" r="14" fill="${c}"/><circle cx="${x+3}" cy="${y-6}" r="18" fill="${c}"/><circle cx="${x+19}" cy="${y+5}" r="13" fill="${c}"/><rect x="${x-16}" y="${y+2}" width="36" height="16" rx="8" fill="${c}"/>`;
+const rain=(x,y)=>cloud(x,y-8,'#7d8b9b')+`<path d="M${x-14} ${y+16}l-4 13M${x} ${y+16}l-4 13M${x+14} ${y+16}l-4 13" stroke="#2f74c8" stroke-width="4" stroke-linecap="round"/>`;
+const W={sun,cloud,rain};
+/* 2つの場面の天気 */
+const wx=(a,b)=>`<rect width="200" height="150" fill="#eaf3fb"/><path d="M100 10V140" stroke="#9fb3c8" stroke-width="2" stroke-dasharray="5 5"/><text x="50" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1b1f24">今</text><text x="150" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1b1f24">午後</text>${W[a](50,86)}${W[b](150,86)}`;
+/* 表：rows は 文字の行。幅と高さは中身に合わせる */
+const grid=(rows,cw,rh=26,hd=true,top)=>{const w=cw.reduce((a,b)=>a+b),x0=(200-w)/2,y0=top||(150-rows.length*rh)/2;let s=`<rect width="200" height="150" fill="#fff"/>`;
+ rows.forEach((r,i)=>{let x=x0;r.forEach((t,j)=>{s+=`<rect x="${x}" y="${y0+i*rh}" width="${cw[j]}" height="${rh}" fill="${(hd&&i===0)?'#1a56a0':j===0?'#e7f0fa':'#fff'}" stroke="#8aa0b8"/><text x="${x+cw[j]/2}" y="${y0+i*rh+rh/2+5}" text-anchor="middle" font-size="14" font-weight="700" fill="${(hd&&i===0)?'#fff':'#1b1f24'}">${t}</text>`;x+=cw[j]})});return s};
+const bars=(L,mx=16)=>{const bw=36,g=(200-26-L.length*bw)/(L.length+1);let s=`<rect width="200" height="150" fill="#fff"/><path d="M22 12V122H196" stroke="#5b6470" stroke-width="2" fill="none"/>`;
+ L.forEach(([n,v,c],i)=>{const h=v/mx*92,x=26+g+i*(bw+g);s+=`<rect x="${x}" y="${121-h}" width="${bw}" height="${h}" fill="${c||'#4c8fd6'}"/><text x="${x+bw/2}" y="${115-h}" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">${v}</text><text x="${x+bw/2}" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">${n}</text>`});return s};
+/* 地図（320×240）。たて1本・よこ2本の道。place=[名前,x,y,色?] */
+const bld=([n,x,y,c])=>{const k=/^[ア-エ]$/.test(n),w=k?34:64;return `<rect x="${x-w/2}" y="${y-14}" width="${w}" height="28" rx="4" fill="${k?'#fff':c||'#ffe8a3'}" stroke="${k?'#1a56a0':'#a07b1e'}" stroke-width="${k?3:1.5}"/><text x="${x}" y="${y+5.500}" text-anchor="middle" font-size="${k?17:14}" font-weight="700" fill="${k?'#1a56a0':'#1b1f24'}">${n}</text>`};
+const map=L=>`<rect width="320" height="240" fill="#d9ebc9"/><path d="M160 0V240M0 82H320M0 166H320" stroke="#fff" stroke-width="24"/><path d="M160 0V240M0 82H320M0 166H320" stroke="#c6ccd4" stroke-width="1.5" stroke-dasharray="7 6"/>${L.map(bld).join('')}<path d="M160 232V206" stroke="#e03131" stroke-width="5"/><path d="M150 210L160 195L170 210z" fill="#e03131"/><text x="176" y="233" font-size="13" font-weight="700" fill="#c92a2a">いまここ</text>`;
+const row=L=>`<rect width="320" height="150" fill="#d9ebc9"/><path d="M0 76H320" stroke="#fff" stroke-width="26"/><path d="M0 76H320" stroke="#c6ccd4" stroke-width="1.5" stroke-dasharray="7 6"/>${L.map(bld).join('')}`;
+const sign=(t,L)=>`<rect width="200" height="150" fill="#dff0fb"/><path d="M60 110V150M140 110V150" stroke="#8a5a33" stroke-width="8"/><rect x="14" y="12" width="172" height="106" rx="8" fill="#fff" stroke="#8a5a33" stroke-width="4"/><text x="100" y="38" text-anchor="middle" font-size="16" font-weight="700" fill="#1a56a0">${t}</text>${L.map((a,i)=>`<text x="100" y="${66+i*22}" text-anchor="middle" font-size="14.500" font-weight="700" fill="#1b1f24">${a}</text>`).join('')}`;
+const wide=s=>({s,w:320,h:240}),low=s=>({s,w:320,h:150});
+return{bg,room,stand,run,sit,floor,book,sleep,guitar,tree,bird,dog,cat,chair,table,bench,ball,box,sofa,flower,umb,cup,pencil,scis,clock,wx,grid,bars,map,row,sign,wide,low,rain,cloud}})();
+if(typeof module!=='undefined')module.exports=P;
