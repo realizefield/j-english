@@ -12,6 +12,22 @@ const S=(jp,q,ex)=>({t:'S',jp,q,ex});                                        // 
 const fullOf=d=>{if(d.t==='W')return d.a[0];if(d.t==='S')return '';const w=d.a[0].split(' ');let k=0;return d.q.replace(/＿/g,()=>w[k++])};
 const clipsOf=u=>{const s=new Set(),a=(v,t)=>t&&s.add(v+'|'+t);u.talk.forEach(k=>k.say.forEach(x=>a(x.v,x.t)));u.ex.forEach(e=>a('en',e.en));u.quiz.forEach(q=>{q.why.forEach(w=>a('ja',w));a('en',q.en)});
   u.drill.forEach(d=>{a('en',d.en);a('ja',d.hint)});u.write.forEach(d=>a('en',fullOf(d)));u.dlg.lines.forEach(l=>a('en',l[1]));return [...s]};
+// くわしい説明（units/r*.js）。READ[単元]＝段ごとの 文字列。1行ずつ： # 見出し ／ 1) 手順 ／ = 役目つきの 例文 // 訳 ／ ~ 例文 // 訳 ／ x まちがい // わけ ／ | 表 | ／ ? 日本語 | 英文[正解/ほか/ほか]（[正解]だけ なら 書く） ／ ほかは 本文
+const READ={};
+const rdCache={},readOf=(id,i)=>rdCache[id+i]||(rdCache[id+i]=(READ[id]||[])[i].trim().split('\n').reduce((a,l)=>{
+  const c=l[0],[L,R]=l.slice(2).split(' // '),z=a[a.length-1];let m;
+  if(l.startsWith('# '))a.push({k:'h',t:l.slice(2)});else if(m=l.match(/^(\d)\) (.*)/))a.push({k:'n',n:m[1],t:m[2]});
+  else if(l.startsWith('= '))a.push({k:'b',b:L,en:L.split('|').map(t=>t.slice(0,t.lastIndexOf(':'))).join(' '),jp:R});
+  else if(l.startsWith('~ '))a.push({k:'e',en:L,jp:R});else if(l.startsWith('x '))a.push({k:'x',en:L,why:R});
+  else if(c==='|'){const r=l.replace(/^\||\|\s*$/g,'').split('|').map(s=>s.trim());if(z&&z.k==='t'&&z.rows[0].length===r.length)z.rows.push(r);else a.push({k:'t',rows:[r]})}
+  else if(l.startsWith('? ')){const p=l.slice(2).split(' | '),o=p[1].match(/\[(.+)\]/)[1].split('/'),en=p[1].replace(/\[.+\]/,()=>o[0]);a.push({k:'q',jp:p[0],q:p[1].replace(/\[.+\]/,'＿'),o,en,say:/[ぁ-んァ-ヶ一-龠]/.test(en)?'':en})}
+  else a.push({k:'p',t:l});return a},[]));
+const TBL='表を 見て みましょう。';
+// 読み上げの 順：[声, 文] の ならび
+const readSay=x=>x.k==='h'||x.k==='p'?[['ja',x.t]]:x.k==='n'?[['ja',x.t]]:x.k==='b'||x.k==='e'?[...(/[ぁ-ん]/.test(x.en)?[]:[['en',x.en.replace(/ ?[／＝→] ?/g,' ')]]),...(x.jp?[['ja',x.jp]]:[])]:x.k==='x'?[['ja',x.why]]:x.k==='t'?[['ja',TBL]]:x.say?[['en',x.say]]:[];
+const readClips=u=>[...new Set(u.segs.flatMap((_,i)=>readOf(u.id,i).flatMap(x=>readSay(x).map(s=>s[0]+'|'+s[1]))))];
+// 画面と プリントで 同じ 形に する（e＝文字の 始末、w＝英文、b＝役目つき）
+const readHTML=(L,e,w,b)=>L.map((x,i)=>x.k==='q'?'':`<div class="ri ri-${x.k}" data-i="${i}">`+(x.k==='h'?e(x.t):x.k==='p'?w(x.t):x.k==='n'?`<i>${x.n}</i><span>${w(x.t)}</span>`:x.k==='b'?b(x.b)+`<div class="rj">${e(x.jp)}</div>`:x.k==='e'?`<div class="re">${w(x.en)}</div><div class="rj">${e(x.jp)}</div>`:x.k==='x'?`<div class="re"><b>✕</b> <s>${e(x.en)}</s></div><div class="rj">${w(x.why)}</div>`:`<table>${x.rows.map(r=>'<tr>'+r.map(c=>`<td>${w(c)}</td>`).join('')+'</tr>').join('')}</table>`)+'</div>').join('');
 const P1='「です」の文',P3='「する」の文';
 const UNITS=[
 {id:'s1',lb:'1',pdf:'u01',part:P1,title:'I am 〜. / You are 〜.（わたしは・あなたは 〜です）',
