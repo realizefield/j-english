@@ -1,11 +1,11 @@
 // units.js と units/*.js を まとめて 読む（node tools/load.js で 点検）
 const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.join(__dirname,'..');
 const files=['units.js',...fs.readdirSync(R+'/units').filter(f=>f.endsWith('.js')).sort().map(f=>'units/'+f)];
-const {UNITS,WORDS,full,clipsOf,READ,readOf,readClips,allClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,readOf,readClips,allClips})',{});
+const {UNITS,WORDS,full,clipsOf,READ,DEEP,deepOf,readOf,readClips,allClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,DEEP,deepOf,readOf,readClips,allClips})',{});
 const clipsIn=id=>{const f=R+'/sprite/'+id+'.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[]};
 // sprite/<単元>r に 入れる 文: sprite/<単元> に まだ ない もの
 const restClips=u=>{const h=new Set(clipsIn(u.id).map(c=>c[0]));return allClips(u).filter(k=>!h.has(k))};
-module.exports={UNITS,WORDS,full,clipsOf,readClips,allClips,clipsIn,restClips,readOf,files};
+module.exports={UNITS,WORDS,full,clipsOf,readClips,allClips,clipsIn,restClips,readOf,deepOf,files};
 if(require.main===module){
   const e=[],miss={},A=process.argv.slice(2),US=UNITS.filter(u=>!A.length||A.includes(u.id));
   const ROLE=/^[svobnaptdmqkchyfrwzjx]$/;
@@ -23,6 +23,9 @@ if(require.main===module){
     u.drill.forEach(d=>{if(!/[.?!]$/.test(d.en)||/[ぁ-ん]/.test(d.en))er('drill '+d.en);const w=d.en.toLowerCase().replace(/[.?!]$/,'').split(' ');d.x.forEach(x=>{if(w.includes(x.toLowerCase()))er('dummy '+x+' '+d.en)})});
     u.write.forEach(d=>{if(d.t==='F'){const n=(d.q.match(/＿/g)||[]).length;d.a.forEach(a=>{if(a.split(' ').length!==n)er('空所 '+d.q)})}if(d.t==='W')d.a.forEach(a=>{if(!/[.?!]$/.test(a)||!/^[A-Z]/.test(a))er('W '+a)});if(/[ぁ-ん]/.test(full(d)))er('full '+full(d))});
     u.point.forEach(p=>{if(!/\{.+?\}/.test(p))er('point '+p)});u.deepq.forEach(q=>{if(q.c.length!==3||q.ans!==0||!q.why)er('deepq '+q.q)});
+    if(!DEEP[u.id])er('くわしく知る なし');else{const L=deepOf(u.id),w=' くわしく知る';if(L[0].k!=='h'||L.filter(x=>x.k==='h').length<4)er('見出し'+w);
+      L.forEach((x,j)=>{if(x.k==='b')bl(x.b);if('be'.includes(x.k)&&!x.jp||x.k==='x'&&!x.why||x.k==='q')er('訳・わけ なし'+w+' '+x.en);if(x.k==='h'&&(!L[j+1]||L[j+1].k==='h'))er('中身のない 見出し'+w+' '+x.t);
+        if(x.k==='p'&&/ \/\/ |^[#=~x|?]/.test(x.t))er('行の 形'+w+' '+x.t);if(x.k==='t'&&x.rows[0].length<2)er('表'+w+' '+x.rows[0])})}
     if((READ[u.id]||[]).length!==N)er('くわしい説明の 数');else for(let i=0;i<N;i++){const L=readOf(u.id,i),w=' 段'+(i+1),q=L.filter(x=>x.k==='q');
       if(q.length!==3)er('練習の 数'+w);if(L[0].k!=='h')er('見出し'+w);
       L.forEach((x,j)=>{if(x.k==='b')bl(x.b);if('be'.includes(x.k)&&!x.jp||x.k==='x'&&!x.why)er('訳・わけ なし'+w+' '+x.en);if(x.k==='e'&&!/[A-Z].*[.?!)—]|^[a-z]/.test(x.en))er('例文'+w+' '+x.en);

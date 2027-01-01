@@ -171,7 +171,7 @@ main{padding:18px 16px 120px}
 .zb img{width:100%;height:100%;object-fit:cover}.zb.lock{border:2px dashed #8a94a6;background:transparent}
 .deepb{display:inline-block;margin-left:8px;vertical-align:middle;border:2px solid #ffd43b;background:#ffd43b;color:#14213d;border-radius:99px;padding:2px 12px;font-size:14px;font-weight:700;min-height:32px;cursor:pointer}
 .dp h3{font-size:16px;margin:14px 0 4px;padding-left:8px;border-left:5px solid #ffd43b}.dp p{margin:4px 0;line-height:1.75}.dp .ng{color:#c92a2a;font-weight:700;font-family:inherit}
-.dp .row{margin:6px 0}.dpbox{max-height:80vh;overflow:auto}
+.dp .row{margin:6px 0}.dpbox{max-height:80vh;overflow:auto}#wpop .dpbox.dp{text-align:left}.dp .ri{padding:4px 2px}.dp .ri-h{padding-left:10px}.dp .ri table{font-size:clamp(13px,3.75vw,16px)}.dp .ri td{overflow-wrap:break-word;padding:6px;min-width:3.2em}.dp .ri-e,.dp .ri-b,.dp .ri-x{padding:10px 12px;cursor:auto}.dp .ri .rj::after{content:none!important}
 .into{font-size:14px;font-weight:700;color:#5f3dc4;margin-top:4px}.qa{color:#5f3dc4;font-weight:700;margin-left:2px}
 .pdfs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pdfs a{border:2px solid var(--b,#1c4e9a);border-radius:99px;padding:4px 12px;font-weight:700;font-size:14px;text-decoration:none;color:inherit}
 .dqh{margin-top:20px!important}.dq{border:1.5px solid #dee2e6;border-radius:12px;padding:10px 12px;margin:8px 0}.dqq{font-weight:700;margin-bottom:6px}
@@ -226,7 +226,7 @@ nav button{padding:10px 4px}nav i{font-style:normal}@media(max-width:560px){nav 
 <div class="sheet" id="sheet"></div><div class="wpop" id="wpop"></div>
 <footer class="wrap">音声：VOICEVOX:四国めたん ／ 英語音声：Kokoro（af_heart）</footer>
 <script src="units.js"></script>
-<script src="units/1a.js"></script><script src="units/1b.js"></script><script src="units/1c.js"></script><script src="units/1d.js"></script><script src="units/2a.js"></script><script src="units/2b.js"></script><script src="units/2c.js"></script><script src="units/2d.js"></script><script src="units/2e.js"></script><script src="units/3a.js"></script><script src="units/3b.js"></script><script src="units/3c.js"></script><script src="units/3d.js"></script><script src="units/3e.js"></script><script src="units/9words.js"></script><script src="units/r1.js"></script><script src="units/r1q.js"></script><script src="units/r2.js"></script><script src="units/r3.js"></script><!--units-->
+<script src="units/1a.js"></script><script src="units/1b.js"></script><script src="units/1c.js"></script><script src="units/1d.js"></script><script src="units/2a.js"></script><script src="units/2b.js"></script><script src="units/2c.js"></script><script src="units/2d.js"></script><script src="units/2e.js"></script><script src="units/3a.js"></script><script src="units/3b.js"></script><script src="units/3c.js"></script><script src="units/3d.js"></script><script src="units/3e.js"></script><script src="units/9words.js"></script><script src="units/g1.js"></script><script src="units/g2.js"></script><script src="units/g3.js"></script><script src="units/r1.js"></script><script src="units/r1q.js"></script><script src="units/r2.js"></script><script src="units/r3.js"></script><!--units-->
 <script src="audio.js"></script>
 <script>
 const PLACE=new Set('japan canada china brazil australia america sundays saturdays london france india africa italy korea spain germany mr ms'.split(' '));
@@ -469,7 +469,7 @@ const LS={get(k,d){try{return JSON.parse(localStorage.getItem('jstep:'+k))??d}ca
 function prog(u,k,v){const p=LS.get('prog',{});p[u]=p[u]||{};p[u][k]=Math.max(p[u][k]||0,v);LS.set('prog',p)}
 function deepPop(){stop();
   $('#wpop').innerHTML=`<div role="dialog" aria-label="くわしく知る" class="dpbox dp"><div style="font-size:20px;font-weight:700">📖 くわしく知る　<small style="font-size:14px;color:var(--sub)">単元${U.lb}</small></div>`+
-  U.deep.map(d=>`<h3>${esc(d.h)}</h3><p>${esc(d.t)}</p>`+(d.rows||[]).map(r=>blocks(r)).join('')+(d.ng?`<p class="ng">${esc(d.ng)}</p>`:'')).join('')+
+  readHTML(deepOf(U.id),esc,esc,blocks)+`<div class="ri ri-h">もっと 知る</div>`+U.deep.map(d=>`<h3>${esc(d.h)}</h3><p>${esc(d.t)}</p>`+(d.rows||[]).map(r=>blocks(r)).join('')+(d.ng?`<p class="ng">${esc(d.ng)}</p>`:'')).join('')+
   ((U.deepq||[]).length?`<h3 class="dqh">✏️ たしかめ問題</h3>`+U.deepq.map((q,qi)=>`<div class="dq" data-q="${qi}"><div class="dqq">${qi+1}. ${esc(q.q)}</div>`+
     q.c.map((c,i)=>i).sort(()=>Math.random()-.5).map(i=>`<button class="ch dqc" data-i="${i}">${esc(q.c[i])}</button>`).join('')+`<div class="dqr"></div></div>`).join(''):'')+
   `<div class="acts" style="justify-content:center;margin-top:14px"><button class="go" id="wcl">とじる</button></div></div>`;

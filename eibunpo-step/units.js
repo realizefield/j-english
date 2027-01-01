@@ -13,15 +13,17 @@ const fullOf=d=>{if(d.t==='W')return d.a[0];if(d.t==='S')return '';const w=d.a[0
 const clipsOf=u=>{const s=new Set(),a=(v,t)=>t&&s.add(v+'|'+t);u.talk.forEach(k=>k.say.forEach(x=>a(x.v,x.t)));u.ex.forEach(e=>a('en',e.en));u.quiz.forEach(q=>{q.why.forEach(w=>a('ja',w));a('en',q.en)});
   u.drill.forEach(d=>{a('en',d.en);a('ja',d.hint)});u.write.forEach(d=>a('en',fullOf(d)));u.dlg.lines.forEach(l=>a('en',l[1]));return [...s]};
 // くわしい説明（units/r*.js）。READ[単元]＝段ごとの 文字列。1行ずつ： # 見出し ／ 1) 手順 ／ = 役目つきの 例文 // 訳 ／ ~ 例文 // 訳 ／ x まちがい // わけ ／ | 表 | ／ ? 日本語 | 英文[正解/ほか/ほか]（[正解]だけ なら 書く。[正解=別の 正解]も できる） ／ ほかは 本文
-const READ={};
-const rdCache={},readOf=(id,i)=>rdCache[id+i]||(rdCache[id+i]=(READ[id]||[])[i].trim().split('\n').reduce((a,l)=>{
+// くわしく知る（units/g*.js）。DEEP[単元]＝同じ 書き方の 文字列 1つ。文の 要素・形の 表・きまり・例外
+const READ={},DEEP={};
+const parseRd=s=>s.trim().split('\n').reduce((a,l)=>{
   const c=l[0],[L,R]=l.slice(2).split(' // '),z=a[a.length-1];let m;
   if(l.startsWith('# '))a.push({k:'h',t:l.slice(2)});else if(m=l.match(/^(\d)\) (.*)/))a.push({k:'n',n:m[1],t:m[2]});
   else if(l.startsWith('= '))a.push({k:'b',b:L,en:L.split('|').map(t=>t.slice(0,t.lastIndexOf(':'))).join(' '),jp:R});
   else if(l.startsWith('~ '))a.push({k:'e',en:L,jp:R});else if(l.startsWith('x '))a.push({k:'x',en:L,why:R});
   else if(c==='|'){const r=l.replace(/^\||\|\s*$/g,'').split('|').map(s=>s.trim());if(z&&z.k==='t'&&z.rows[0].length===r.length)z.rows.push(r);else a.push({k:'t',rows:[r]})}
   else if(l.startsWith('? ')){const p=l.slice(2).split(' | '),o0=p[1].match(/\[(.+)\]/)[1],[o1,...alt]=/^[^/]*=/.test(o0)?o0.split('='):[o0],o=o1.split('/'),en=p[1].replace(/\[.+\]/,()=>o[0]);a.push({k:'q',jp:p[0],q:p[1].replace(/\[.+\]/,'＿'),o,alt,en,say:/[ぁ-んァ-ヶ一-龠]/.test(en)?'':en})}
-  else a.push({k:'p',t:l});return a},[]));
+  else a.push({k:'p',t:l});return a},[]);
+const rdCache={},readOf=(id,i)=>rdCache[id+i]||(rdCache[id+i]=parseRd((READ[id]||[])[i])),deepOf=id=>rdCache['g-'+id]||(rdCache['g-'+id]=parseRd(DEEP[id]||''));
 const TBL='表を 見て みましょう。';
 // 読み上げの 順：[声, 文] の ならび
 const readSay=x=>x.k==='h'||x.k==='p'?[['ja',x.t]]:x.k==='n'?[['ja',x.t]]:x.k==='b'||x.k==='e'?[...(/[ぁ-ん]/.test(x.en)?[]:[['en',x.en.replace(/ ?[／＝→] ?/g,' ')]]),...(x.jp?[['ja',x.jp]]:[])]:x.k==='x'?[['ja',x.why]]:x.k==='t'?[['ja',TBL]]:x.say?[['en',x.say]]:[];
