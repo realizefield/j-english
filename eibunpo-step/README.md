@@ -10,3 +10,6 @@
   2. `python tools/gen-audio.py --kana s8` … 読みの確認。`python tools/gen-audio.py s8` … 音声を作る（文が同じなら飛ばす）。くわしい説明の 音声は `s8r`。単語は `words`
   3. `node tools/build.js` … `units/` の読み込みと `audio.js` を そろえる
 - 既存の `new-grammar/` は 変更しない。
+
+- 説明の文は「です・ます」の 完全な文で 書く（言い切り・体言止めに しない）。
+- 文を 直したら `sprite/<単元>r`（`sprite/<単元>` に ない 文の 音声）を `tools/gen-audio.py s3r` のように 作り直し、`node tools/build.js`。音声の ない 文は ボタンが 出ないだけで、画面は 動く。
