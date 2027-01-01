@@ -212,7 +212,7 @@ nav button{padding:10px 4px}nav i{font-style:normal}@media(max-width:560px){nav 
 .clr2{border:3px solid var(--ok);border-radius:16px;padding:16px;text-align:center}.clr2 b{font-size:20px;color:var(--ok)}.segs button.fin::after{content:" ✓";color:var(--ok)}.segs button.on.fin::after{color:#fff}
 .lnk{border:0;background:none;color:var(--main);font-weight:700;text-decoration:underline;padding:8px 4px;min-height:44px}
 .win{width:100%;border:2px solid var(--main);background:var(--bg);color:inherit;border-radius:12px;padding:10px 14px;font:20px/1.4 system-ui,sans-serif}.dr .en{font:700 20px/1.6 system-ui,sans-serif;margin:6px 0 10px}
-.gap{display:inline-block;min-width:2.6em;border-bottom:3px solid var(--main)}.dr .fb:empty{display:none}.dr .fb{border-radius:10px;padding:10px 12px;margin-top:12px;border:2px solid var(--ok)}.dr .fb.ng{border-color:var(--ng)}.dr .fb .e{font:700 20px/1.5 system-ui,sans-serif}
+.gn{font-size:14px;font-weight:400;color:var(--sub);white-space:nowrap}.gap{display:inline-block;min-width:2.6em;border-bottom:3px solid var(--main)}.dr .fb:empty{display:none}.dr .fb{border-radius:10px;padding:10px 12px;margin-top:12px;border:2px solid var(--ok)}.dr .fb.ng{border-color:var(--ng)}.dr .fb .e{font:700 20px/1.5 system-ui,sans-serif}
 .acts{flex-wrap:wrap}.tcard{border-style:dashed;border-color:var(--main)}.res .ucard{text-align:left}
 </style>
 </head>
@@ -324,11 +324,19 @@ function vTalk(seg){const T=U.talk;
   document.querySelectorAll('.segs button').forEach(b=>b.onclick=()=>{fin=false;const p=playing;stop();show(T.findIndex(x=>x.g===+b.dataset.g));if(p)run(step)});
   show(seg?T.findIndex(x=>x.g===seg):step)}
 function toSeg(g){go(0);vTalk(g)}
+/* 空らん：2語なら 2つに 分けて、数も 書く */
+const gaps=(q,n)=>esc(q).replace('＿',Array(n).fill('<span class="gap">&nbsp;</span>').join(' '))+(n>1?`<small class="gn">（${n}語）</small>`:'');
+/* 書いた 語は 合って いるが 語が たりない とき、何が たりないかを 知らせる */
+function lack(v,as){const w=String(v).normalize('NFKC').replace(/[’‘`´]/g,"'").replace(/[.,!?。、]/g,' ').trim().toLowerCase().split(/\s+/);
+  for(const a of as){const A=a.replace(/[.,!?]/g,'').toLowerCase().split(' ');if(w.length>=A.length)continue;let i=0;const no=[];for(const x of A)if(i<w.length&&x===w[i])i++;else no.push(x);if(i<w.length)continue;
+    const be=no.some(x=>/^(am|is|are|was|were|be)$/.test(x)),ar=no.some(x=>/^(a|an|the)$/.test(x));
+    return `「${esc(v)}」は 合って います。でも、あと ${no.length}語 たりません。`+(be?'be動詞（am・are・is など）も 書きましょう。':ar?'a・an・the も 書きましょう。':'空らんの 数だけ 単語を 書きましょう。')}
+  return ''}
 /* くわしい説明 → その場で 3問 → 次の ステップ */
 function segMarks(){const q=LS.get('prog',{})[U.key]||{};document.querySelectorAll('.segs button').forEach(b=>b.classList.toggle('fin',!!q['r'+b.dataset.g]))}
 function vRead(g){const L=readOf(U.id,g-1),Q=L.filter(x=>x.k==='q'),N=U.segs.length,C=s=>U.rc[s[0]+'|'+s[1]]||null,rd=$('#rd');let ok=0;
   rd.innerHTML=`<section class="rd"><div class="rdh"><h2>📖 ステップ${g} くわしい説明</h2><button class="btn" id="rp">▶ 読み上げる</button></div>${readHTML(L,esc,words,blocks)}</section>
-  <section class="rd" id="tqs"><div class="rdh"><h2>✏️ やってみよう（3問）</h2></div>`+Q.map((q,i)=>{const n=q.o[0].split(' ').length;return `<form class="tq" data-i="${i}"><div class="jp">${i+1}. ${esc(q.jp)}</div><div class="en">${esc(q.q).replace('＿','<span class="gap">&nbsp;</span>')}</div>`+(q.o.length>1?mix([0,1,2]).map(k=>`<button type="button" class="ch" data-i="${k}">${esc(q.o[k])}</button>`).join(''):`<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':'単語を 1つ 書く'}"><div class="acts"><button class="go">答え合わせ</button></div>`)+`<div class="fb" aria-live="polite"></div></form>`}).join('')+`<div id="tqe"></div></section>`;
+  <section class="rd" id="tqs"><div class="rdh"><h2>✏️ やってみよう（3問）</h2></div>`+Q.map((q,i)=>{const n=q.o[0].split(' ').length;return `<form class="tq" data-i="${i}"><div class="jp">${i+1}. ${esc(q.jp)}</div><div class="en">${gaps(q.q,q.o.length>1?1:n)}</div>`+(q.o.length>1?mix([0,1,2]).map(k=>`<button type="button" class="ch" data-i="${k}">${esc(q.o[k])}</button>`).join(''):`<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':'単語を 1つ 書く'}"><div class="acts"><button class="go">答え合わせ</button></div>`)+`<div class="fb" aria-live="polite"></div></form>`}).join('')+`<div id="tqe"></div></section>`;
   const el=i=>rd.querySelector(`.ri[data-i="${i}"]`),un=()=>rd.querySelectorAll('.now').forEach(e=>e.classList.remove('now'));let on=false;$('#rp').hidden=!L.every(x=>x.k==='q'||readSay(x).every(C));const rp=$('#rp'),lab=()=>rp.textContent=on?'❚❚ 止める':'▶ 読み上げる';
   rp.onclick=async()=>{if(on&&playing){stop();un();on=false;return lab()}stop();const my=tok;on=playing=true;$('#pl').textContent='▶ 図で 聞く';lab();
     for(const [i,x] of L.entries()){if(x.k==='q')break;un();const e=el(i);e.classList.add('now');const r=e.getBoundingClientRect();if(r.bottom>innerHeight-40||r.top<0)scrollTo({top:scrollY+r.top-innerHeight*.25,behavior:'smooth'});
@@ -342,10 +350,10 @@ function vRead(g){const L=readOf(U.id,g-1),Q=L.filter(x=>x.k==='q'),N=U.segs.len
       $('#tqe').innerHTML=`<div class="clr2"><b>ステップ${g} クリア！</b><div class="acts" style="justify-content:center"><button type="button" class="go" id="tnx">${g<N?`次の ステップへ（${g+1} ${esc(U.segs[g])}）`:'例文へ 進む'}</button></div></div>`;
       $('#tnx').onclick=()=>{if(g<N){stop();vTalk(g+1);scrollTo(0,0)}else go(1)}}};
   const bad=(f,h)=>{const fb=f.querySelector('.fb');fb.className='fb ng';fb.innerHTML=`<b>✕ おしい！</b> ${h}<button type="button" class="lnk">上の 説明を 見る</button>`;fb.querySelector('.lnk').onclick=()=>rd.scrollIntoView({behavior:'smooth'})};
-  rd.querySelectorAll('.tq').forEach(f=>{const q=Q[+f.dataset.i];let miss=0;
+  rd.querySelectorAll('.tq').forEach(f=>{const q=Q[+f.dataset.i],n=q.o[0].split(' ').length;let miss=0;
     f.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{if(b.dataset.i==='0'){b.classList.add('ok');good(f,q)}else{b.classList.add('ng');b.disabled=true;bad(f,'もう一度 えらびましょう。')}});
     f.onsubmit=e=>{e.preventDefault();const inp=f.querySelector('input');if(!inp||inp.disabled)return;const v=inp.value.trim();if(!v)return inp.focus();
-      if([q.o[0],q.en,...q.alt].some(a=>wnorm(a)===wnorm(v)))good(f,q);else{miss++;bad(f,miss>1?`答えは <b style="font-family:system-ui,sans-serif">${esc(q.o[0])}</b> です。見ながら 書いて みましょう。`:'直して、もう一度 答え合わせを しましょう。')}}});
+      if([q.o[0],q.en,...q.alt].some(a=>wnorm(a)===wnorm(v)))good(f,q);else{const lk=lack(v,[q.o[0],...q.alt]);miss++;bad(f,miss>1?`${lk}答えは <b style="font-family:system-ui,sans-serif">${esc(q.o[0])}</b>${n>1?`（${n}語）`:''} です。見ながら 書いて みましょう。`:lk||'直して、もう一度 答え合わせを しましょう。')}}});
   segMarks()}
 
 /* ---- 例文 ---- */
@@ -420,7 +428,7 @@ const wnorm=s=>(' '+String(s).normalize('NFKC').toLowerCase().replace(/[’‘`�
 const QH={F:'空いている所を 書こう',W:'英文を 全部 書こう',S:'自分のことを 書こう'};
 function vWrite(open){closeSheet();const L=open?U.write:core(U.write);let t0='';
   $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">キーボードで 書きます。まちがえても、何回でも 直せます。</p>'+L.map((d,i)=>{const h=d.t!==t0?`<h2 class="sech">${QH[d.t]}</h2>`:'';t0=d.t;const n=d.t==='F'?d.a[0].split(' ').length:0;
-    return h+`<form class="dr" id="wr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.t==='W'?'':`<div class="en">${esc(d.q).replace(/＿/g,'<span class="gap">&nbsp;</span>')}</div>`}<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':n?'単語を 1つ 書く':'英文を 書く'}"><div class="acts"><button class="go">${d.t==='S'?'例と くらべる':'答え合わせ'}</button></div><div class="fb" aria-live="polite"></div></form>`}).join('');
+    return h+`<form class="dr" id="wr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.t==='W'?'':`<div class="en">${esc(d.q).replace(/＿/g,'<span class="gap">&nbsp;</span>')}${d.t==='F'&&n>1?`<small class="gn">（${n}語）</small>`:''}</div>`}<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':n?'単語を 1つ 書く':'英文を 書く'}"><div class="acts"><button class="go">${d.t==='S'?'例と くらべる':'答え合わせ'}</button></div><div class="fb" aria-live="polite"></div></form>`}).join('');
   if(!open&&L.length<U.write.length)moreBtn('mw',U.write.length-L.length,()=>{vWrite(1);$('#wr'+core(U.write).length).scrollIntoView()});
   L.forEach((d,i)=>{const el=$('#wr'+i),inp=el.querySelector('input'),fb=el.querySelector('.fb'),k0=U.write.indexOf(d);let miss=0;
     el.onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();
@@ -429,7 +437,7 @@ function vWrite(open){closeSheet();const L=open?U.write:core(U.write);let t0='';
       if(ok){const a=d.a[0],nt=[];if(/^[A-Z]/.test(a)&&!/^[A-Z]/.test(v))nt.push('文の 最初は 大文字');if(d.t==='W'&&!v.normalize('NFKC').endsWith(a.slice(-1)))nt.push(`最後に「${a.slice(-1)}」`);if(d.t==='W'&&/\bi\b/.test(v))nt.push('「わたし」の I は 大文字');
         prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`<b>○ せいかい！</b><div class="e">${esc(full(d))} <button type="button" class="qa">🔊 聞く</button></div>${esc(d.why)}${nt.length?`<div style="color:var(--sub)">次は ここも：${esc([...new Set(nt)].join('、'))}。</div>`:''}`;
         fb.querySelector('.qa').onclick=()=>playList([d.c]);petals();playList([DATA.good,d.c])}
-      else{miss++;el.classList.remove('done');fb.className='fb ng';fb.innerHTML=`<b>✕ おしい！</b>　${esc(d.why)}${miss>1?'<div><button type="button" class="lnk">答えを 見る</button></div>':'<div style="color:var(--sub)">直して、もう一度 答え合わせを しましょう。</div>'}`;
+      else{miss++;el.classList.remove('done');fb.className='fb ng';fb.innerHTML=`<b>✕ おしい！</b>　${lack(v,d.a)}${esc(d.why)}${miss>1?'<div><button type="button" class="lnk">答えを 見る</button></div>':'<div style="color:var(--sub)">直して、もう一度 答え合わせを しましょう。</div>'}`;
         const b=fb.querySelector('.lnk');if(b)b.onclick=()=>{fb.innerHTML=`答え：<div class="e">${esc(full(d))}</div>見ながら 書いて、もう一度 答え合わせを しましょう。`;playList([d.c])}}}})}
 
 /* ---- 重要ポイント ---- */
