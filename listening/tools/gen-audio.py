@@ -85,6 +85,8 @@ for k in ids:
         else:
             a,w=en(x[0],x[1],sp);W+=[[r2(pos+s),r2(pos+e)] for s,e in w]
         L.append([r2(pos),r2(pos+len(a)/R)]);P.append(a);pos+=len(a)/R
+    if c.get('bell'):
+        t=np.arange(int(1.1*R))/R;P+=[np.zeros(int(.3*R),np.float32),(.22*np.exp(-4*t)*(np.sin(2*np.pi*880*t)+.4*np.sin(2*np.pi*1760*t))).astype(np.float32)]
     P.append(np.zeros(int(.25*R),np.float32))
     subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(R),'-ac','1','-i','-','-b:a','40k',f'{root}/audio/{k}.mp3'],input=(np.concatenate(P)*32767).astype(np.int16).tobytes(),check=True)
     json.dump({'h':h,'w':W,'l':L} if W else {'h':h,'l':L},open(f,'w'));print(k,r2(pos),flush=True)

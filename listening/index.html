@@ -42,6 +42,7 @@ p{margin:0 0 10px}
 .pills{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
 .pills button{min-width:42px;height:42px;padding:0 8px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700}
 .pills .on{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}.pills .o{background:var(--okb);color:var(--ok)}.pills .x{background:var(--ngb);color:var(--ng)}
+.kn{font-size:14px;font-weight:700;color:var(--sub);align-self:center;margin:0 2px 0 6px}.kn:first-child{margin-left:0}
 .src{display:inline-block;background:#c92a2a;color:#fff;font-weight:700;border-radius:8px;padding:3px 12px;margin:0 0 10px;font-size:15px}
 .before{background:var(--tip);border-radius:12px;padding:10px 14px;margin:0 0 14px}
 .before b{display:block}
@@ -63,7 +64,7 @@ button.pic:hover:not(:disabled){border-color:var(--main)}
 .chs.sm{grid-template-columns:repeat(auto-fit,minmax(70px,1fr))}
 .ch{display:flex;gap:10px;align-items:center;flex-wrap:wrap;text-align:left;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;min-height:50px}
 .ch:hover:not(:disabled){border-color:var(--main)}.ch:disabled,.pic:disabled{cursor:default}
-.ch .k{font-weight:700;color:var(--main)}.ch u{text-decoration:none;font-weight:700;border-bottom:3px solid #f59f00}
+.ch>span:nth-child(2){max-width:calc(100% - 3.4em)}.ch .k{font-weight:700;color:var(--main)}.ch u{text-decoration:none;font-weight:700;border-bottom:3px solid #f59f00}
 .sel{border-color:var(--main)!important;box-shadow:0 0 0 2px var(--main)}
 .good{border-color:var(--ok)!important;box-shadow:0 0 0 2px var(--ok)}.ch.good{background:var(--okb)}
 .bad{border-color:var(--ng)!important}.ch.bad{background:var(--ngb)}
@@ -120,7 +121,7 @@ footer{color:var(--sub);font-size:14px;padding:0 16px 40px}
 <script src="data.js"></script>
 <script src="timing.js"></script>
 <script>
-const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],KA='アイウエオ';
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],KA='アイウエオカ';
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const ARR=v=>v==null?[]:Array.isArray(v)?v:[v];
 /* ── 記録 ── */
@@ -216,11 +217,11 @@ function demo(u){M.innerHTML=`<p>${u.goal}</p>${eye(u,1)}${u.demo.map((x,i)=>`<s
   $('.c',b).onclick=()=>{stop();kara(b,id,{cue:1}).done();ok()}});
  $('#nx').onclick=()=>go({u:u.id,step:2})}
 function quiz(u,z){const L=keys(u).filter(k=>k[0]===z);if(!V.k||V.k[0]!==z)V.k=L.find(k=>!S[u.id+k])||L[0];
- const k=V.k,x=item(u,k),id=u.id+k,t=z==='t',src=x.src||(t?u.test.src:'');let n=0,left=u.test.plays,done=false;
- M.innerHTML=`<div class="pills">${L.map((q,i)=>{const r=S[u.id+q];return `<button data-k="${q}" class="${q===k?'on':''} ${r?r[0]===size(item(u,q))?'o':'x':''}" aria-label="${i+1}問目">${i+1}</button>`}).join('')}</div>
+ const k=V.k,x=item(u,k),id=u.id+k,t=z==='t',src=x.src||(t?u.test.src:''),pl=t?x.plays||u.test.plays:0,ken=q=>(item(u,q).src||u.test.src).replace(/県?類題.*/,'').replace(/の?問題$/,'');let n=0,left=pl,done=false;
+ M.innerHTML=`<div class="pills">${L.map((q,i)=>{const r=S[u.id+q];return `${t&&(!i||ken(q)!==ken(L[i-1]))?`<span class="kn">${ken(q)}</span>`:''}<button data-k="${q}" class="${q===k?'on':''} ${r?r[0]===size(item(u,q))?'o':'x':''}" aria-label="${i+1}問目">${i+1}</button>`}).join('')}</div>
  ${t?`<span class="src">【実戦問題】${src}</span>`:eye(u,0)}
- <div class="before"><b>聞く前に、ここを見ます</b>${t?(x.k==='own'?'最後の質問に答えます。最後の1文を聞きのがさないようにしましょう。':'選択肢や絵のちがいを先に見つけておきましょう。')+(u.test.plays>1?`放送は${u.test.plays}回まで聞けます。`:'放送は1回だけです。'):x.lk}</div>
- ${x.q?`<p class="q">${x.q}</p>`:''}<div class="ctl"><button class="btn p play" id="pl">聞く${t?`（あと${left}回）`:''}</button>${t?'':'<button class="btn play" id="sl">ゆっくり聞く</button><button class="btn play" id="tx">英文を出しながら聞く</button>'}</div>
+ <div class="before"><b>聞く前に、ここを見ます</b>${t?(x.k==='own'?'最後の質問に答えます。最後の1文を聞きのがさないようにしましょう。':x.memo?'空所の前とあとのことばを先に見て、何が入るかを考えておきましょう。':'選択肢や絵のちがいを先に見つけておきましょう。')+(pl>1?`放送は${pl}回まで聞けます。`:'放送は1回だけです。'):x.lk}</div>
+ ${x.scene?`<p class="q">［${x.scene}］最後のチャイムに入ることばをえらびましょう。</p>`:''}${x.q?`<p class="q">${x.q}</p>`:''}<div class="ctl"><button class="btn p play" id="pl">聞く${t?`（あと${left}回）`:''}</button>${t?'':'<button class="btn play" id="sl">ゆっくり聞く</button><button class="btn play" id="tx">英文を出しながら聞く</button>'}</div>
  <div id="live" hidden>${script(x)}</div>${x.memo?`<div class="memo">${esc(x.memo)}</div>`:''}<div id="rs"></div><div id="sg">${stage(x,t?'':'look','button')}</div><div id="pt"></div><div id="af"></div>`;
  $$('.pills button').forEach(b=>b.onclick=()=>go({...V,k:b.dataset.k},1));
  const tog=f=>e=>{const b=e.currentTarget;if(b.classList.contains('busy')&&!t)return stop();if(b.classList.contains('busy'))return;f(b)};
@@ -236,7 +237,7 @@ function quiz(u,z){const L=keys(u).filter(k=>k[0]===z);if(!V.k||V.k[0]!==z)V.k=L
   /* 矢印（答え合わせ用）に差しかえる */
   g.innerHTML=stage(x,'cue','div');mk.forEach(([c,m])=>$(`[data-c="${c}"]`,g).classList.add(m));nu.forEach(([c,q])=>$(`[data-c="${c}"]`,g).insertAdjacentHTML('beforeend',`<span class="num">${q}</span>`));
   $$('.before,.ctl,.eye',M).forEach(e=>e.hidden=true);
-  $('#rs').innerHTML=`${x.k==='own'?'':`<div class="res ${got===total?'o':'x'}"><h3>${got===total?'○ 正解です':total>1?`${total}問中 ${got}問 正解です`:'✕ おしいです'}</h3>${total===1&&x.ans!==undefined&&typeof x.ans==='number'?`<p style="margin:0">答えは <b>${KA[x.ans]}</b> です。</p>`:''}${x.k==='order'?`<p style="margin:0">正しい順番は <b>${x.ans.map(i=>KA[i]).join(' → ')}</b> です。</p>`:''}</div>`}${body||''}`;
+  $('#rs').innerHTML=`${x.k==='own'?'':`<div class="res ${got===total?'o':'x'}"><h3>${got===total?'○ 正解です':total>1?`${total}問中 ${got}問 正解です`:'✕ おしいです'}</h3>${total===1&&x.ans!==undefined&&typeof x.ans==='number'?`<p style="margin:0">答えは <b>${x.ch&&x.ch[0]==='A'?x.ch[x.ans]:KA[x.ans]}</b> です。</p>`:''}${x.k==='sel'?`<p style="margin:0">答えは <b>${x.ans.map(i=>KA[i]).join(' と ')}</b> です。</p>`:''}${x.k==='order'?`<p style="margin:0">正しい順番は <b>${x.ans.map(i=>KA[i]).join(' → ')}</b> です。</p>`:''}</div>`}${body||''}`;
   $('#af').innerHTML=`${x.tip?`<div class="tp"><b>得点のコツ</b>${x.tip}</div>`:''}<div class="ctl"><button class="btn p play" id="ag">印と矢印を見ながら、もう一度聞く</button></div><div id="sc">${script(x)}</div><p class="jp">${x.jp}</p>
   <div class="nx"><button class="btn" id="re">この問題をやり直す</button><button class="btn p" id="nx">${k===L[L.length-1]?t?'結果を見る':'実戦へ進む':'次の問題へ'}</button></div>`;
   $('#ag').onclick=e=>{const b=e.currentTarget;if(b.classList.contains('busy'))return stop();const q=kara(M,id,{cue:1}),top=$('#sg').getBoundingClientRect();if((x.one||x.pics)&&top.top<0)$('#sg').scrollIntoView({block:'start'});play(id,{btn:b,tick:q.tick,end:()=>{q.done();$$('[data-cue]',M).forEach(a=>a.classList.add('on'))}})};
@@ -249,6 +250,9 @@ function quiz(u,z){const L=keys(u).filter(k=>k[0]===z);if(!V.k||V.k[0]!==z)V.k=L
   const d=()=>{B.forEach((b,i)=>{$('.num',b)&&$('.num',b).remove();const j=o.indexOf(i);if(j>=0)b.insertAdjacentHTML('beforeend',`<span class="num">${j+1}</span>`)});$('#ok').disabled=o.length<B.length};
   B.forEach((b,i)=>b.onclick=()=>{if(!ready())return;o.includes(i)?o=o.filter(j=>j!==i):o.push(i);d()});$('#cl').onclick=()=>{o=[];d()};
   $('#ok').onclick=()=>{const g=o.every((v,i)=>v===x.ans[i]);p.innerHTML='';fin(g?1:0,1)}}
+ if(x.k==='sel'){let o=[];const B=$$('#sg [data-c]');$('#pt').innerHTML='<div class="ctl"><button class="btn p" id="ok" disabled>答え合わせ</button></div>';
+  B.forEach((b,i)=>b.onclick=()=>{if(!ready())return;o.includes(i)?o=o.filter(j=>j!==i):o.length<x.ans.length?o.push(i):say(`えらべるのは${x.ans.length}つまでです。`);B.forEach((c,j)=>c.classList.toggle('sel',o.includes(j)));$('#ok').disabled=o.length<x.ans.length});
+  $('#ok').onclick=()=>{$('#pt').innerHTML='';o.forEach(i=>x.ans.includes(i)||B[i].classList.add('bad'));x.ans.forEach(i=>B[i].classList.add('good'));fin(o.every(i=>x.ans.includes(i))?1:0,1)}}
  if(x.parts){const A=x.parts.map(()=>null),p=$('#pt');
   p.innerHTML=x.parts.map((q,i)=>`<div class="part" data-i="${i}"><b ${q.q&&!isJ(q.q)?'class="en" lang="en"':''}>${q.q?(/^[①-⑨\d]/.test(q.q)?'':`${i+1}. `)+diff(q.q):`No. ${i+1}`}</b>${q.ty==='in'?`<input type="text" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="${q.q}に入る英語">`:`<div class="chs">${q.ch.map((c,j)=>`<button class="ch" data-j="${j}"><span class="k">${KA[j]}</span><span ${isJ(c)?'':'class="en" lang="en"'}>${esc(c)}</span></button>`).join('')}</div>`}<div class="ex"></div></div>`).join('')+'<div class="ctl"><button class="btn p" id="ok" disabled>答え合わせ</button></div>';
   const chk=()=>$('#ok').disabled=A.some(a=>a===null||a==='');
