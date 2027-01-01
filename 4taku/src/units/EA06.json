@@ -1,0 +1,58 @@
+{
+ "title": "一般動詞 否定文",
+ "next": "EA07",
+ "explain": [
+  {
+   "h": "「〜しない」は don't / doesn't",
+   "point": [
+    "動詞の前に **don't**",
+    "he・she・1人のときは **doesn't**。うしろの動詞に s はつけない"
+   ],
+   "examples": [
+    [
+     "I don't play tennis.",
+     "私はテニスをしません。"
+    ],
+    [
+     "You don't speak Japanese.",
+     "あなたは日本語を話しません。"
+    ],
+    [
+     "He doesn't cook.",
+     "彼は料理をしません。"
+    ],
+    [
+     "She doesn't swim.",
+     "彼女は泳ぎません。"
+    ]
+   ],
+   "narration": [
+    "今日は、一般動詞の否定文、「〜しません」を勉強しましょう。",
+    "一般動詞の文では、動詞の前に {{don't}} を置きます。{{I don't play tennis.}} 私はテニスをしません。",
+    "主語が {{he}} や {{she}} など1人のときは、{{don't}} ではなく {{doesn't}} を使います。{{He doesn't cook.}} 彼は料理をしません。",
+    "このとき、{{doesn't}} のうしろの動詞には {{s}} をつけません。{{She doesn't swim.}} です。{{swims}} にはしません。",
+    "be動詞の否定文とまちがえないように、一般動詞は {{don't}} か {{doesn't}}、と覚えましょう。",
+    "では、例題に進みましょう。"
+   ]
+  }
+ ],
+ "groups": [
+  [
+   "don't",
+   "doesn't",
+   "isn't",
+   "aren't"
+  ],
+  {
+   "verbs": [
+    "play",
+    "speak",
+    "cook",
+    "swim",
+    "eat",
+    "study"
+   ]
+  }
+ ],
+ "id": "EA06"
+}
