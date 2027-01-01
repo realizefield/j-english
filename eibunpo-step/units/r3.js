@@ -15,9 +15,9 @@ c1:[`# 文を 作る 前に、2つに 分ける
 「好きです」は「です」で 終わりますが、like という 動詞を 使います。日本語に だまされない ように しましょう。
 x She is works at a hospital. // 動詞が 2つ あります。is を 取ります。
 x Is she work here? // work が あるので Does です。
-? 彼女は 病院で 働いて います。 | She [works/is work/work] at a hospital.
-? あなたは いそがしいですか。 | [Are] you busy?
-? 彼は ここで 働いて いますか。（work） | [Does he work] here?`,
+? 彼女は 病院で 働いて います。 | She [works/is work/work/working] at a hospital.
+? 彼は ここで 働いて いますか。（work） | [Does he work/Does he works/Do he work/Is he work] here?
+? あなたは いそがしいですか。 | [Are] you busy?`,
 `# いつの ことかで 形を えらぶ
 同じ「歩く」でも、いつの ことかで 4つの 形に なります。
 | ふだん・今の こと | I walk to school. |
@@ -35,9 +35,9 @@ x Is she work here? // work が あるので Does です。
 ~ I know him. // わたしは 彼を 知って います。
 x I am knowing him. // I know に します。
 x He goes to bed at ten yesterday. // yesterday なので went です。
-? 彼は 昨日 10時に ねました。 | He [went/goes/is going] to bed at ten yesterday.
-? わたしは 今 歩いて います。（walk） | I am [walking] now.
-? わたしは そのとき 本を 読んで いました。（read） | I [was reading] a book then.`,
+? 彼は 昨日 10時に ねました。 | He [went/goes/is going/gone] to bed at ten yesterday.
+? わたしは そのとき 本を 読んで いました。（read） | I [was reading/am reading/was read/were reading] a book then.
+? わたしは 今 歩いて います。（walk） | I am [walking] now.`,
 `# 「〜が あります」の おさらい
 場所に 何かが ある ことを 知らせるときは、There is か There are です。
 = There was:b|a festival:s|in my town.:p // わたしの 町で お祭りが ありました。
@@ -55,9 +55,9 @@ x He goes to bed at ten yesterday. // yesterday なので went です。
 | I am play tennis. | → am を 取る |
 | There is two cats. | → are |
 x There was two cats. // 2ひきなので were です。
-? わたしの 町で お祭りが ありました。 | There [was/were/is] a festival in my town.
-? 彼は それが 好きでは ありません。 | He [doesn't] like it.
-? 彼女は 行きませんでした。（go） | She [didn't go].`],
+? わたしの 町で お祭りが ありました。 | There [was/were/is/are] a festival in my town.
+? 彼女は 行きませんでした。（go） | She [didn't go/didn't went/doesn't go/wasn't go].
+? 彼は それが 好きでは ありません。 | He [doesn't] like it.`],
 c2:[`# これからの ことは 2つの 言い方
 | be going to ＋ もとの 形 | 前から 決めて いた 予定 |
 | will ＋ もとの 形 | 今 決めた こと・自然に そうなる こと |
@@ -73,9 +73,9 @@ c2:[`# これからの ことは 2つの 言い方
 ~ It is going to be hot. // 暑く なりそうです。
 x He will is fifteen. // will の 後ろは be です。
 x We are going to moving. // to の 後ろは move です。
-? わたしたちは 来月 引っこす 予定です。 | We are going [to move/move/to moving] next month.
-? 手伝いますよ。（今 決めた） | I [will] help you.
-? 彼は 明日 15さいに なります。 | He [will be] fifteen tomorrow.`,
+? わたしたちは 来月 引っこす 予定です。 | We are going [to move/move/to moving/moved] next month.
+? 彼は 明日 15さいに なります。 | He [will be/will/will is/is be] fifteen tomorrow.
+? 手伝いますよ。（今 決めた） | I [will] help you.`,
 `# 打ち消し・質問
 be going to は be動詞の 文、will は 助動詞の 文です。やり方が ちがいます。
 | be going to | He isn't going to come. | Is he going to come? |
@@ -90,9 +90,9 @@ be going to は be動詞の 文、will は 助動詞の 文です。やり方が
 Will で 聞かれたら will で、Are で 聞かれたら am で 答えます。最初の ことばに 合わせましょう。
 x Do you going to come? // 正しくは Are you going to です。
 x He doesn't will come. // 正しくは won't です。
-? 彼は 来ないでしょう。 | He [won't/isn't/doesn't] come.
-? 彼は 来る 予定ですか。 | [Is] he going to come?
-? どのくらい 泊まる 予定ですか。（stay） | How long are you [going to stay]?`,
+? 彼は 来ないでしょう。 | He [won't/isn't/doesn't/don't] come.
+? どのくらい 泊まる 予定ですか。（stay） | How long are you [going to stay/going stay/go to stay/going to staying]?
+? 彼は 来る 予定ですか。 | [Is] he going to come?`,
 `# if と when の 中では will を 使わない
 「もし 今 出れば、バスに 間に合うでしょう」という 文を 考えましょう。この 文には、「もし 〜なら」の 部分と、「〜でしょう」の 部分の 2つが あります。
 = If you leave now,:z|you:s|will catch:v|the bus.:o // もし 今 出れば、バスに 間に合うでしょう。
@@ -108,9 +108,9 @@ x He doesn't will come. // 正しくは won't です。
 ~ I'm meeting Kate tonight. // わたしは 今夜 ケイトと 会います。
 x If it will rain tomorrow, I will stay home. // rains に します。
 x If it rain tomorrow, 〜 // it なので s が 必要です。
-? もし 明日 雨なら、家に います。 | If it [rains/will rain/rained] tomorrow, I will stay home.
-? もし 今 出れば、間に合うでしょう。 | If you leave now, you [will] catch the bus.
-? 着いたら 電話します。（arrive） | I will call you [when I arrive].`],
+? もし 明日 雨なら、家に います。 | If it [rains/will rain/rained/raining] tomorrow, I will stay home.
+? 着いたら 電話します。（arrive） | I will call you [when I arrive/when I will arrive/when arrive I/when I arriving].
+? もし 今 出れば、間に合うでしょう。 | If you leave now, you [will] catch the bus.`],
 c3:[`# 助動詞の 意味を 整理する
 | can | 〜できる・〜しても よい |
 | may | 〜しても よい・〜かもしれない |
@@ -130,9 +130,9 @@ may と must には 2つの 意味が あります。「〜しても よい／�
 ~ You must be hungry. // おなかが すいて いるでしょう（にちがいない）。
 どの 助動詞も、後ろは もとの 形です。
 x He must is tired. // be に します。
-? 彼は つかれて いるに ちがいありません。 | He must [be/is/to be] tired.
-? 彼は つかれて いるかもしれません。 | He [may=might] be tired.
-? あなたは 勉強した ほうが いいです。（study） | You [should study].`,
+? 彼は つかれて いるに ちがいありません。 | He must [be/is/to be/being] tired.
+? あなたは 勉強した ほうが いいです。（study） | You [should study/should studies/should to study/are should study].
+? 彼は つかれて いるかもしれません。 | He [may=might] be tired.`,
 `# 打ち消すと 意味が かわる
 must と have to は 似て いますが、打ち消すと 反対の ような 意味に なります。
 | must not | 〜しては いけない（禁止） |
@@ -153,9 +153,9 @@ must には 過去の 形が ありません。だから have to を 過去に �
 「しなくて いいよ」と 答えるときは、don't have to です。must not だと「しては だめ」に なって しまいます。
 ~ Must I go? — No, you don't have to. // 行かなければ なりませんか。— いいえ、行かなくて いいです。
 x I musted go. // 正しくは had to です。
-? それを 開けては いけません。 | You must [not/don't/no] open it.
-? 行かなくて いいです。 | You don't [have] to go.
-? わたしは 昨日 行かなければ なりませんでした。 | I [had to go] yesterday.`,
+? それを 開けては いけません。 | You must [not/don't/no/doesn't] open it.
+? わたしは 昨日 行かなければ なりませんでした。 | I [had to go/must went/have to go/had to went] yesterday.
+? 行かなくて いいです。 | You don't [have] to go.`,
 `# 会話で 使う 助動詞
 | May I 〜? | 〜しても よろしいですか |
 | Could you 〜? | 〜して くださいませんか |
@@ -176,9 +176,9 @@ want to の ていねいな 形です。お店や 電話で 使います。
 ~ I'd like to see Mr. Suzuki. // 鈴木さんに お会いしたいのですが。
 x Could you helping me? // 後ろは もとの 形の help です。
 x Shall I go to the park?（2人で 行く） // 2人なので Shall we です。
-? ここに すわっても よろしいですか。 | May [I/you/we] sit here?
-? （わたしが）手伝いましょうか。 | [Shall] I help you?
-? 鈴木さんに お会いしたいのですが。（see） | I'd [like to see] Mr. Suzuki.`],
+? ここに すわっても よろしいですか。 | May [I/you/we/me] sit here?
+? 鈴木さんに お会いしたいのですが。（see） | I'd [like to see/like see/like seeing/like to saw] Mr. Suzuki.
+? （わたしが）手伝いましょうか。 | [Shall] I help you?`],
 c4:[`# 英語の 文は 5つの 形
 どんなに 長い 文でも、骨組みは 5つの どれかです。in the park や yesterday などの 飾りを 取ると、見えて きます。
 | ① だれが・する | Birds fly.（鳥は 飛ぶ） |
@@ -195,9 +195,9 @@ c4:[`# 英語の 文は 5つの 形
 = We:s|call:v|him:o|Ken.:n // him ＝ Ken に なる → ⑤
 ~ I walk in the park every day. // in the park と every day を 取ると I walk. → ①
 順番を 数字で おぼえる 必要は ありません。「＝ に なるか」を 考える ことが 大切です。
-? She looks happy. は？ | [だれが ＝ 様子/だれが 何を/人に ものを]
-? 彼は わたしに 本を くれました。 | He gave [me] a book.
-? 彼女は うれしそうに 見えます。（happy） | She [looks happy].`,
+? She looks happy. は？ | [だれが ＝ 様子/だれが 何を/人に ものを/だれが だれを 〜に]
+? 彼女は うれしそうに 見えます。（happy） | She [looks happy/looks happily/look happy/looks to happy].
+? 彼は わたしに 本を くれました。 | He gave [me] a book.`,
 `# 「Aを Bと よぶ」
 call の 後ろに、「だれを」と「何と」を ならべます。「と」に あたる ことばは ありません。ならべる だけです。
 1) We call を 置きます。
@@ -220,9 +220,9 @@ make も 同じ 形で 使えます。「その 知らせは わたしを うれ
 ~ What do you call this flower? // この 花を 何と よびますか。
 x We call he Ken. // 「彼を」は him です。
 x The news made me happily. // 様子の happy の ままです。
-? わたしたちは 彼を ケンと よびます。 | We call [him Ken/Ken him/he Ken].
-? その 知らせは わたしを うれしく しました。 | The news made me [happy].
-? 部屋を きれいに して おいて ください。（the room） | Please keep [the room clean].`,
+? わたしたちは 彼を ケンと よびます。 | We call [him Ken/Ken him/he Ken/his Ken].
+? 部屋を きれいに して おいて ください。（the room） | Please keep [the room clean/clean the room/the room cleanly/the room to clean].
+? その 知らせは わたしを うれしく しました。 | The news made me [happy].`,
 `# 同じ make でも 形が ちがう
 make には「作る」と「〜に する」の 2つの 意味が あります。後ろを 見て 決めます。
 = She:s|made:v|me:r|a cake.:o // 彼女は わたしに ケーキを 作って くれました。
@@ -239,9 +239,9 @@ make には「作る」と「〜に する」の 2つの 意味が あります�
 ~ He found me a seat. // 彼は わたしに 席を 見つけて くれました。
 日本語に するときは、「その 歌を 聞くと 悲しく なる」のように、自然な 言い方に かえて よいです。
 x This song makes sad me. // 人が 先です。
-? She made me a cake. の 意味 | [わたしに ケーキを 作った/わたしを ケーキに した/わたしが ケーキを 作った]
-? この 歌は わたしを 悲しく します。（sad） | This song makes me [sad].
-? 彼女は わたしを うれしく しました。（happy） | She [made me happy].`],
+? She made me a cake. の 意味 | [わたしに ケーキを 作った/わたしを ケーキに した/わたしが ケーキを 作った/わたしの ケーキを 食べた]
+? 彼女は わたしを うれしく しました。（happy） | She [made me happy/made happy me/made me happily/made I happy].
+? この 歌は わたしを 悲しく します。（sad） | This song makes me [sad].`],
 c5:[`# 「する」か「される」か
 最初に 置く ことばが、自分で する ほうか、される ほうかを 考えます。歌は、自分では 何も 愛しません。「愛される」ほうです。
 = Many people:s|love:v|this song.:o // 多くの 人が この 歌を 愛して います。
@@ -260,9 +260,9 @@ be動詞と 過去分詞は、いつも 2つ いっしょです。どちらが �
 x This song loved by many people. // is が 必要です。
 x This song is love by many people. // loved に します。
 x This song loves by many people. // 歌が 愛する ほうに なって しまいます。
-? この 歌は 多くの 人に 愛されて います。 | This song is [loved/loving/love] by many people.
-? この 橋は 去年 建てられました。 | This bridge [was] built last year.
-? これらの 車は 日本で 作られて います。（make） | These cars [are made] in Japan.`,
+? この 歌は 多くの 人に 愛されて います。 | This song is [loved/loving/love/loves] by many people.
+? これらの 車は 日本で 作られて います。（make） | These cars [are made/is made/are making/are make] in Japan.
+? この 橋は 去年 建てられました。 | This bridge [was] built last year.`,
 `# 3つ目の 形を 型で おぼえる
 過去分詞は、受け身でも、現在完了でも、名詞の 説明でも 使います。ここで おぼえると、中3の 勉強が とても 楽に なります。
 | 3つとも 同じ | cut・cut・cut　put・put・put |
@@ -278,9 +278,9 @@ x This song loves by many people. // 歌が 愛する ほうに なって しま
 = This picture:s|was taken:v|in Nara.:p // この 写真は 奈良で とられました。
 ~ The window was broken. // 窓が 割られました。
 x The window was broke. // 3つ目の 形の broken です。
-? speak の 3つ目の 形 | [spoken/spoke/speaked]
-? make の 3つ目の 形 | [made]
-? この 写真は 奈良で とられました。（take） | This picture was [taken] in Nara.`,
+? speak の 3つ目の 形 | [spoken/spoke/speaked/speaking]
+? この 写真は 奈良で とられました。（take） | This picture was [taken/took/taking/take] in Nara.
+? make の 3つ目の 形 | [made]`,
 `# 打ち消す・たずねる
 受け身は be動詞の 文です。do・does・did は 出て きません。
 = The door:s|isn't locked.:v // その ドアは かぎが かかって いません。
@@ -299,9 +299,9 @@ this cake は、答えでは it に なります。
 ~ What language is spoken in Canada? // カナダでは 何語が 話されて いますか。
 x Did this picture taken by Emi? // be動詞の Was です。
 x When it was built? // was が 先です。
-? その ドアは かぎが かかって いますか。 | [Is/Does/Did] the door locked?
-? この 写真は エミに よって とられましたか。（take） | [Was] this picture taken by Emi?
-? それは いつ 建てられましたか。（build） | When [was it built]?`],
+? その ドアは かぎが かかって いますか。 | [Is/Does/Did/Do] the door locked?
+? それは いつ 建てられましたか。（build） | When [was it built/it was built/was it build/did it built]?
+? この 写真は エミに よって とられましたか。（take） | [Was] this picture taken by Emi?`],
 c6:[`# 「〜される ことが できる」
 can や will などの 後ろは、いつも もとの 形です。受け身の be動詞 is も、もとの 形の be に なります。
 1) Stars are seen here. を 作ります。
@@ -320,9 +320,9 @@ can や will などの 後ろは、いつも もとの 形です。受け身の 
 ~ The festival will be held tomorrow. // お祭りは 明日 行われます。
 x Stars can are seen. // be に します。
 x Stars can seen. // be が ぬけて います。
-? ここでは 星が 見られます。 | Stars can [be seen/are seen/seen] here.
-? お祭りは 明日 行われます。 | The festival will [be] held tomorrow.
-? この 仕事は 今日 終えられなければ なりません。（finish） | This work must [be finished] today.`,
+? ここでは 星が 見られます。 | Stars can [be seen/are seen/seen/be see] here.
+? この 仕事は 今日 終えられなければ なりません。（finish） | This work must [be finished/finished/is finished/be finish] today.
+? お祭りは 明日 行われます。 | The festival will [be] held tomorrow.`,
 `# 「〜と よばれて いる」
 We call him Ken. を「彼」を 主役に して 言います。
 1) him を He に かえて、最初に 置きます。
@@ -340,9 +340,9 @@ give には「人に」と「ものを」が あります。どちらを 主役�
 ~ We are taught English by Mr. Green. // わたしたちは グリーン先生に 英語を 教わって います。
 x He is called as Ken. // as は いりません。
 x I gave a watch.（もらった とき） // 「あたえた」に なります。was given です。
-? 彼は ケンと よばれて います。 | He is [called Ken/calling Ken/called to Ken].
-? わたしは 時計を もらいました。（give） | I was [given] a watch.
-? この 花は サクラと よばれて います。 | This flower [is called] sakura.`,
+? 彼は ケンと よばれて います。 | He is [called Ken/calling Ken/called to Ken/called as Ken].
+? この 花は サクラと よばれて います。 | This flower [is called/is calling/calls/is call] sakura.
+? わたしは 時計を もらいました。（give） | I was [given] a watch.`,
 `# by では ない ことばを 使う 受け身
 ふつう「〜に よって」は by です。でも、次の ものは 決まった ことばを 使います。まるごと おぼえます。
 | be known to 人 | 〜に 知られて いる |
@@ -362,9 +362,9 @@ x I gave a watch.（もらった とき） // 「あたえた」に なります
 ~ She is known to everyone. // 彼女は みんなに 知られて います。
 x The mountain is covered by snow. // 入試では with と おぼえます。
 x I am interested with music. // 正しくは in です。
-? 山は 雪で おおわれて います。 | The mountain is covered [with/to/in] snow.
-? この つくえは 木で できて います。 | This desk is made [of] wood.
-? わたしは 歴史に 興味が あります。 | I am [interested in] history.`],
+? 山は 雪で おおわれて います。 | The mountain is covered [with/to/in/at] snow.
+? わたしは 歴史に 興味が あります。 | I am [interested in/interesting in/interested at/interest in] history.
+? この つくえは 木で できて います。 | This desk is made [of] wood.`],
 c7:[`# 昔から 今まで つながって いる
 「わたしは 10年前に ここに 住んで いた」と「わたしは 10年間 ずっと ここに 住んで いる」は ちがいます。1つ目は、もう 終わった 話です。2つ目は、今も 続いて いる 話です。今も 続いて いる ことを 言うときは、have ＋ 過去分詞を 使います。
 | 過去の 形 | I lived here ten years ago.（今は 分からない） |
@@ -382,9 +382,9 @@ be の 3つ目の 形は been です。
 日本語では「住んで います」としか 言わないので、「10年間」「〜から」の ことばを 見て 気づく ことが 大切です。
 x I live here for ten years. // 昔から 続くので have lived です。
 x She has is busy. // 正しくは been です。
-? わたしは 10年間 ここに 住んで います。 | I have [lived/live/living] here for ten years.
-? 彼女は 月曜日から いそがしいです。 | She [has] been busy since Monday.
-? わたしは 3年間 この かばんを 使って います。（use） | I [have used] this bag for three years.`,
+? わたしは 10年間 ここに 住んで います。 | I have [lived/live/living/to live] here for ten years.
+? わたしは 3年間 この かばんを 使って います。（use） | I [have used/has used/have using/have use] this bag for three years.
+? 彼女は 月曜日から いそがしいです。 | She [has] been busy since Monday.`,
 `# for と since
 どちらも「ずっと」の 文で 使います。後ろに 来る ことばが ちがいます。
 | for ＋ 長さ | 〜の 間（for three days・for a long time） |
@@ -403,9 +403,9 @@ x She has is busy. // 正しくは been です。
 he's は he is と 同じ 形です。後ろが 過去分詞なら he has です。
 x since three days // 長さなので for です。
 x for last Monday // 始まりなので since です。
-? 3日間 | [for/since/from] three days
-? 月曜日から | [since] Monday
-? わたしは 5年間 彼を 知って います。 | I have known him [for five years].`,
+? 3日間 | [for/since/from/in] three days
+? わたしは 5年間 彼を 知って います。 | I have known him [for five years/since five years/for five year/five years for].
+? 月曜日から | [since] Monday`,
 `# 打ち消す・たずねる・長さを 聞く
 have が 自分で 動きます。do や does は 使いません。
 = I:s|haven't seen:v|him:o|since May.:w // わたしは 5月から 彼に 会って いません。
@@ -423,9 +423,9 @@ How long を 最初に 置いて、後ろに 質問の 形を 続けます。
 「いつから ですか」と 聞きたい ときも、When では なく How long を 使うのが ふつうです。When は「いつの 1点」を 聞く ことばだからです。
 x Do you have been busy? // 正しくは Have you been です。
 x How long you have lived here? // have が 先です。
-? わたしは 5月から 彼に 会って いません。 | I [haven't/didn't/don't] seen him since May.
-? あなたは ずっと いそがしいですか。 | [Have] you been busy?
-? どのくらい ここに 住んで いますか。（live） | How long [have you lived] here?`],
+? わたしは 5月から 彼に 会って いません。 | I [haven't/didn't/don't/hasn't] seen him since May.
+? どのくらい ここに 住んで いますか。（live） | How long [have you lived/you have lived/did you lived/have you live] here?
+? あなたは ずっと いそがしいですか。 | [Have] you been busy?`],
 c8:[`# 「〜した ことが ある」
 have ＋ 過去分詞は、経験を 言うときにも 使います。昔 した ことが、今の 自分の「経験」として 残って いる、と 考えます。形は「ずっと 〜して いる」と 同じです。
 = I:s|have seen:v|the movie:o|before.:w // わたしは 前に その 映画を 見た ことが あります。
@@ -442,9 +442,9 @@ have ＋ 過去分詞は、経験を 言うときにも 使います。昔 し�
 「昨日」「3年前」のような はっきりした 時が ある ときは、過去の 形に します。
 x I have seen it yesterday. // yesterday が あるので I saw です。
 x I have saw the movie. // 3つ目の 形の seen です。
-? わたしは その 映画を 見た ことが あります。 | I have [seen/saw/see] the movie.
-? わたしは この 本を 2回 読みました。（経験） | I have read this book [twice].
-? 彼女は 前に 彼に 会った ことが あります。（meet） | She [has met] him before.`,
+? わたしは その 映画を 見た ことが あります。 | I have [seen/saw/see/seeing] the movie.
+? 彼女は 前に 彼に 会った ことが あります。（meet） | She [has met/have met/has meet/has meeting] him before.
+? わたしは この 本を 2回 読みました。（経験） | I have read this book [twice].`,
 `# 「今までに 〜した ことが ありますか」
 ever は「今までに」です。質問の 文で、過去分詞の 前に 置きます。
 1) You have eaten natto. を 作ります。
@@ -463,9 +463,9 @@ never は「一度も ない」です。not の 代わりに 入れます。neve
 | How many times | 何回（回数） |
 x I haven't never played golf. // not と never を 両方 使わない ように します。
 x Did you ever eaten natto? // 正しくは Have you ever です。
-? 今までに 納豆を 食べた ことが ありますか。 | Have you ever [eaten/ate/eat] natto?
-? わたしは 一度も ゴルフを した ことが ありません。 | I have [never] played golf.
-? 何回 それを 読みましたか。 | How many [times have you] read it?`,
+? 今までに 納豆を 食べた ことが ありますか。 | Have you ever [eaten/ate/eat/eating] natto?
+? 何回 それを 読みましたか。 | How many [times have you/time have you/times you have/times are you] read it?
+? わたしは 一度も ゴルフを した ことが ありません。 | I have [never] played golf.`,
 `# 「行った ことが ある」は been
 「京都へ 行った ことが ある」の「行った」には、gone では なく been を 使います。been は be の 3つ目の 形で、「そこに いた ことが ある」、つまり「行って、もう 帰って きた」という 意味に なります。
 = I:s|have been to:v|Hawaii:p|once.:w // わたしは 1回 ハワイに 行った ことが あります。
@@ -481,9 +481,9 @@ x Did you ever eaten natto? // 正しくは Have you ever です。
 「外国へ」の abroad と「そこへ」の there の 前には、to を つけません。
 ~ She has been abroad twice. // 彼女は 2回 外国へ 行った ことが あります。
 x I have gone to Kyoto three times. // 経験なので been です。
-? わたしは 1回 ハワイに 行った ことが あります。 | I have [been/gone/went] to Hawaii once.
-? 彼は ハワイに 行って しまいました。（今 いない） | He has [gone] to Hawaii.
-? 京都へ 行った ことが ありますか。 | Have you ever [been to] Kyoto?`],
+? わたしは 1回 ハワイに 行った ことが あります。 | I have [been/gone/went/go] to Hawaii once.
+? 京都へ 行った ことが ありますか。 | Have you ever [been to/go to/went to/been at] Kyoto?
+? 彼は ハワイに 行って しまいました。（今 いない） | He has [gone] to Hawaii.`],
 c9:[`# 「ちょうど 〜した ところ」「もう 〜した」
 have ＋ 過去分詞の 3つ目の 意味です。終わったばかりで、今に つながって いる ことを 言います。
 | just | ちょうど（今 〜した ところ） |
@@ -499,9 +499,9 @@ have ＋ 過去分詞の 3つ目の 意味です。終わったばかりで、�
 ~ The bus has just come. // バスが ちょうど 来た ところです。
 x I have finished just lunch. // just は 過去分詞の 前です。
 x She has already leave home. // 3つ目の 形の left です。
-? ちょうど 昼食を 終えた ところです。 | I have [just/yet/ever] finished lunch.
-? 彼女は もう 家を 出ました。 | She has [already] left home.
-? バスが ちょうど 来た ところです。（come） | The bus has [just come].`,
+? ちょうど 昼食を 終えた ところです。 | I have [just/yet/ever/ago] finished lunch.
+? バスが ちょうど 来た ところです。（come） | The bus has [just come/just came/just coming/come yet].
+? 彼女は もう 家を 出ました。 | She has [already] left home.`,
 `# yet は 2つの 意味
 yet は 文の 最後に 置きます。打ち消しの 文か 質問の 文かで、意味が かわります。
 | 打ち消し ＋ yet | まだ（〜して いない） |
@@ -519,9 +519,9 @@ yet は 文の 最後に 置きます。打ち消しの 文か 質問の 文か�
 | いいえ、まだです | No, not yet. / No, I haven't. |
 x I haven't finished it already. // 打ち消しの「まだ」は yet です。
 x Have you yet finished it? // yet は 文の 最後です。
-? まだ それを 終えて いません。 | I haven't finished it [yet/already/just].
-? もう 昼食を 食べましたか。 | Have you eaten lunch [yet]?
-? 「いいえ、まだです」 | No, [not yet].`,
+? まだ それを 終えて いません。 | I haven't finished it [yet/already/just/ever].
+? 「いいえ、まだです」 | No, [not yet/yet not/not just/not already].
+? もう 昼食を 食べましたか。 | Have you eaten lunch [yet]?`,
 `# 過去の 形と どう ちがう？
 かぎを なくした 話で くらべます。
 = I:s|lost:v|my key:o|yesterday.:w // わたしは 昨日 かぎを なくしました。
@@ -539,9 +539,9 @@ x Have you yet finished it? // yet は 文の 最後です。
 「はっきり した 昔の 時」と have は、いっしょに 使えません。入試で いちばん ねらわれる ところです。
 x I have lost my key yesterday. // yesterday が あるので lost です。
 x When have you finished it? // When did you finish it? です。
-? わたしは 昨日 かぎを なくしました。 | I [lost/have lost/lose] my key yesterday.
-? かぎを なくして しまいました。（今も ない） | I [have] lost my key.
-? いつ それを 終えましたか。（finish） | When [did you finish] it?`],
+? わたしは 昨日 かぎを なくしました。 | I [lost/have lost/lose/losing] my key yesterday.
+? いつ それを 終えましたか。（finish） | When [did you finish/have you finished/you finished/did you finished] it?
+? かぎを なくして しまいました。（今も ない） | I [have] lost my key.`],
 c10:[`# 使い方①「〜する こと」
 to ＋ もとの 形は、まず「〜する こと」です。ものの 名前と 同じ 場所に 置けます。
 | 何を | I want to go.（行く ことを ほしがる → 行きたい） |
@@ -558,9 +558,9 @@ to ＋ もとの 形は、まず「〜する こと」です。ものの 名前�
 ~ The important thing is not to give up. // 大切な ことは、あきらめない ことです。
 x My dream is become a singer. // to が 必要です。
 x She wanted to went. // to の 後ろは go です。
-? わたしの 夢は 歌手に なる ことです。 | My dream is [to become/become/to becoming] a singer.
-? 彼女は 行きたかったです。 | She [wanted] to go.
-? わたしは 本を 読む ことが 好きです。（read） | I like [to read books].`,
+? わたしの 夢は 歌手に なる ことです。 | My dream is [to become/become/to becoming/became] a singer.
+? わたしは 本を 読む ことが 好きです。（read） | I like [to read books/read books/to reads books/to reading books].
+? 彼女は 行きたかったです。 | She [wanted] to go.`,
 `# 使い方②「〜する ために」「〜して」
 文が もう 終わって いる 後ろに、to ＋ もとの 形を 足します。
 = He:s|got up:v|early:k|to catch the bus.:w // 彼は バスに 乗る ために 早く 起きました。
@@ -576,9 +576,9 @@ x She wanted to went. // to の 後ろは go です。
 ~ To catch the bus, he got up early. // バスに 乗る ために、彼は 早く 起きました。
 x He got up early for catch the bus. // 正しくは to catch です。
 x He got up early to caught the bus. // もとの 形の catch です。
-? 彼は バスに 乗る ために 早く 起きました。 | He got up early [to catch/catch/to caught] the bus.
-? それを 聞いて うれしいです。 | I'm happy [to] hear that.
-? わたしは 本を 返す ために 図書館へ 行きました。（return） | I went to the library [to return] the book.`,
+? 彼は バスに 乗る ために 早く 起きました。 | He got up early [to catch/catch/to caught/caught] the bus.
+? わたしは 本を 返す ために 図書館へ 行きました。（return） | I went to the library [to return/return/to returned/returned] the book.
+? それを 聞いて うれしいです。 | I'm happy [to] hear that.`,
 `# 使い方③「〜する ための」「〜する べき」
 ものの 名前の すぐ 後ろに to ＋ もとの 形を 置いて、どんな ものかを 説明します。
 = I:s|have:v|a lot of things:o|to do.:k // わたしには する べき ことが たくさん あります。
@@ -596,9 +596,9 @@ x He got up early to caught the bus. // もとの 形の catch です。
 3) 前が ものの 名前で、その 説明を して いれば、③の「〜する ための」です。
 x I have a lot of to do things. // 説明は 後ろです。
 x a house to live // in が 必要です。
-? する べき ことが たくさん あります。 | I have a lot of things [to do/do/doing to].
-? 住む ための 家 | a house to live [in]
-? 何か 温かい 飲み物（hot） | [something hot to] drink`],
+? する べき ことが たくさん あります。 | I have a lot of things [to do/do/doing to/did].
+? 何か 温かい 飲み物（hot） | [something hot to/hot something to/something to hot/something hot] drink
+? 住む ための 家 | a house to live [in]`],
 c11:[`# It is 〜 to … の 文
 「英語を 話す ことは かんたんです」を そのまま 作ると、To speak English is easy. です。正しい 文ですが、「だれが」の ところが 長くて 分かりにくいです。そこで、先に It と 言って おいて、長い ほうは 後ろに 回します。
 1) It is を 置きます。
@@ -617,9 +617,9 @@ be動詞の 文なので、いつもの やり方です。
 ~ It was hard to read the book. // その 本を 読む ことは むずかしかったです。
 x It is easy speak English. // to が 必要です。
 x This is easy to speak English. // It で 始めます。
-? 英語を 話す ことは かんたんです。 | It is easy [to speak/speak/speaking to] English.
-? 早く 起きる ことは 大切です。 | [It] is important to get up early.
-? この 川で 泳ぐ ことは 危ないです。（swim） | It is dangerous [to swim] in this river.`,
+? 英語を 話す ことは かんたんです。 | It is easy [to speak/speak/speaking to/speaks] English.
+? この 川で 泳ぐ ことは 危ないです。（swim） | It is dangerous [to swim/swim/swims/to swimming] in this river.
+? 早く 起きる ことは 大切です。 | [It] is important to get up early.`,
 `# 「だれに とって」を 足す
 「ケンに とって」は for Ken です。to の すぐ 前に 入れます。
 1) It's easy to swim fast. を 作ります。
@@ -639,9 +639,9 @@ for の 後ろなので、「〜を」の 形に します。I は me、he は h
 「あなた ＝ 親切」と 言えるなら of、言えないなら for です。
 x It's easy for he to swim. // him に します。
 x It's easy to swim fast for Ken. // for Ken は to の 前に 置くのが ふつうです。
-? ケンに とって 泳ぐ ことは かんたんです。 | It's easy [for/to/of] Ken to swim.
-? わたしに とって 英語を 読む ことは むずかしいです。 | It is hard for [me] to read English.
-? 彼に とって 早く 起きる ことは 大切です。 | It is important [for him to] get up early.`,
+? ケンに とって 泳ぐ ことは かんたんです。 | It's easy [for/to/of/with] Ken to swim.
+? 彼に とって 早く 起きる ことは 大切です。 | It is important [for him to/him for to/for he to/to him for] get up early.
+? わたしに とって 英語を 読む ことは むずかしいです。 | It is hard for [me] to read English.`,
 `# 「どう やって 〜するか」
 疑問詞の 後ろに to ＋ もとの 形を 置くと、「〜すれば よいか」という ひとかたまりに なります。
 | how to 〜 | 〜の しかた・どう やって 〜するか |
@@ -662,9 +662,9 @@ know の 後ろの「何を」の 場所に、かたまりが まるごと 入�
 最後の 文は、道を 聞くときに とても よく 使います。
 x I know how swim. // to が 必要です。
 x I don't know how to do.（何を） // 「何を」なら what to do です。
-? わたしは 泳ぎ方を 知って います。 | I know [how to/how/what to] swim.
-? 何を すれば よいか 分かりません。 | I don't know [what] to do.
-? これの 使い方を 教えて ください。（use） | Please tell me [how to use] this.`],
+? わたしは 泳ぎ方を 知って います。 | I know [how to/how/what to/how do] swim.
+? これの 使い方を 教えて ください。（use） | Please tell me [how to use/how use/what to use/to how use] this.
+? 何を すれば よいか 分かりません。 | I don't know [what] to do.`],
 c12:[`# 「人に 〜して ほしい」
 I want to go. は「わたしが 行きたい」です。行く 人を「あなた」に かえたい ときは、want と to の 間に you を 入れます。
 | I want to go. | わたしが 行きたい |
@@ -686,9 +686,9 @@ not を to の 前に 置きます。
 x I want that you go. // want 人 to の 形を 使います。
 x He told me don't run. // 正しくは not to run です。
 x I want you go. // to が 必要です。
-? あなたに 行って ほしいです。 | I want [you to go/you go/to you go].
-? 彼は わたしに 待つように 言いました。 | He told me [to] wait.
-? わたしは 彼女に 来るように たのみました。（come） | I asked [her to come].`,
+? あなたに 行って ほしいです。 | I want [you to go/you go/to you go/you going].
+? わたしは 彼女に 来るように たのみました。（come） | I asked [her to come/she to come/her come/that her come].
+? 彼は わたしに 待つように 言いました。 | He told me [to] wait.`,
 `# 「〜すぎて …できない」
 too は「〜すぎる」です。後ろに to ＋ もとの 形を 置くと、「…するには 〜すぎる」、つまり「〜すぎて …できない」に なります。
 1) I'm too tired を 置きます。「つかれすぎて いる」という 意味です。
@@ -705,9 +705,9 @@ carry の 後ろに it は つけません。最初の This box の ことだと
 x I'm too tired not to walk. // not は いりません。
 x I'm very tired to walk. // very では なく too です。
 x This box is too heavy for me to carry it. // it は いりません。
-? つかれすぎて 歩けません。 | I'm [too/so/very] tired to walk.
-? この 箱は 重すぎて、わたしには 運べません。 | This box is too heavy [for] me to carry.
-? 寒すぎて 泳げません。（cold, swim） | It's [too cold to swim].`,
+? つかれすぎて 歩けません。 | I'm [too/so/very/enough] tired to walk.
+? 寒すぎて 泳げません。（cold, swim） | It's [too cold to swim/so cold to swim/too cold swim/cold too to swim].
+? この 箱は 重すぎて、わたしには 運べません。 | This box is too heavy [for] me to carry.`,
 `# 「…できるほど 〜だ」
 enough は「十分に」です。様子の ことばの 後ろに 置きます。ここが まちがえやすい ところです。
 1) He is old を 置きます。
@@ -726,9 +726,9 @@ too の 文には not が ありませんが、so の 文では can't を 使い
 ~ I was so busy that I couldn't eat lunch. // とても いそがしかったので、昼食を 食べられませんでした。
 x He is enough old to drive. // old が 先です。
 x I'm so tired that can't walk. // that の 後ろに「だれが」が 必要です。
-? 彼は 運転できる 年れいです。 | He is [old enough/enough old/too old] to drive.
-? とても つかれて いるので 歩けません。 | I'm [so] tired that I can't walk.
-? とても いそがしいので 行けません。（go） | I'm so busy [that I can't] go.`],
+? 彼は 運転できる 年れいです。 | He is [old enough/enough old/too old/old so] to drive.
+? とても いそがしいので 行けません。（go） | I'm so busy [that I can't/that I can/to I can't/that can't I] go.
+? とても つかれて いるので 歩けません。 | I'm [so] tired that I can't walk.`],
 c13:[`# 「英語を 話す こと」の 2つの 言い方
 | ing | Speaking English is fun. |
 | to | It's fun to speak English. |
@@ -746,9 +746,9 @@ c13:[`# 「英語を 話す こと」の 2つの 言い方
 ~ Getting up early is good for you. // 早く 起きる ことは 体に よいです。
 x Speak English is fun. // 動詞の ままでは「〜する ことは」に なりません。
 x Reading books are fun. // books では なく「読む こと」が 主役なので is です。
-? 英語を 話す ことは 楽しいです。 | [Speaking/Speak/Spoke] English is fun.
-? 本を 読む ことは 楽しいです。 | Reading books [is] fun.
-? わたしの しゅみは 料理を する ことです。（cook） | My hobby [is cooking].`,
+? 英語を 話す ことは 楽しいです。 | [Speaking/Speak/Spoke/Speaks] English is fun.
+? わたしの しゅみは 料理を する ことです。（cook） | My hobby [is cooking/is cook/cooking/are cooking].
+? 本を 読む ことは 楽しいです。 | Reading books [is] fun.`,
 `# 後ろが ing か to か
 前の 動詞で 決まります。
 | ing だけ | enjoy・finish・stop・give up・practice・mind |
@@ -768,8 +768,8 @@ x Reading books are fun. // books では なく「読む こと」が 主役な�
 ~ Remember to call him. // わすれずに 彼に 電話しなさい。
 x I enjoyed to read it. // enjoy は ing です。
 x I hope seeing you. // hope は to です。
-? 彼は その 本を 読み終えました。 | He finished [reading/to read/read] the book.
-? 彼女は 行く ことを 決めました。（go） | She decided [to go].
+? 彼は その 本を 読み終えました。 | He finished [reading/to read/read/reads] the book.
+? 彼女は 行く ことを 決めました。（go） | She decided [to go/going/go/to going].
 ? 雨が やみました。（rain） | It stopped [raining].`,
 `# 前置詞の 後ろは いつも ing
 at・for・in・about・without・before・after・of・by の 後ろに 動きを 置くときは、ing に します。
@@ -789,9 +789,9 @@ look forward to は「〜を 楽しみに 待つ」です。この to は「〜�
 ~ You can learn English by watching movies. // 映画を 見る ことで 英語を 学べます。
 x Thank you for come. // 正しくは coming です。
 x I'm looking forward to see you. // 正しくは seeing です。
-? 来て くれて ありがとう。 | Thank you for [coming/come/to come].
-? 留学する ことに 興味が あります。（study） | I'm interested in [studying] abroad.
-? 会えるのを 楽しみに して います。（see） | I'm looking forward [to seeing] you.`],
+? 来て くれて ありがとう。 | Thank you for [coming/come/to come/came].
+? 会えるのを 楽しみに して います。（see） | I'm looking forward [to seeing/to see/seeing/for seeing] you.
+? 留学する ことに 興味が あります。（study） | I'm interested in [studying] abroad.`],
 c14:[`# 動詞で ものを 説明する
 「泣いて いる 赤ちゃん」「こわれた 窓」のように、動詞を 使って ものを 説明します。「して いる」なら ing、「された」なら 3つ目の 形です。
 | 〜して いる | a crying baby（泣いて いる 赤ちゃん） |
@@ -809,9 +809,9 @@ c14:[`# 動詞で ものを 説明する
 ~ a used car // 使われた 車（中古車）
 x a cry baby // crying に します。
 x a breaking window（こわれた 窓） // broken に します。
-? 泣いて いる 赤ちゃん | a [crying/cried/cry] baby
-? こわれた 窓（break） | a [broken] window
-? 眠って いる ネコ（sleep） | [a sleeping cat]`,
+? 泣いて いる 赤ちゃん | a [crying/cried/cry/cries] baby
+? 眠って いる ネコ（sleep） | [a sleeping cat/a sleep cat/a slept cat/sleeping a cat]
+? こわれた 窓（break） | a [broken] window`,
 `# 説明が 長い ときは 後ろに 置く
 「テニスを して いる 男の子」の 説明は playing tennis の 2語です。2語以上に なったら、ものの 後ろに 置きます。
 1) まず the boy を 言います。
@@ -830,9 +830,9 @@ x a breaking window（こわれた 窓） // broken に します。
 ~ The woman standing by the door／is my aunt. // ドアの そばに 立って いる 女の人は、わたしの おばです。
 x The playing tennis boy is Ken. // 2語以上なので 後ろです。
 x The boy is playing tennis is Ken. // 1つ目の is は いりません。
-? テニスを して いる 男の子 | the boy [playing tennis/is playing tennis/plays tennis]
-? ドイツで 作られた 車（make） | a car [made] in Germany
-? ピアノを 弾いて いる 女の子は エミです。（play） | The girl [playing the piano] is Emi.`,
+? テニスを して いる 男の子 | the boy [playing tennis/is playing tennis/plays tennis/play tennis]
+? ピアノを 弾いて いる 女の子は エミです。（play） | The girl [playing the piano/is playing the piano/plays the piano/played the piano] is Emi.
+? ドイツで 作られた 車（make） | a car [made] in Germany`,
 `# ing か 過去分詞か まよったら
 説明される ものを 主役に して、短い 文を 作って みます。
 1) 「男の人」と「英語を 話す」を 考えます。男の人は 英語を「話す」ほうです。だから、speaking を 使います。
@@ -849,9 +849,9 @@ x The boy is playing tennis is Ken. // 1つ目の is は いりません。
 ing の 後ろには English や tennis など「何を」が よく 来ます。過去分詞の 後ろには、by や in が よく 来ます。これも 手がかりです。
 x a book writing by him // 本は 書かれる ほうなので written です。
 x the man spoken English // 男の人は 話す ほうなので speaking です。
-? 英語を 話して いる 男の人 | the man [speaking/spoken/speaks] English
-? 彼が 書いた 本（write） | a book [written] by him
-? 京都で とった 写真（take） | a picture [taken in] Kyoto`],
+? 英語を 話して いる 男の人 | the man [speaking/spoken/speaks/speak] English
+? 京都で とった 写真（take） | a picture [taken in/taking in/took in/take in] Kyoto
+? 彼が 書いた 本（write） | a book [written] by him`],
 c15:[`# 2つの 文を 1つに する
 「わたしには 友だちが います」と「彼女は カナダに 住んで います」という 2つの 文が あります。この 2つを つなぐと、「わたしには カナダに 住んで いる 友だちが います」に なります。英語で つなぐ ことばが who です。
 = I:s|have:v|a friend.:o // わたしには 友だちが います。
@@ -864,9 +864,9 @@ who から 後ろは、全部 a friend の 説明です。この who は「だ�
 ~ I know a boy who can swim fast. // わたしは 速く 泳げる 男の子を 知って います。
 x I have a friend she lives in Canada. // 2つの 文が つながって いません。
 x I have a friend who she lives in Canada. // She は who に かわったので、残しません。
-? カナダに 住んで いる 友だち | a friend [who/she/who she] lives in Canada
-? 速く 泳げる 男の子 | a boy [who=that] can swim fast
-? わたしには 英語を 話す 友だちが います。（speaks） | I have a friend [who speaks=that speaks] English.`,
+? カナダに 住んで いる 友だち | a friend [who/she/who she/which] lives in Canada
+? わたしには 英語を 話す 友だちが います。（speaks） | I have a friend [who speaks/who speak/which speaks/speaks] English.
+? 速く 泳げる 男の子 | a boy [who=that] can swim fast`,
 `# 人なら who、ものなら which
 説明する ことばが 人か ものかで えらびます。
 | 人 | who（that でも よい） | a boy who runs fast |
@@ -883,9 +883,9 @@ x I have a friend who she lives in Canada. // She は who に かわったので
 日本語では 説明が 前、英語では 説明が 後ろです。まず ものを 言って しまい、後から くわしく 説明します。
 x This is the bus who goes to the airport. // バスは ものなので which です。
 x This is goes to the airport bus. // 説明は 後ろです。
-? 空港へ 行く バス | the bus [which/who/it] goes to the airport
-? 速く 走る 男の子 | a boy [who=that] runs fast
-? わたしは ポケットの ある かばんが ほしいです。（has） | I want a bag [which has=that has] a pocket.`,
+? 空港へ 行く バス | the bus [which/who/it/what] goes to the airport
+? わたしは ポケットの ある かばんが ほしいです。（has） | I want a bag [which has/which have/who has/has] a pocket.
+? 速く 走る 男の子 | a boy [who=that] runs fast`,
 `# who の 後ろの 動詞の 形
 who や which の 後ろの 動詞は、説明される ことばに 合わせます。1人なら s、2人以上なら s なしです。
 = a girl:s|who speaks French:k // フランス語を 話す 女の子（1人）
@@ -903,9 +903,9 @@ who is や which was を 取ると、分詞の 説明に なります。入試�
 ~ The books which are on the desk are mine. // つくえの 上に ある 本は わたしのものです。
 x a girl who speak French // 1人なので speaks です。
 x The man who came yesterday my uncle. // 文の 動詞 is が ぬけて います。
-? フランス語を 話す 女の子（1人） | a girl who [speaks/speak/speaking] French
-? 昨日 来た 男の人は わたしの おじです。 | The man who came yesterday [is] my uncle.
-? 昨日 来た 女の人（come） | the woman [who came=that came] yesterday`],
+? フランス語を 話す 女の子（1人） | a girl who [speaks/speak/speaking/to speak] French
+? 昨日 来た 女の人（come） | the woman [who came/who come/which came/came] yesterday
+? 昨日 来た 男の人は わたしの おじです。 | The man who came yesterday [is] my uncle.`],
 c16:[`# 「わたしが 買った 本」
 前の 単元では「〜する 人」でした。今度は「わたしが 〜する もの」です。「だれが」が 入ります。
 = This:s|is:b|the book.:n // これは 本です。
@@ -921,9 +921,9 @@ it は which に なって 前へ 行ったので、bought の 後ろには 残�
 ~ This is the picture that Ken took. // これは ケンが とった 写真です。
 x This is the book which I bought it yesterday. // it が 残って います。
 x This is the book which bought I yesterday. // 「だれが・する」の 順です。
-? わたしが 昨日 買った 本 | the book which [I bought/bought I/I bought it] yesterday
-? ケンが とった 写真 | the picture which Ken [took]
-? これは わたしが 好きな 歌です。（like） | This is the song which [I like].`,
+? わたしが 昨日 買った 本 | the book which [I bought/bought I/I bought it/bought] yesterday
+? これは わたしが 好きな 歌です。（like） | This is the song which [I like/like I/I like it/likes].
+? ケンが とった 写真 | the picture which Ken [took]`,
 `# which を 省く
 which や that の 後ろに「だれが・する」が 続く ときは、which や that を 省けます。会話では、ほとんど 省きます。
 = This:s|is:b|the book:n|I bought yesterday.:k // これは わたしが 昨日 買った 本です。
@@ -940,9 +940,9 @@ which や that の 後ろに「だれが・する」が 続く ときは、which
 ~ The bag she has is new. // 彼女が 持って いる かばんは 新しいです。
 ~ Is this the pen you want? // これは あなたが ほしい ペンですか。
 x The movie I saw it last night was great. // it は いりません。
-? わたしが 昨日 買った 本 | the book [I bought/bought/I bought it] yesterday
-? わたしが 昨夜 見た 映画（see） | the movie I [saw] last night
-? これは あなたが ほしい ペンですか。（want） | Is this the pen [you want]?`,
+? わたしが 昨日 買った 本 | the book [I bought/bought/I bought it/bought I] yesterday
+? これは あなたが ほしい ペンですか。（want） | Is this the pen [you want/want you/you want it/you wants]?
+? わたしが 昨夜 見た 映画（see） | the movie I [saw] last night`,
 `# 「今までに 〜した 中で いちばん」
 よく 使う 形が あります。「いちばん よい 映画」を 先に 言って、「今までに 見た 中で」を 後ろから 足します。
 1) This is the best movie を 置きます。
@@ -961,9 +961,9 @@ that の 後ろに「だれが」が あるので、この that も 省けます
 ever は「今までに」という 意味です。never では ない ことに 注意しましょう。
 x the best movie that I have never seen // 正しくは ever です。
 x the best movie that I have ever saw // 正しくは seen です。
-? 今までに 見た 中で いちばん よい 映画 | the best movie that I have ever [seen/saw/see]
-? 今までに 読んだ 中で いちばん おもしろい 本 | the most interesting book I have [ever] read
-? これは 今までに 見た 中で いちばん よい 映画です。 | This is the best movie that [I have ever seen].`],
+? 今までに 見た 中で いちばん よい 映画 | the best movie that I have ever [seen/saw/see/seeing]
+? これは 今までに 見た 中で いちばん よい 映画です。 | This is the best movie that [I have ever seen/have I ever seen/I ever seen/I have ever saw].
+? 今までに 読んだ 中で いちばん おもしろい 本 | the most interesting book I have [ever] read`],
 c17:[`# 3つの くらべ方
 | もっと | taller than | more popular than |
 | いちばん | the tallest in・of | the most popular in・of |
@@ -981,9 +981,9 @@ c17:[`# 3つの くらべ方
 ~ She is the youngest of the four. // 彼女は 4人の 中で いちばん 年下です。
 x more taller // more と er は いっしょに 使いません。
 x as taller as // as の 間は もとの 形です。
-? トムは ケンより 背が 高いです。 | Tom is [taller/more tall/tallest] than Ken.
-? この 歌は 日本で いちばん 人気です。 | This song is the [most] popular in Japan.
-? わたしは 兄と 同じくらいの 背です。（tall） | I am [as tall as] my brother.`,
+? トムは ケンより 背が 高いです。 | Tom is [taller/more tall/tallest/tall] than Ken.
+? わたしは 兄と 同じくらいの 背です。（tall） | I am [as tall as/as tall than/as taller as/more tall as] my brother.
+? この 歌は 日本で いちばん 人気です。 | This song is the [most] popular in Japan.`,
 `# 形が かわる もの
 | good・well | better | best |
 | many・much | more | most |
@@ -1006,9 +1006,9 @@ very は er の ことばには 使えません。「ずっと」は much です
 ~ Your room is twice as large as mine. // あなたの 部屋は わたしの 2倍の 大きさです。
 x He is very taller than me. // 正しくは much です。
 x He is older two years than me. // two years が 前です。
-? good の「もっと」の 形 | [better/gooder/best]
-? 彼は わたしより ずっと 背が 高いです。 | He is [much=far] taller than me.
-? 彼は わたしより 2さい 年上です。（older） | He is [two years older] than me.`,
+? good の「もっと」の 形 | [better/gooder/best/more good]
+? 彼は わたしより 2さい 年上です。（older） | He is [two years older/older two years/two years old/two year older] than me.
+? 彼は わたしより ずっと 背が 高いです。 | He is [much=far] taller than me.`,
 `# 同じ ことを ちがう 言い方で
 入試では「ほぼ 同じ 意味に しなさい」が よく 出ます。型は 2つだけです。
 # 型1：not as 〜 as → 反対から 言う
@@ -1024,9 +1024,9 @@ any other は「ほかの どの 1人」です。1人ずつ くらべるので�
 ~ Mt. Fuji is higher than any other mountain in Japan. // 富士山は 日本の ほかの どの 山よりも 高いです。
 x than any other students // 正しくは student です。
 x Ken is older than Tom.（ケンが 下の とき） // 上下が 反対です。
-? ケンは トムほど 年を とって いません。 | Ken isn't as [old/older/oldest] as Tom.
-? （上と 同じ 意味）トムは ケンより 年上です。 | Tom is [older] than Ken.
-? 彼女は クラスの ほかの どの 生徒よりも 速いです。 | She is faster than [any other student] in her class.`],
+? ケンは トムほど 年を とって いません。 | Ken isn't as [old/older/oldest/more old] as Tom.
+? 彼女は クラスの ほかの どの 生徒よりも 速いです。 | She is faster than [any other student/any other students/all other student/other any student] in her class.
+? （上と 同じ 意味）トムは ケンより 年上です。 | Tom is [older] than Ken.`],
 c18:[`# 何を 聞きたいかで ことばを えらぶ
 疑問詞の 後ろに ものの 名前や 様子の ことばを 足すと、聞ける ことが ふえます。
 | What ＋ もの | What time・What color・What kind of music |
@@ -1048,9 +1048,9 @@ c18:[`# 何を 聞きたいかで ことばを えらぶ
 ~ How often do you go there? — Once a month. // どのくらい よく そこへ 行きますか。— 月に 1回です。
 x What do you like kind of music? // かたまりを はなして います。
 x How do you often go? // How often で ひとかたまりです。
-? どんな 種類の 音楽が 好きですか。 | What [kind/time/color] of music do you like?
-? （月に 1回です、と 答える）どのくらい よく 行きますか。 | How [often] do you go?
-? これは だれの かばんですか。（bag） | [Whose bag is] this?`,
+? どんな 種類の 音楽が 好きですか。 | What [kind/time/color/place] of music do you like?
+? これは だれの かばんですか。（bag） | [Whose bag is/Who bag is/Whose is bag/Who's bag is] this?
+? （月に 1回です、と 答える）どのくらい よく 行きますか。 | How [often] do you go?`,
 `# 「だれが」「何が」を 聞くときは do を 使わない
 聞きたいのが「だれが」の ときは、もとの 文の「だれが」を Who に 入れかえるだけです。順番が かわらないので、do・does・did は いりません。
 = Ken:s|made:v|this cake.:o // ケンが この ケーキを 作りました。
@@ -1069,9 +1069,9 @@ x How do you often go? // How often で ひとかたまりです。
 ~ Who made this? — Ken did. // だれが これを 作りましたか。— ケンです。
 x Who did make this cake? // did は いりません。
 x Who live in this house? // 正しくは lives です。
-? だれが この ケーキを 作りましたか。 | Who [made/did make/makes] this cake?
-? あなたは だれに 会いましたか。 | Who [did] you meet?
-? だれが この 家に 住んで いますか。（live） | [Who lives] in this house?`,
+? だれが この ケーキを 作りましたか。 | Who [made/did make/makes/make] this cake?
+? だれが この 家に 住んで いますか。（live） | [Who lives/Who live/Who does live/Where lives] in this house?
+? あなたは だれに 会いましたか。 | Who [did] you meet?`,
 `# 「〜ですよね」の 作り方
 1) 前の 文の 動詞を 見ます。be動詞か、一般動詞か、助動詞かを 確かめます。
 2) ふつうの 文なら 打ち消し、打ち消しの 文なら ふつうの 形に します。
@@ -1093,9 +1093,9 @@ went は 過去の 一般動詞なので、did を 使って didn't です。
 相手の 聞き方は 気に しないで、自分の 事実だけで 決めます。
 x He went home, wasn't he? // 一般動詞なので didn't です。
 x Yes, I don't. // Yes の 後ろは do、No の 後ろは don't です。
-? 彼は 家に 帰りましたよね。 | He went home, [didn't he/doesn't he/wasn't he]?
-? 今日は 暑いですよね。 | It is hot today, isn't [it]?
-? Don't you like cats? に「はい、好きでは ありません」 | [No, I don't].`],
+? 彼は 家に 帰りましたよね。 | He went home, [didn't he/doesn't he/wasn't he/did he]?
+? Don't you like cats? に「はい、好きでは ありません」 | [No, I don't/Yes, I don't/Yes, I do/No, I do].
+? 今日は 暑いですよね。 | It is hot today, isn't [it]?`],
 c19:[`# 質問の 文を、文の 中に 入れる
 「彼は どこに いますか」と 聞くのでは なく、「彼が どこに いるか、わたしは 知って います」と 言いたい ときが あります。質問が 文の 中に 入ると、もう 質問では なく なります。だから、順番が ふつうの 文に もどります。
 = Where:q|is:b|he?:s // 彼は どこに いますか。
@@ -1111,9 +1111,9 @@ c19:[`# 質問の 文を、文の 中に 入れる
 ~ I don't know what this is. // わたしは これが 何か 知りません。
 ~ I know who she is. // わたしは 彼女が だれか 知って います。
 x I know where is he. // 文の 中なので he is です。
-? 彼が どこに いるか 知って います。 | I know where [he is/is he/he].
-? これが 何か 知りません。 | I don't know what this [is].
-? 彼女が だれか 知って います。 | I know [who she is].`,
+? 彼が どこに いるか 知って います。 | I know where [he is/is he/he/he does].
+? 彼女が だれか 知って います。 | I know [who she is/who is she/she who is/who does she].
+? これが 何か 知りません。 | I don't know what this [is].`,
 `# do・does・did は 消える
 一般動詞の 質問には do・does・did が ついて いました。これは「質問ですよ」の 合図でした。文の 中では 質問では なく なるので、合図は いりません。
 = Where:q|does:d|he:s|live?:v // 彼は どこに 住んで いますか。
@@ -1131,9 +1131,9 @@ x I know where is he. // 文の 中なので he is です。
 ~ Who made this? → I know who made this. // だれが これを 作ったか 知って います。
 x I know where does he live. // does を 消して lives です。
 x I don't know when she come. // 過去の came です。
-? 彼が どこに 住んで いるか 知って います。 | I know where he [lives/live/does live].
-? 彼女が いつ 来たか 知りません。（come） | I don't know when she [came].
-? あなたが 何を 買ったか 知って います。（buy） | I know [what you bought].`,
+? 彼が どこに 住んで いるか 知って います。 | I know where he [lives/live/does live/living].
+? あなたが 何を 買ったか 知って います。（buy） | I know [what you bought/what did you buy/what you buy/what bought you].
+? 彼女が いつ 来たか 知りません。（come） | I don't know when she [came].`,
 `# 「〜か 教えて ください」
 tell me の 後ろにも 入れられます。人に 何かを たずねるとき、直接 聞くより ていねいに なります。
 = Please tell:v|me:r|what this is.:z // これが 何か わたしに 教えて ください。
@@ -1151,9 +1151,9 @@ how old は ひとかたまりなので、はなさずに 前に 置きます。
 ~ He asked me if I was busy. // 彼は わたしに いそがしいか どうか 聞きました。
 x Do you know how old is she? // 正しくは she is です。
 x Do you know how she is old? // how old を はなしません。
-? 彼女が 何さいか 知って いますか。 | Do you know how old [she is/is she/she]?
-? 彼女が 来るか どうか 分かりません。 | I don't know [if=whether] she will come.
-? 駅が どこに あるか 教えて ください。 | Please tell me where [the station is].`],
+? 彼女が 何さいか 知って いますか。 | Do you know how old [she is/is she/she/she does]?
+? 駅が どこに あるか 教えて ください。 | Please tell me where [the station is/is the station/the station/does the station].
+? 彼女が 来るか どうか 分かりません。 | I don't know [if=whether] she will come.`],
 c20:[`# 数えない 名詞に 気をつける
 入試で ねらわれるのは、日本語では 数えそうなのに、英語では 数えない ことばです。
 | 飲み物・食べ物 | water・milk・bread・rice |
@@ -1175,9 +1175,9 @@ news は s で 終わりますが、2つ以上の 形では ありません。
 x many informations // 正しくは a lot of information です。
 x The news were good. // 正しくは was です。
 x two fishes（ふつうの とき） // fish の ままです。
-? わたしは 宿題が たくさん あります。 | I have a lot of [homework/homeworks/a homework].
-? その 知らせは よかったです。 | The news [was] good.
-? 女の人が 3人（woman） | three [women]`,
+? わたしは 宿題が たくさん あります。 | I have a lot of [homework/homeworks/a homework/the homeworks].
+? 女の人が 3人（woman） | three [women/womans/woman/womens]
+? その 知らせは よかったです。 | The news [was] good.`,
 `# 数の ことば・量の ことば
 | 意味 | 数える もの | 数えない もの |
 | たくさん | many | much |
@@ -1197,9 +1197,9 @@ so の 後ろが よい ことか 困った ことかで、a が いるか 分�
 ~ We have little time. Let's hurry. // 時間が ほとんど ありません。急ぎましょう。
 x a few water // 正しくは a little です。
 x There isn't little water. // little に「ない」が 入って います。
-? 質問が 少し あります。 | I have [a few/a little/much] questions.
-? びんに 水が ほとんど ありません。 | There is [little] water in the bottle.
-? 時間が 少し あります。（time） | I have [a little time].`,
+? 質問が 少し あります。 | I have [a few/a little/much/a] questions.
+? 時間が 少し あります。（time） | I have [a little time/a few time/many time/a little times].
+? びんに 水が ほとんど ありません。 | There is [little] water in the bottle.`,
 `# ものを 説明するか、動きを 説明するか
 | 形容詞 | ものや 人の 様子 | a careful driver |
 | 副詞 | 動きの 様子 | drives carefully |
@@ -1223,9 +1223,9 @@ always・usually・often・sometimes・never は、一般動詞の 前、be動�
 ~ He is always busy. // 彼は いつも いそがしいです。
 x He drives careful. // 正しくは carefully です。
 x He sings good. // 正しくは well です。
-? 彼は 注意深く 運転します。 | He drives [carefully/careful/care].
-? 彼女は 上手に 歌います。（good） | She sings [well].
-? 彼女は うれしそうに 見えます。（happy） | She [looks happy].`],
+? 彼は 注意深く 運転します。 | He drives [carefully/careful/care/more careful].
+? 彼女は うれしそうに 見えます。（happy） | She [looks happy/looks happily/look happy/is look happy].
+? 彼女は 上手に 歌います。（good） | She sings [well].`],
 c21:[`# 4つの 形を 場所で えらぶ
 | 〜は | 〜の | 〜を・〜に | 〜のもの |
 | I | my | me | mine |
@@ -1251,9 +1251,9 @@ by と いっしょに 使うと「1人で・自分の 力で」です。
 ~ He made it by himself. // 彼は 自分で それを 作りました。
 x This is mine bag. // 後ろに bag が あるので my です。
 x Ken and me are friends. // 「〜は」なので I です。
-? この かばんは わたしのものです。 | This bag is [mine/my/me].
-? わたしと いっしょに 来て ください。 | Please come with [me].
-? 彼は 自分で それを 作りました。 | He made it [by himself].`,
+? この かばんは わたしのものです。 | This bag is [mine/my/me/I].
+? 彼は 自分で それを 作りました。 | He made it [by himself/by him/by his/on himself].
+? わたしと いっしょに 来て ください。 | Please come with [me].`,
 `# one・another・the other
 どれも「もう 1つ」に 見えますが、数が 決まって いるかで かわります。
 | one | どれか 1つ・同じ 種類の もの |
@@ -1274,9 +1274,9 @@ x Ken and me are friends. // 「〜は」なので I です。
 # 「〜する 人も いれば、…する 人も いる」
 ~ Some like tea, and others like coffee. // お茶が 好きな 人も いれば、コーヒーが 好きな 人も います。
 x I have two brothers. One is a cook, and another is a teacher. // 2人なので the other です。
-? 2人の 兄の 1人は 料理人、もう 1人は 先生です。 | One is a cook, and [the other/another/other] is a teacher.
-? （店で）別のを 見せて ください。 | Show me [another].
-? 古い かばんは いりません。新しいのが ほしいです。 | I don't want an old bag. I want a [new one].`,
+? 2人の 兄の 1人は 料理人、もう 1人は 先生です。 | One is a cook, and [the other/another/other/others] is a teacher.
+? 古い かばんは いりません。新しいのが ほしいです。 | I don't want an old bag. I want a [new one/new it/new ones/new].
+? （店で）別のを 見せて ください。 | Show me [another].`,
 `# 訳さない it
 it は「それ」ですが、「それ」と 訳さない 使い方が あります。英語の 文には「だれが」の 場所が 必要なので、そこを うめる ために 置いて います。
 | 天気 | It is sunny.（晴れです） |
@@ -1296,9 +1296,9 @@ it は「それ」ですが、「それ」と 訳さない 使い方が あり�
 ~ How far is it from here to your house? // ここから あなたの 家まで どのくらい 遠いですか。
 x Today is rainy. → It is rainy today. // 天気は It で 始めるのが ふつうです。
 x That is dark outside. // 正しくは It です。
-? 外は 暗いです。 | [It/That/There] is dark outside.
-? 駅まで 10分 かかります。 | It [takes] ten minutes to get to the station.
-? 泳ぐ ことは 楽しいです。（fun） | [It is fun to] swim.`],
+? 外は 暗いです。 | [It/That/There/This] is dark outside.
+? 泳ぐ ことは 楽しいです。（fun） | [It is fun to/It is fun/That is fun to/It fun to] swim.
+? 駅まで 10分 かかります。 | It [takes] ten minutes to get to the station.`],
 c22:[`# 文と 文を つなぐ ことば
 | when | 〜の とき | while | 〜して いる 間に |
 | before | 〜する 前に | after | 〜した 後に |
@@ -1319,9 +1319,9 @@ c22:[`# 文と 文を つなぐ ことば
 ~ I'll call you as soon as I get home. // 家に 着いたら すぐ 電話します。
 x I'll tell him when he will come. // 正しくは comes です。
 x Though he was tired, but he kept running. // but は いりません。
-? つかれて いたけれども、走り続けました。 | [Though/Because/If] he was tired, he kept running.
-? 彼が 来たら、話します。（come） | I'll tell him when he [comes].
-? 雨が やむまで 待ちましょう。（stop） | Let's wait until the rain [stops].`,
+? つかれて いたけれども、走り続けました。 | [Though/Because/If/So] he was tired, he kept running.
+? 雨が やむまで 待ちましょう。（stop） | Let's wait until the rain [stops/will stop/stopped/stop].
+? 彼が 来たら、話します。（come） | I'll tell him when he [comes].`,
 `# that で 文を まるごと 入れる
 「〜と いう こと」を、動詞の 後ろに 入れます。that は 省いても よいです。
 | I think / know / hope / hear (that) 〜 | 〜だと 思う・知って いる・願う・聞いて いる |
@@ -1342,9 +1342,9 @@ x Though he was tired, but he kept running. // but は いりません。
 say は say that、tell は tell 人 that です。
 x He told me that he is busy. // told に 合わせて was です。
 x He told that he was busy. // tell の 後ろには 人が 必要です。
-? あなたなら きっと できると 思います。 | I'm sure [that/if/what] you can do it.
-? 彼は わたしに いそがしいと 言いました。 | He told me that he [was] busy.
-? 来て くれて うれしいです。（come） | I'm glad that [you came].`,
+? あなたなら きっと できると 思います。 | I'm sure [that/if/what/who] you can do it.
+? 来て くれて うれしいです。（come） | I'm glad that [you came/came you/you coming/to come].
+? 彼は わたしに いそがしいと 言いました。 | He told me that he [was] busy.`,
 `# 2つの ことばが 組に なる
 はなれた 場所に ある 2つの ことばで、1つの 意味を 作ります。片方を 見たら、もう 片方を さがします。
 | both A and B | A も B も 両方 |
@@ -1365,9 +1365,9 @@ both は 2人なので、動詞は are です。
 If を 使って 言いかえる 問題も よく 出ます。
 ~ If you get up now, you will catch the bus. // もし 今 起きれば、バスに 間に合います。
 x both Ken or Tom // both は and と 組です。
-? ケンも トムも 親切です。 | [Both/Either/All] Ken and Tom are kind.
-? お茶か コーヒーの どちらか | either tea [or] coffee
-? 急ぎなさい。さもないと おくれます。 | Hurry up, [or you will] be late.`],
+? ケンも トムも 親切です。 | [Both/Either/All/Neither] Ken and Tom are kind.
+? 急ぎなさい。さもないと おくれます。 | Hurry up, [or you will/and you will/but you will/or will you] be late.
+? お茶か コーヒーの どちらか | either tea [or] coffee`],
 c23:[`# at・on・in の イメージ
 | at | 点（時刻・1つの 地点） | at noon・at the station |
 | on | くっつく・その 日 | on Monday・on the wall |
@@ -1389,9 +1389,9 @@ c23:[`# at・on・in の イメージ
 next・last・this・every の 前には、何も つけません。
 x during a week // 長さなので for です。
 x Finish it until six. // しめ切りなので by です。
-? 6時までに それを 終えなさい。 | Finish it [by/until/in] six.
-? 6時まで ここで 待ちなさい。 | Wait here [until] six.
-? わたしは そこに 1週間 いました。（week） | I stayed there [for a week=for one week].`,
+? 6時までに それを 終えなさい。 | Finish it [by/until/in/for] six.
+? わたしは そこに 1週間 いました。（week） | I stayed there [for a week/during a week/since a week/a week for].
+? 6時まで ここで 待ちなさい。 | Wait here [until] six.`,
 `# 場所と 動きの ことば
 | between | 2つの 間 | among | 3つ以上の 間 |
 | over | 〜の 上を こえて | under | 〜の 下 |
@@ -1411,9 +1411,9 @@ x Finish it until six. // しめ切りなので by です。
 | the man with glasses | めがねを かけた 男の人 |
 ~ The books on the desk are mine. // つくえの 上の 本は わたしのものです。
 x The books on the desk is mine. // desk では なく books に 合わせて are です。
-? 彼らは 橋を 渡りました。 | They walked [across/among/into] the bridge.
-? 長い かみの 女の子 | the girl [with] long hair
-? つくえの 上の 本は わたしのものです。（2さつ以上） | The books on the desk [are] mine.`,
+? 彼らは 橋を 渡りました。 | They walked [across/among/into/between] the bridge.
+? つくえの 上の 本は わたしのものです。（2さつ以上） | The books on the desk [are/is/am/be] mine.
+? 長い かみの 女の子 | the girl [with] long hair`,
 `# 動詞 ＋ 短い ことば
 くっつくと 意味が かわります。1つの 単語の ように おぼえます。
 | look for | さがす | look after | 世話を する |
@@ -1437,9 +1437,9 @@ x The books on the desk is mine. // desk では なく books に 合わせて ar
 ~ I was late for school. // わたしは 学校に おくれました。
 x Listen me. // Listen to me. です。
 x I was late school. // for が 必要です。
-? わたしは かぎを さがして います。 | I am looking [for/at/after] my key.
-? 京都は 古い 寺で 有名です。 | Kyoto is famous [for] its old temples.
-? わたしは 学校に おくれました。（late） | I was [late for] school.`],
+? わたしは かぎを さがして います。 | I am looking [for/at/after/to] my key.
+? わたしは 学校に おくれました。（late） | I was [late for/late to/late at/late in] school.
+? 京都は 古い 寺で 有名です。 | Kyoto is famous [for] its old temples.`],
 c24:[`# 命令文の まとめ
 | 〜しなさい | もとの 形で 始める | Study hard. |
 | 〜に しなさい（様子） | Be で 始める | Be careful. |
@@ -1462,9 +1462,9 @@ Be sure to ＋ もとの 形を 使います。
 ~ Ken, open the door. // ケン、ドアを 開けなさい。
 x Ken, opens the door. // 正しくは open です。
 x Don't careful. // be が 必要です。
-? 気をつけなさい。 | [Be/Do/Are] careful.
-? おくれないで。 | Don't [be] late.
-? 必ず わたしに 電話してね。（call） | Be sure [to call me].`,
+? 気をつけなさい。 | [Be/Do/Are/Is] careful.
+? 必ず わたしに 電話してね。（call） | Be sure [to call me/calling me/call to me/to calling me].
+? おくれないで。 | Don't [be] late.`,
 `# 「なんて 〜な もの だろう！」
 おどろきや 感動を 言う 文です。後ろに「もの」が あるときは What を 使います。
 1) What を 置きます。
@@ -1482,9 +1482,9 @@ x Don't careful. // be が 必要です。
 質問の 文では ないので、is を 前に 出しません。
 x What a beautiful picture is it! // it is の 順です。
 x What beautiful a picture! // a が 先です。
-? なんて 美しい 絵なんだろう。 | [What/How/Very] a beautiful picture it is!
-? なんて かわいい 犬なんだろう。 | What [a] cute dog!
-? なんて 大きい 家なんだろう。（big） | [What a big] house!`,
+? なんて 美しい 絵なんだろう。 | [What/How/Very/Why] a beautiful picture it is!
+? なんて 大きい 家なんだろう。（big） | [What a big/How a big/What big/What big a] house!
+? なんて かわいい 犬なんだろう。 | What [a] cute dog!`,
 `# 「なんて 〜なんだろう！」
 後ろに ものが なくて、様子だけの ときは How を 使います。
 1) How を 置きます。
@@ -1504,9 +1504,9 @@ x What beautiful a picture! // a が 先です。
 順番と 最後の しるしで 見分けます。
 x How a beautiful picture! // ものが あるので What です。
 x How beautiful is this picture! // this picture is の 順です。
-? この 絵は なんて 美しいんだろう。 | [How/What/Why] beautiful this picture is!
-? なんて かわいいんだろう。 | [How] cute!
-? 彼は なんて 速く 走るんだろう。（run） | How fast [he runs]!`],
+? この 絵は なんて 美しいんだろう。 | [How/What/Why/What a] beautiful this picture is!
+? 彼は なんて 速く 走るんだろう。（run） | How fast [he runs/does he run/runs he/he run]!
+? なんて かわいいんだろう。 | [How] cute!`],
 c25:[`# 「ずっと 〜し続けて いる」
 「1時間 前から 待ち始めて、今も 待って いる」という ときを 考えましょう。動きが ずっと 続いて いる ときは、have been ＋ 〜ing を 使います。
 1) 「だれが」を 置きます。
@@ -1525,9 +1525,9 @@ know や like は、ing に しない ことばなので、この 形にも し�
 ~ It has been raining since this morning. // 今朝から ずっと 雨が 降って います。
 x I am waiting for an hour. // 前から 続いて いるので have been waiting です。
 x I have waiting for an hour. // been が ぬけて います。
-? わたしは 1時間 ずっと 待って います。 | I have been [waiting/waited/wait] for an hour.
-? 彼女は 6時から ずっと 勉強して います。 | She has [been] studying since six.
-? 今朝から ずっと 雨が 降って います。（rain） | It [has been raining] since this morning.`,
+? わたしは 1時間 ずっと 待って います。 | I have been [waiting/waited/wait/to wait] for an hour.
+? 今朝から ずっと 雨が 降って います。（rain） | It [has been raining/has been rained/have been raining/is been raining] since this morning.
+? 彼女は 6時から ずっと 勉強して います。 | She has [been] studying since six.`,
 `# make・let・help ＋ 人 ＋ もとの 形
 「人に 〜させる」「人が 〜するのを 手伝う」という 文です。人の 後ろに、to を つけずに もとの 形を 置きます。
 | make 人 〜 | （むりに）〜させる |
@@ -1549,9 +1549,9 @@ help は どちらでも よいです。
 ~ Please let me know. // わたしに 知らせて ください。
 x My mother made me to clean my room. // to は いりません。
 x He let me went. // もとの 形の go です。
-? 母は わたしに 部屋を そうじさせました。 | My mother made me [clean/to clean/cleaned] my room.
-? 父は わたしを 行かせて くれました。 | My father [let] me go.
-? わたしは 彼が 箱を 運ぶのを 手伝いました。（carry） | I helped [him carry] the box.`,
+? 母は わたしに 部屋を そうじさせました。 | My mother made me [clean/to clean/cleaned/cleaning] my room.
+? わたしは 彼が 箱を 運ぶのを 手伝いました。（carry） | I helped [him carry/he carry/his carry/him carried] the box.
+? 父は わたしを 行かせて くれました。 | My father [let] me go.`,
 `# 「人が 〜するのを 見た・聞いた」
 see・hear・feel などの 後ろにも、人と 動きを ならべられます。
 = I:s|saw:v|him:o|enter the room.:z // わたしは 彼が 部屋に 入るのを 見ました。
@@ -1569,9 +1569,9 @@ see・hear・feel などの 後ろにも、人と 動きを ならべられま�
 x I saw he enter the room. // 正しくは him です。
 x I saw him to enter the room. // to は いりません。
 x I saw him entered the room. // もとの 形の enter です。
-? 彼女が 歌って いるのを 聞きました。 | I heard her [singing/to sing/sang].
-? 彼が 部屋に 入るのを 見ました。 | I saw [him] enter the room.
-? ネコが 眠って いるのを 見ました。（sleep） | I saw a cat [sleeping].`],
+? 彼女が 歌って いるのを 聞きました。 | I heard her [singing/to sing/sang/sings].
+? ネコが 眠って いるのを 見ました。（sleep） | I saw a cat [sleeping/sleeps/slept/to sleep].
+? 彼が 部屋に 入るのを 見ました。 | I saw [him] enter the room.`],
 c26:[`# ありえる「もし」と、ありえない「もし」
 「もし 明日 晴れたら、出かける」は、本当に 晴れるかもしれません。「もし 車を 持って いたら、海へ 行くのに」は、本当は 車を 持って いません。英語では、この 2つを 動詞の 形で 分けます。
 | ありえる | If it is sunny tomorrow, I will go out. |
@@ -1586,9 +1586,9 @@ c26:[`# ありえる「もし」と、ありえない「もし」
 本当は「知らないから 書けない」という 意味です。
 x If I have a car, I would drive. // 中も 過去の 形の had です。
 x If I had a car, I will drive. // 正しくは would です。
-? もし 車を 持って いたら、海へ 行くのに。 | If I [had/have/will have] a car, I would go to the sea.
-? もし 住所を 知って いたら、手紙を 書けるのに。 | If I knew his address, I [could] write to him.
-? もし お金が あったら、それを 買うのに。（buy） | If I had money, I [would buy] it.`,
+? もし 車を 持って いたら、海へ 行くのに。 | If I [had/have/will have/has] a car, I would go to the sea.
+? もし お金が あったら、それを 買うのに。（buy） | If I had money, I [would buy/will buy/would bought/buy] it.
+? もし 住所を 知って いたら、手紙を 書けるのに。 | If I knew his address, I [could] write to him.`,
 `# 「もし わたしが あなたなら」
 be動詞の 文では、was では なく were を 使います。I でも he でも were です。「本当では ない」という 特別な しるしだと 思って ください。
 1) If I were you を 置きます。
@@ -1605,9 +1605,9 @@ be動詞の 文では、was では なく were を 使います。I でも he �
 ~ What would you do if you were rich? // もし お金持ちなら、あなたは 何を しますか。
 x If I am you, I would ask the teacher. // 正しくは were です。
 x If I were you, I will ask the teacher. // 正しくは would です。
-? もし わたしが あなたなら、先生に 聞きます。 | If I [were/am/be] you, I would ask the teacher.
-? 今 晴れて いたら、出かけるのに。 | If it were sunny now, I [would] go out.
-? もし わたしが あなたなら、行きます。（go） | If I were you, [I would go].`,
+? もし わたしが あなたなら、先生に 聞きます。 | If I [were/am/be/is] you, I would ask the teacher.
+? もし わたしが あなたなら、行きます。（go） | If I were you, [I would go/I will go/I would went/I went].
+? 今 晴れて いたら、出かけるのに。 | If it were sunny now, I [would] go out.`,
 `# 「〜だったら いいのに」
 wish は「かなわない ことを 願う」ことばです。後ろの 文を 過去の 形に します。本当の ことと ちがうからです。
 1) I wish を 置きます。
@@ -1627,7 +1627,7 @@ wish は「かなわない ことを 願う」ことばです。後ろの 文を
 I wish 〜 の 文を 読んだら、反対の ことが 事実です。「英語が 話せたら いいのに」なら、「今は 話せない」と 分かります。
 x I wish I have a brother. // 正しくは had です。
 x I wish I can fly. // 正しくは could です。
-? 弟が いたら いいのに。 | I wish I [had/have/will have] a brother.
-? 飛べたら いいのに。 | I wish I [could] fly.
-? もっと 時間が あったら いいのに。（have） | I wish [I had] more time.`]
+? 弟が いたら いいのに。 | I wish I [had/have/will have/am having] a brother.
+? もっと 時間が あったら いいのに。（have） | I wish [I had/I have/I will have/have I] more time.
+? 飛べたら いいのに。 | I wish I [could] fly.`]
 });

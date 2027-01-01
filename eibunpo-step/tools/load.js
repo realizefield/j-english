@@ -27,10 +27,10 @@ if(require.main===module){
       L.forEach((x,j)=>{if(x.k==='b')bl(x.b);if('be'.includes(x.k)&&!x.jp||x.k==='x'&&!x.why||x.k==='q')er('訳・わけ なし'+w+' '+x.en);if(x.k==='h'&&(!L[j+1]||L[j+1].k==='h'))er('中身のない 見出し'+w+' '+x.t);
         if(x.k==='p'&&/ \/\/ |^[#=~x|?]/.test(x.t))er('行の 形'+w+' '+x.t);if(x.k==='t'&&x.rows[0].length<2)er('表'+w+' '+x.rows[0])})}
     if((READ[u.id]||[]).length!==N)er('くわしい説明の 数');else for(let i=0;i<N;i++){const L=readOf(u.id,i),w=' 段'+(i+1),q=L.filter(x=>x.k==='q');
-      if(q.length!==3)er('練習の 数'+w);if(L[0].k!=='h')er('見出し'+w);
+      if(q.map(x=>x.o.length).join()!=='4,4,1')er('練習は 4択・4択・書く'+w);if(L[0].k!=='h')er('見出し'+w);
       L.forEach((x,j)=>{if(x.k==='b')bl(x.b);if('be'.includes(x.k)&&!x.jp||x.k==='x'&&!x.why)er('訳・わけ なし'+w+' '+x.en);if(x.k==='e'&&!/[A-Z].*[.?!)—]|^[a-z]/.test(x.en))er('例文'+w+' '+x.en);
         if(x.k==='t'&&new Set(x.rows.map(r=>r.length)).size>1)er('表の 列'+w+' '+x.rows[0]);if(x.k==='p'&&/ \/\/ |^[#=~x|?]/.test(x.t))er('行の 形'+w+' '+x.t);
-        if(x.k==='q'&&(![1,3].includes(x.o.length)||new Set(x.o).size!==x.o.length||!x.q.includes('＿')))er('練習'+w+' '+x.en)})
+        if(x.k==='q'&&(![1,4].includes(x.o.length)||x.o.slice(1).some(o=>x.alt.includes(o))||new Set(x.o).size!==x.o.length||!x.q.includes('＿')))er('練習'+w+' '+x.en)})
       for(const t of readClips(u))if(t.startsWith('ja')){for(const w of t.match(/[A-Za-z][A-Za-z']*/g).slice(1))if(!WORDS[w.toLowerCase()])(miss[u.id+'読み']=miss[u.id+'読み']||new Set()).add(w)}else for(const w of t.slice(3).replace(/’/g,"'").match(/[A-Za-z][A-Za-z']*/g))if(!WORDS[w.toLowerCase()])(miss[u.id]=miss[u.id]||new Set()).add(w)}
     const en=[...u.ex.map(x=>x.en),...u.dlg.lines.map(l=>l[1]),...u.quiz.map(q=>q.en),...u.drill.map(d=>d.en),...u.write.map(full),...u.talk.flatMap(t=>t.say.filter(s=>s.v==='en').map(s=>s.t))].join(' ');
     for(const w of en.replace(/’/g,"'").match(/[A-Za-z][A-Za-z']*/g)||[]){const k=w.toLowerCase();if(!WORDS[k])(miss[u.id]=miss[u.id]||new Set()).add(w)}
