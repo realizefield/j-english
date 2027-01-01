@@ -1,11 +1,11 @@
 // units.js と units/*.js を まとめて 読む（node tools/load.js で 点検）
 const fs=require('fs'),vm=require('vm'),path=require('path'),R=path.join(__dirname,'..');
 const files=['units.js',...fs.readdirSync(R+'/units').filter(f=>f.endsWith('.js')).sort().map(f=>'units/'+f)];
-const {UNITS,WORDS,full,clipsOf,READ,DEEP,deepOf,readOf,readClips,allClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,DEEP,deepOf,readOf,readClips,allClips})',{});
+const {UNITS,WORDS,full,clipsOf,READ,DEEP,Q4,Q4W,deepOf,readOf,readClips,allClips}=vm.runInNewContext(files.map(f=>fs.readFileSync(R+'/'+f,'utf8')).join('\n;')+'\n;({UNITS,WORDS,full:fullOf,clipsOf,READ,DEEP,Q4,Q4W,deepOf,readOf,readClips,allClips})',{});
 const clipsIn=id=>{const f=R+'/sprite/'+id+'.json';return fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[]};
 // sprite/<単元>r に 入れる 文: sprite/<単元> に まだ ない もの
 const restClips=u=>{const h=new Set(clipsIn(u.id).map(c=>c[0]));return allClips(u).filter(k=>!h.has(k))};
-module.exports={UNITS,WORDS,full,clipsOf,readClips,allClips,clipsIn,restClips,readOf,deepOf,files};
+module.exports={UNITS,WORDS,full,clipsOf,readClips,allClips,clipsIn,restClips,readOf,deepOf,Q4W,files};
 if(require.main===module){
   const e=[],miss={},A=process.argv.slice(2),US=UNITS.filter(u=>!A.length||A.includes(u.id));
   const ROLE=/^[svobnaptdmqkchyfrwzjx]$/;
@@ -16,8 +16,9 @@ if(require.main===module){
     u.talk.forEach((t,i)=>{gs.add(t.g);if(t.g>N)er('talk g '+i);if(t.pop.rows)t.pop.rows.forEach(r=>bl(r));if(t.pop.morph){if(t.pop.morph.length!==2)er('morph');t.pop.morph.forEach(r=>bl(r,1))}
       t.say.forEach(s=>{if(s.v==='en'&&/[ぁ-ん]/.test(s.t)||s.v==='ja'&&!/[ぁ-んァ-ヶ]/.test(s.t))er('say '+s.t)})});
     for(let g=1;g<=N;g++)if(!gs.has(g))er('説明のない段 '+g);
-    u.ex.forEach(x=>bl(x.b));u.deep.forEach(d=>(d.rows||[]).forEach(r=>bl(r)));
-    u.quiz.forEach(q=>{if(q.c.length!==3||q.why.length!==3||new Set(q.c).size!==3)er('選択肢 '+q.q);if(q.g>N+1)er('quiz g '+q.q);if(/[ぁ-ん]/.test(q.en))er('quiz en '+q.en);
+    if((Q4[u.id]||'').split(';').length!==u.quiz.length)er('4つ目の 答えの 数');u.ex.forEach(x=>bl(x.b));{const n=s=>s.toLowerCase().replace(/[.?!]/g,''),D=u.drill.map(d=>n(d.en));u.write.forEach(d=>{if(d.t!=='S'&&D.includes(n(full(d))))er('実践と 同じ 文 '+full(d))})}
+u.deep.forEach(d=>(d.rows||[]).forEach(r=>bl(r)));
+    u.quiz.forEach(q=>{if(q.c.length!==4||q.why.length!==4||q.why.some(w=>!w)||new Set(q.c).size!==4)er('選択肢 '+q.q);if(q.g>N+1)er('quiz g '+q.q);if(/[ぁ-ん]/.test(q.en))er('quiz en '+q.en);
       const m=q.q.match(/([A-Z(（(][^「」。]*)\(　\)([^「」]*)$/);if(m){const f=s=>s.toLowerCase().replace(/[^a-z' ]/g,' ').replace(/\s+/g,' ').trim();const a=/×/.test(q.c[0])?'':q.c[0];const t=f(q.q.slice(q.q.lastIndexOf('」')+1).replace(/^.*—/,'').replace('(　)',a));const g=f(q.en);if(/\(　\)/.test(q.q.replace(/^.*—/,''))&&!t.includes(g)&&!g.includes(t))er('文ちがい '+t+' / '+g)}
       else if(q.c[0].length>14&&/[.?!]$/.test(q.c[0])&&!q.en.startsWith(q.c[0]))er('文ちがい2 '+q.c[0]+' / '+q.en)});
     u.drill.forEach(d=>{if(!/[.?!]$/.test(d.en)||/[ぁ-ん]/.test(d.en))er('drill '+d.en);const w=d.en.toLowerCase().replace(/[.?!]$/,'').split(' ');d.x.forEach(x=>{if(w.includes(x.toLowerCase()))er('dummy '+x+' '+d.en)})});

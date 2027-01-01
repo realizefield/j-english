@@ -226,7 +226,7 @@ nav button{padding:10px 4px}nav i{font-style:normal}@media(max-width:560px){nav 
 <div class="sheet" id="sheet"></div><div class="wpop" id="wpop"></div>
 <footer class="wrap">音声：VOICEVOX:四国めたん ／ 英語音声：Kokoro（af_heart）</footer>
 <script src="units.js"></script>
-<script src="units/1a.js"></script><script src="units/1b.js"></script><script src="units/1c.js"></script><script src="units/1d.js"></script><script src="units/2a.js"></script><script src="units/2b.js"></script><script src="units/2c.js"></script><script src="units/2d.js"></script><script src="units/2e.js"></script><script src="units/3a.js"></script><script src="units/3b.js"></script><script src="units/3c.js"></script><script src="units/3d.js"></script><script src="units/3e.js"></script><script src="units/9words.js"></script><script src="units/g1.js"></script><script src="units/g2.js"></script><script src="units/g3.js"></script><script src="units/r1.js"></script><script src="units/r1q.js"></script><script src="units/r2.js"></script><script src="units/r3.js"></script><!--units-->
+<script src="units/1a.js"></script><script src="units/1b.js"></script><script src="units/1c.js"></script><script src="units/1d.js"></script><script src="units/2a.js"></script><script src="units/2b.js"></script><script src="units/2c.js"></script><script src="units/2d.js"></script><script src="units/2e.js"></script><script src="units/3a.js"></script><script src="units/3b.js"></script><script src="units/3c.js"></script><script src="units/3d.js"></script><script src="units/3e.js"></script><script src="units/9words.js"></script><script src="units/g1.js"></script><script src="units/g2.js"></script><script src="units/g3.js"></script><script src="units/q4.js"></script><script src="units/r1.js"></script><script src="units/r1q.js"></script><script src="units/r2.js"></script><script src="units/r3.js"></script><!--units-->
 <script src="audio.js"></script>
 <script>
 const PLACE=new Set('japan canada china brazil australia america sundays saturdays london france india africa italy korea spain germany mr ms'.split(' '));
@@ -238,7 +238,7 @@ const GN={s:1,b:2,c:3},DATA={dict:{}};
   DATA.good=W('ja','よくできました！');DATA.score=['とても良いです。','良いです。','あと少し。もう一度、言ってみましょう。'].map(t=>W('ja',t));
   for(const u of UNITS){const a=AUDIO[u.id],m={};if(a)allClips(u).forEach((k,i)=>{if(a[i*3+1])m[k]=[u.id+(a[i*3]?'r':'')+'.mp3',a[i*3+1],a[i*3+2]]});const A=(v,t)=>m[v+'|'+t]||null;
     u.talk.forEach(k=>k.say.forEach(x=>x.c=A(x.v,x.t)));u.ex.forEach(e=>e.c=A('en',e.en));
-    u.quiz.forEach(q=>{q.u=u;q.wc=q.why.map(w=>A('ja',w));q.c_en=A('en',q.en)});u.drill.forEach(d=>{d.c=A('en',d.en);d.hc=A('ja',d.hint)});
+    u.quiz.forEach(q=>{q.u=u;q.wc=q.why.map((w,i)=>i<3?A('ja',w):W('ja',w));q.c_en=A('en',q.en)});u.drill.forEach(d=>{d.c=A('en',d.en);d.hc=A('ja',d.hint)});
     u.rc=m;
     u.write.forEach(d=>{d.c=A('en',full(d))});u.dlg.lines.forEach(l=>l[3]=A('en',l[1]))}}
 function full(d){return fullOf(d)}
@@ -411,28 +411,43 @@ const TIME=/^(.+?) (every (?:day|week|month|year|morning|night|sunday)|yesterday
 const front=a=>{const m=a.match(TIME);return m?m[2]+' '+m[1]:a};  // 時を 表す ことばを 前に 出した 形も 正解
 function moreBtn(id,n,f){$('#main').insertAdjacentHTML('beforeend',`<div class="acts" style="justify-content:center"><button id="${id}">もっと 練習する（あと ${n}問）</button></div>`);$('#'+id).onclick=f}
 function vDrill(open){closeSheet();const L=open?U.drill:core(U.drill);
-  $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">日本語に 合うように、単語を タップして ならべましょう。</p>'+L.map((d,i)=>`<div class="dr" id="dr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.x.length?'<div style="font-size:14px;color:var(--sub)">使わない 単語が 1つ まざって います。</div>':''}<div class="slot"></div><div class="bank"></div><div class="acts"><button class="go chk">答え合わせ</button><button class="clr">やり直す</button></div></div>`).join('');
+  $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">日本語に 合うように、単語を タップして ならべましょう。</p>'+L.map((d,i)=>`<div class="dr" id="dr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.x.length?XN:''}${ARR}</div>`).join('');
   if(!open&&L.length<U.drill.length)moreBtn('md',U.drill.length-L.length,()=>{vDrill(1);$('#dr'+core(U.drill).length).scrollIntoView()});
-  L.forEach((d,i)=>{const el=$('#dr'+i),slot=el.querySelector('.slot'),bank=el.querySelector('.bank'),ws=dtoks(d),all=[...ws,...d.x],end=d.en.slice(-1),k0=U.drill.indexOf(d);
-    let order;do{order=mix(all.map((w,k)=>k))}while(order.slice(0,ws.length).every((v,k)=>v===k));
-    const reset=()=>{slot.innerHTML='';el.classList.remove('done');bank.innerHTML=order.map(k=>`<button class="w">${esc(all[k])}</button>`).join('');
-      bank.querySelectorAll('.w').forEach(b=>b.onclick=()=>{b.disabled=true;const s=document.createElement('button');s.className='w';s.textContent=b.textContent;s.onclick=()=>{s.remove();b.disabled=false};slot.appendChild(s)})};
-    reset();el.querySelector('.clr').onclick=reset;
-    el.querySelector('.chk').onclick=()=>{const got=[...slot.children].map(b=>b.textContent).join(' ');if(!got)return;const a=ws.join(' '),alt=end==='.'?front(a):a,lc=x=>x.toLowerCase().replace(/,/g,'');
-      if([a,alt,...(d.alt||[])].some(x=>lc(x)===lc(got))){el.classList.add('done');prog(U.key,'d'+k0,1);const list=[DATA.good,d.c];sheet(true,'○ よくできました！','',d.en,i+1<L.length?'次の問題へ':'「書く」へ進む');
-        $('#snext').onclick=()=>{closeSheet();if(i+1<L.length)$('#dr'+(i+1)).scrollIntoView({behavior:'smooth'});else go(4)};$('#sagain').onclick=()=>playList(list);playList(list)}
-      else{const list=[d.hc];sheet(false,'✕ おしい！',d.hint,'','もう一度ならべる');$('#snext').onclick=closeSheet;$('#sagain').onclick=()=>playList(list);playList(list)}}})}
+  L.forEach((d,i)=>arr($('#dr'+i),{d,x:d.x,ok:d.alt||[],c:d.c,hint:d.hint,hc:d.hc,key:'d'+U.drill.indexOf(d),next:i+1<L.length?'次の問題へ':'「書く」へ進む',go:()=>i+1<L.length?$('#dr'+(i+1)).scrollIntoView({behavior:'smooth'}):go(4)}))}
+/* 単語を タップして ならべる 問題（実践・書く）。d.en＝正しい 文、x＝使わない 単語、ok＝ほかの 正しい 文 */
+const ARR='<div class="slot"></div><div class="bank"></div><div class="acts"><button type="button" class="go chk">答え合わせ</button><button type="button" class="clr">やり直す</button></div>',XN='<div style="font-size:14px;color:var(--sub)">使わない 単語が 1つ まざって います。</div>';
+function arr(el,o){const d=o.d,slot=el.querySelector('.slot'),bank=el.querySelector('.bank'),ws=dtoks(d),all=[...ws,...o.x],end=d.en.slice(-1);
+  let order;do{order=mix(all.map((w,k)=>k))}while(order.slice(0,ws.length).every((v,k)=>v===k));
+  const reset=()=>{slot.innerHTML='';el.classList.remove('done');bank.innerHTML=order.map(k=>`<button type="button" class="w">${esc(all[k])}</button>`).join('');
+    bank.querySelectorAll('.w').forEach(b=>b.onclick=()=>{b.disabled=true;const s=document.createElement('button');s.type='button';s.className='w';s.textContent=b.textContent;s.onclick=()=>{s.remove();b.disabled=false};slot.appendChild(s)})};
+  reset();el.querySelector('.clr').onclick=reset;
+  el.querySelector('.chk').onclick=()=>{const got=[...slot.children].map(b=>b.textContent).join(' ');if(!got)return;const a=ws.join(' '),alt=end==='.'?front(a):a,lc=x=>x.toLowerCase().replace(/[.?!]$/,'').replace(/,/g,'');
+    if([a,alt,...o.ok].some(x=>lc(x)===lc(got))){el.classList.add('done');prog(U.key,o.key,1);const list=[DATA.good,o.c];sheet(true,'○ よくできました！','',d.en,o.next);
+      $('#snext').onclick=()=>{closeSheet();o.go()};$('#sagain').onclick=()=>playList(list);playList(list)}
+    else{const list=[o.hc].filter(Boolean);sheet(false,'✕ おしい！',o.hint,'','もう一度ならべる');$('#snext').onclick=closeSheet;if(list.length){$('#sagain').onclick=()=>playList(list);playList(list)}else $('#sagain').remove()}}}
 
 /* ---- 書く ---- */
 const wnorm=s=>(' '+String(s).normalize('NFKC').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?。、？！]/g,' ')+' ').replace(/\bcannot\b|\bcan't\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/\bi'm\b/g,'i am').replace(/\blet's\b/g,'let us').replace(/'re\b/g,' are').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/\b(he|she|it|that|there|what|who|where|when|how)'s\b/g,'$1 is').replace(/\b(i|you|he|she|we|they)'d\b/g,'$1 would').replace(/\s+/g,' ').trim();
-const QH={F:'空いている所を 書こう',W:'英文を 全部 書こう',S:'自分のことを 書こう'};
-function vWrite(open){closeSheet();const L=open?U.write:core(U.write);let t0='';
-  $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">キーボードで 書きます。まちがえても、何回でも 直せます。</p>'+L.map((d,i)=>{const h=d.t!==t0?`<h2 class="sech">${QH[d.t]}</h2>`:'';t0=d.t;const n=d.t==='F'?d.a[0].split(' ').length:0;
-    return h+`<form class="dr" id="wr${i}"><div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>${d.t==='W'?'':`<div class="en">${esc(d.q).replace(/＿/g,'<span class="gap">&nbsp;</span>')}${d.t==='F'&&n>1?`<small class="gn">（${n}語）</small>`:''}</div>`}<input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 書く':n?'単語を 1つ 書く':'英文を 書く'}"><div class="acts"><button class="go">${d.t==='S'?'例と くらべる':'答え合わせ'}</button></div><div class="fb" aria-live="polite"></div></form>`}).join('');
-  if(!open&&L.length<U.write.length)moreBtn('mw',U.write.length-L.length,()=>{vWrite(1);$('#wr'+core(U.write).length).scrollIntoView()});
-  L.forEach((d,i)=>{const el=$('#wr'+i),inp=el.querySelector('input'),fb=el.querySelector('.fb'),k0=U.write.indexOf(d);let miss=0;
+/* 「書く」は 単語を ならべる 問題が 中心。打つ 問題は 1単元に 1問だけ（いちばん 短い 空らん）。自分のことは 声に 出す */
+const QH={A:'単語を ならべて 文を 作ろう',F:'1問だけ 打って みよう',S:'自分のことを 英語で 言おう'};
+const typed=u=>core(u.write).filter(d=>d.t==='F').sort((a,b)=>a.a[0].split(' ').length-b.a[0].split(' ').length||a.a[0].length-b.a[0].length)[0];
+/* まぎらわしい 単語を 1つ まぜる（空らんの 語と 形だけ ちがう もの） */
+const MATE={am:'is',is:'are',are:'is',was:'were',were:'was',do:'does',does:'do',"don't":"doesn't","doesn't":"don't","isn't":"aren't","aren't":"isn't","wasn't":"weren't","weren't":"wasn't",has:'have',a:'an',an:'a',he:'him',they:'them',we:'us',who:'which',much:'many',many:'much',these:'this',those:'that'};
+const mate=(d,ws)=>{if(d.t!=='F')return [];const lw=ws.map(w=>w.toLowerCase());for(const a of d.a[0].toLowerCase().split(' ')){const m=MATE[a];if(m&&!lw.includes(m))return [m]}return []};
+/* 2文 ある ときは、空らんの ある 文だけを ならべる。もう 1つの 文は 見せる（lead・tail） */
+const part=d=>{const en=full(d);if(d.t!=='F')return {en,lead:'',of:a=>a};const cut=s=>s.split(/(?<=[.?!] (?:— )?)(?=[A-Z＿])/),Q=cut(d.q),k=Q.findIndex(x=>x.includes('＿')),E=cut(en);
+  if(Q.length<2||E.length!==Q.length)return {en,lead:'',of:a=>a};const cl=s=>s.replace(/ (— )?$/,'');return {en:cl(E[k]),lead:E.map((x,i)=>i===k?'＿＿＿＿ ':x).join(''),of:a=>cl(cut(a)[k]||a)}};
+const wtype=d=>d===typed(U)?'F':d.t==='S'?'S':'A';
+function vWrite(open){closeSheet();const ty=typed(U),C=core(U.write),more1=more(U.write),L=[...C.filter(d=>wtype(d)==='A'),ty,...C.filter(d=>d.t==='S'),...(open?more1:[])];let t0='';
+  $('#main').innerHTML='<p style="color:var(--sub);margin-top:0">単語を タップして ならべます。キーボードで 打つ 問題は 1問だけです。</p>'+L.map((d,i)=>{const t=wtype(d),mo=d.more?'m':'',h=t+mo!==t0?`<h2 class="sech">${mo?'もっと 練習':QH[t]}</h2>`:'';t0=t+mo;const n=t==='F'?d.a[0].split(' ').length:0,hd=`<div>問${i+1}</div><div class="jp">${esc(d.jp)}</div>`;
+    if(t==='A'){const pt=part(d),x=mate(d,dtoks(pt));return h+`<div class="dr" id="wr${i}">${hd}${pt.lead?`<div class="en">${esc(pt.lead)}</div>`:''}${x.length?XN:''}${ARR}</div>`}
+    if(t==='S')return h+`<div class="dr" id="wr${i}">${hd.replace(/書こう|書きましょう/g,'言おう')}<div class="en">${esc(d.q)}</div><div class="acts"><button type="button" class="go say">言えたら、例を 見る</button></div><div class="fb" aria-live="polite"></div></div>`;
+    return h+`<form class="dr" id="wr${i}">${hd}<div class="en">${esc(d.q).replace(/＿/g,'<span class="gap">&nbsp;</span>')}${n>1?`<small class="gn">（${n}語）</small>`:''}</div><input class="win" aria-label="問${i+1}の 答え" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${n>1?'単語を '+n+'つ 打つ':'単語を 1つ 打つ'}"><div class="acts"><button class="go">答え合わせ</button></div><div class="fb" aria-live="polite"></div></form>`}).join('');
+  if(!open&&more1.length)moreBtn('mw',more1.length,()=>{vWrite(1);$('#wr'+C.length).scrollIntoView()});
+  L.forEach((d,i)=>{const el=$('#wr'+i),inp=el.querySelector('input'),fb=el.querySelector('.fb'),k0=U.write.indexOf(d),t=wtype(d);let miss=0;
+    if(t==='A'){const e=part(d);return arr(el,{d:e,x:mate(d,dtoks(e)),ok:d.t==='W'?d.a:d.a.map(a=>e.of(fullOf({...d,a:[a]}))),c:d.c,hint:d.why.replace(/順に 書きます/g,'順に ならべます'),key:'w'+k0,next:i+1<L.length?'次の問題へ':'とじる',go:()=>i+1<L.length&&$('#wr'+(i+1)).scrollIntoView({behavior:'smooth'})})}
+    if(t==='S'){el.querySelector('.say').onclick=()=>{prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`例：<div class="e">${esc(d.ex)}</div>答えは 人によって ちがいます。ならび方が 例と 同じか、確かめましょう。`};return}
     el.onsubmit=e=>{e.preventDefault();const v=inp.value.trim();if(!v)return inp.focus();
-      if(d.t==='S'){prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`例：<div class="e">${esc(d.ex)}</div>答えは 人によって ちがいます。ならび方が 例と 同じか、確かめましょう。`;return}
       const ok=d.a.some(a=>wnorm(a)===wnorm(v)||d.t==='W'&&a.slice(-1)==='.'&&front(wnorm(a))===wnorm(v))||d.t==='F'&&wnorm(full(d))===wnorm(v);
       if(ok){const a=d.a[0],nt=[];if(/^[A-Z]/.test(a)&&!/^[A-Z]/.test(v))nt.push('文の 最初は 大文字');if(d.t==='W'&&!v.normalize('NFKC').endsWith(a.slice(-1)))nt.push(`最後に「${a.slice(-1)}」`);if(d.t==='W'&&/\bi\b/.test(v))nt.push('「わたし」の I は 大文字');
         prog(U.key,'w'+k0,1);el.classList.add('done');fb.className='fb';fb.innerHTML=`<b>○ せいかい！</b><div class="e">${esc(full(d))} <button type="button" class="qa">🔊 聞く</button></div>${esc(d.why)}${nt.length?`<div style="color:var(--sub)">次は ここも：${esc([...new Set(nt)].join('、'))}。</div>`:''}`;

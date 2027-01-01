@@ -2,6 +2,7 @@
   python3 tools/gen-audio.py s3 s4 …   単元ごとに sprite/<単元>.mp3 と sprite/<単元>.json（文の 一覧と 位置）を 作る。文が 前と 同じなら 作らない。
   python3 tools/gen-audio.py s3r s4r … くわしい説明（units/r*.js）の 音声。sprite/<単元>r.mp3
   python3 tools/gen-audio.py words      まだ 音声の ない 単語を 新しい sprite/w<番号>.mp3 に まとめる
+  python3 tools/gen-audio.py why        「確認」の 4つ目の 答えの わけ（units/q4.js）
   python3 tools/gen-audio.py --kana s3  日本語の 読みだけ 出す
   node tools/build-audio.js             json を まとめて audio.js に する
 環境：環境変数 TTS の フォルダに voicevox_core（0.vvm・onnxruntime）と kokoro-onnx の モデル。声は 四国めたん(2)、英語は Kokoro af_heart。
@@ -9,7 +10,7 @@
 import sys,re,json,os,subprocess,glob,io,wave
 import numpy as np
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));K=os.environ.get('TTS','/home/user/tts')
-D=json.loads(subprocess.check_output(['node','-e','const {UNITS,WORDS,clipsOf,restClips}=require(process.argv[1]+"/tools/load.js");console.log(JSON.stringify({W:WORDS,U:Object.fromEntries(UNITS.flatMap(u=>[[u.id,clipsOf(u)],[u.id+"r",restClips(u)]]))}))',root]))
+D=json.loads(subprocess.check_output(['node','-e','const {UNITS,WORDS,clipsOf,restClips,Q4W}=require(process.argv[1]+"/tools/load.js");console.log(JSON.stringify({W:WORDS,Q:Q4W,U:Object.fromEntries(UNITS.flatMap(u=>[[u.id,clipsOf(u)],[u.id+"r",restClips(u)]]))}))',root]))
 arg=sys.argv[1:];kana='--kana' in arg;arg=[a for a in arg if a!='--kana']
 YOMI={'j':'ジェー',"ken's":'ケンズ',"amn't":'アムント','ea':'イーエー','easiest':'イージエスト','goodly':'グッドリー','largest':'ラージェスト','listened':'リスンド','makeing':'メイケイング','enjoy':'エンジョイ','enjoyed':'エンジョイド','sushi':'すし','natto':'ナットー','ease':'イーズ','elect':'エレクト','knowed':'ノウド','himawari':'ひまわり','sakura':'さくら','bored':'ボアード','bore':'ボア','visits':'ビジッツ','hold':'ホールド','coco':'ココ','surprise':'サプライズ','ly':'エルワイ','childs':'チャイルズ','losed':'ルーズド','putted':'プッティド','taked':'テイクド','telled':'テルド','willn\'t':'ウィルント','musts':'マスツ','care':'ケア','fastly':'ファストリー','slow':'スロー','gooder':'グダー','goodest':'グデスト','v':'ブイ','r':'アール','b':'ビー','g':'ジー','while':'ホワイル','tasted':'テイスティド','k':'ケー','m':'エム','p':'ピー','i\'m':'アイム','ied':'アイイーディー','goed':'ゴード','eated':'イーティド','haved':'ハブド','buyed':'バイド','brought':'ブロート','bring':'ブリング','teached':'ティーチド','writed':'ライティド','stop':'ストップ','read':'リード','lead':'リード','tokyo':'トーキョー','ken':'ケン','tom':'トム','emi':'エミ','osaka':'オーサカ',"I'm":'アイム',"You're":'ユーアー',"don't":'ドント',"aren't":'アーント','am':'アム','be':'ビー','are':'アー','a':'ア','not':'ノット','no':'ノー','i':'アイ','you':'ユー','your':'ユア','from':'フロム','do':'ドゥー','yes':'イエス','like':'ライク','have':'ハブ','play':'プレイ','drink':'ドリンク','read':'リード','use':'ユーズ','what':'ワット','the':'ザ','well':'ウェル','busy':'ビジー','singer':'シンガー','is':'イズ','watch':'ウォッチ','japan':'ジャパン','tv':'テレビ',
 's':'エス','es':'イーエス','ies':'アイイーエス','y':'ワイ','x':'エックス','o':'オー','n':'エヌ','t':'ティー','d':'ディー','ed':'イーディー','ing':'アイエヌジー','ch':'シーエイチ','e':'イー','er':'イーアール','est':'イーエスティー','f':'エフ','fe':'エフイー','ves':'ブイイーエス','his':'ヒズ','haves':'ハブズ','an':'アン','this':'ディス','that':'ザット',"that's":'ザッツ','it':'イット',"it's":'イッツ',"isn't":'イズント','or':'オア','who':'フー',"who's":'フーズ','he':'ヒー','she':'シー',"he's":'ヒーズ',"she's":'シーズ','how':'ハウ','many':'メニー','some':'サム','any':'エニー','we':'ウィー','they':'ゼイ','these':'ジーズ','those':'ゾーズ','their':'ゼア','them':'ゼム','our':'アワー','us':'アス','her':'ハー','him':'ヒム','me':'ミー','my':'マイ','has':'ハズ','does':'ダズ',"doesn't":'ダズント','to':'トゥー','at':'アット','in':'イン','on':'オン','and':'アンド','with':'ウィズ','very':'ベリー','please':'プリーズ',"let's":'レッツ','new':'ニュー','old':'オールド','big':'ビッグ','book':'ブック','studies':'スタディーズ','goes':'ゴーズ','ms':'ミズ','mr':'ミスター','there':'ゼア','their':'ゼア','then':'ゼン','than':'ザン','through':'スルー','three':'スリー','think':'シンク','thing':'シング','something':'サムシング','anything':'エニシング','nothing':'ナッシング','with':'ウィズ','without':'ウィザウト','mother':'マザー','brother':'ブラザー','father':'ファーザー','teacher':'ティーチャー','go':'ゴー','can':'キャン',"can't":'キャント','will':'ウィル','going':'ゴーイング','was':'ワズ','were':'ワー','did':'ディド',"didn't":'ディドント','when':'ホウェン','where':'ホウェア','which':'ウィッチ','whose':'フーズ','why':'ホワイ','for':'フォー','if':'イフ','by':'バイ','of':'オブ','as':'アズ','if':'イフ','but':'バット','so':'ソー','because':'ビコーズ','more':'モア','most':'モスト','better':'ベター','best':'ベスト','been':'ビーン','since':'シンス','ever':'エバー','never':'ネバー','already':'オールレディ','yet':'イェット','just':'ジャスト','too':'トゥー','it':'イット','must':'マスト','should':'シュッド','may':'メイ','shall':'シャル','would':'ウッド','could':'クッド','made':'メイド','make':'メイク'}
@@ -34,6 +35,7 @@ def jobs(a):
         for f in glob.glob(root+'/sprite/w*.json')+glob.glob(root+'/sprite/common.json'):done|={c[0] for c in json.load(open(f))}
         L=['en|'+w for w in D['W'] if 'en|'+w not in done];n=len(glob.glob(root+'/sprite/w*.json'))+1
         return f'w{n}',L
+    if a=='why':D['U'][a]=['ja|'+w for w in D['Q'].values()]
     f=f'{root}/sprite/{a}.json'
     if os.path.exists(f) and [c[0] for c in json.load(open(f))]==D['U'][a] and not kana:return a,[]
     return a,D['U'][a]

@@ -10,7 +10,7 @@ const W=(jp,a,why,more)=>({t:'W',jp,a:[].concat(a),why,more:!!more});          /
 const S=(jp,q,ex)=>({t:'S',jp,q,ex});                                        // 自分のこと
 // 単元で 使う 音声の 一覧（音声ファイルの 並び順。gen-audio.py と 画面の 両方が 使う）
 const fullOf=d=>{if(d.t==='W')return d.a[0];if(d.t==='S')return '';const w=d.a[0].split(' ');let k=0;return d.q.replace(/＿/g,()=>w[k++])};
-const clipsOf=u=>{const s=new Set(),a=(v,t)=>t&&s.add(v+'|'+t);u.talk.forEach(k=>k.say.forEach(x=>a(x.v,x.t)));u.ex.forEach(e=>a('en',e.en));u.quiz.forEach(q=>{q.why.forEach(w=>a('ja',w));a('en',q.en)});
+const clipsOf=u=>{const s=new Set(),a=(v,t)=>t&&s.add(v+'|'+t);u.talk.forEach(k=>k.say.forEach(x=>a(x.v,x.t)));u.ex.forEach(e=>a('en',e.en));u.quiz.forEach(q=>{q.why.slice(0,3).forEach(w=>a('ja',w));a('en',q.en)});
   u.drill.forEach(d=>{a('en',d.en);a('ja',d.hint)});u.write.forEach(d=>a('en',fullOf(d)));u.dlg.lines.forEach(l=>a('en',l[1]));return [...s]};
 // くわしい説明（units/r*.js）。READ[単元]＝段ごとの 文字列。1行ずつ： # 見出し ／ 1) 手順 ／ = 役目つきの 例文 // 訳 ／ ~ 例文 // 訳 ／ x まちがい // わけ ／ | 表 | ／ ? 日本語 | 英文[正解/ほか/ほか]（[正解]だけ なら 書く。[正解=別の 正解]も できる） ／ ほかは 本文
 // くわしく知る（units/g*.js）。DEEP[単元]＝同じ 書き方の 文字列 1つ。文の 要素・形の 表・きまり・例外
@@ -94,7 +94,7 @@ F(4,'あなたは 生徒です。','＿ ＿ a student.','You are','「あなた�
 F(4,'わたしは 料理人です。（短い形で）','＿ a cook.',"I'm","I am を 短くすると I'm です。"),
 W('わたしは 医者です。','I am a doctor.','am と a の 両方を 入れます。'),
 W('わたしは 名古屋（Nagoya）の 出身です。','I am from Nagoya.','am ＋ from ＋ 場所の 順に 書きます。'),
-W('あなたは 先生です。','You are a teacher.','You と are は ペアです。先生は 1人なので a を 使います。'),
+W('あなたは 看護師（a nurse）です。','You are a nurse.','You と are は ペアです。看護師は 1人なので a を 使います。'),
 S('自分の 名前を 英語で 書こう。','わたしは 〜です。','I am Mika.'),
 S('自分の 出身地を 英語で 書こう。','わたしは 〜の 出身です。','I am from Saitama.'),
 F(2,'わたしは 生徒です。','I ＿ ＿ student.','am a','「です」の am と「1人の」の a です。',1),
@@ -161,7 +161,7 @@ D('あなたは 日本の 出身では ありません。','You are not from Jap
 D('わたしは 歌手では ありません。','I am not a singer.','not の 後ろに、a singer を 置きます。',{more:1}),
 D('あなたは カナダの 出身ですか。','Are you from Canada?','Are you の 後ろに、from と 場所を 置きます。',{more:1})],
 write:[
-F(1,'わたしは 歌手では ありません。','I am ＿ a singer.','not','am の 後ろに not を つけます。'),
+F(1,'わたしは 料理人では ありません。','I am ＿ a cook.','not','am の 後ろに not を つけます。'),
 F(1,'あなたは 医者では ありません。（短い形で）','You ＿ a doctor.',"aren't","are not を 短くすると aren't です。"),
 F(2,'あなたは うれしいですか。','＿ you happy?','Are','文の 最初なので 大文字の A です。'),
 F(3,'Are you from Osaka? ―「はい」','Yes, ＿ ＿.','I am','you で 聞かれたら I am です。'),

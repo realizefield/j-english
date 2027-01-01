@@ -293,7 +293,7 @@ F(1,'彼は どうやって ここへ 来ますか。','＿ ＿ he come here?','
 F(2,'この かばんは いくらですか。','＿ ＿ is this bag?','How much','ねだんは How much です。'),
 F(3,'あなたは 何歳ですか。','＿ ＿ are you?','How old','年は How old です。'),
 F(3,'あなたの 身長は どのくらいですか。','＿ ＿ are you?','How tall','身長は How tall です。'),
-W('あなたは どうやって 学校へ 行きますか（go to school）。','How do you go to school?','How ＋ do you ＋ go の 順に 書きます。'),
+W('あなたは どうやって 図書館へ 行きますか（go to the library）。','How do you go to the library?','How ＋ do you ＋ go の 順に 書きます。'),
 W('この 時計（watch）は いくらですか。','How much is this watch?','How much ＋ is の 順に 書きます。'),
 W('あなたの 犬（dog）は 何歳ですか。','How old is your dog?','How old ＋ is の 順に 書きます。'),
 S('学校や 塾への 行き方を 書こう。','わたしは 〜で …へ 行きます。','I go to school by bike.'),
